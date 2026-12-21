@@ -10,7 +10,7 @@ const dirname = path.dirname(fileURLToPath(import.meta.url))
  * 50), the privacy policy (`/confidentialite`, the address the stores' forms hold) and the assets
  * answer as they are, and every other address goes to the investor's own host.
  */
-const HOME_HOST = { type: 'host' as const, value: 'onevest\\.app' }
+const HOME_HOST = { type: 'host' as const, value: '1vest\\.app' }
 const investorUrl = (process.env.INVESTOR_URL ?? 'https://investor.1vest.app').replace(/\/$/, '')
 // The host of the home page must never be the destination of its own redirect (a loop).
 if (new URL(investorUrl).hostname === '1vest.app')

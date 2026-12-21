@@ -9,13 +9,18 @@ describe('1vest.app, the demonstration home', () => {
       ['/', '/demo'],
       ['/en', '/demo/en'],
     ])
-    for (const r of before) expect(r.has).toEqual([{ type: 'host', value: 'onevest\\.app' }])
+    for (const r of before) expect(r.has).toEqual([{ type: 'host', value: '1vest\\.app' }])
+
+    // The value is a pattern Vercel matches against the whole host: the apex, never a subdomain.
+    const host = new RegExp(`^${String(before[0]?.has?.[0]?.value)}$`)
+    expect(host.test('1vest.app')).toBe(true)
+    expect(host.test('investor.1vest.app')).toBe(false)
   })
 
   it('sends every other address of that host to the investor', async () => {
     const redirects = (await config.redirects?.()) ?? []
     const home = redirects.find((r) => r.has?.[0]?.type === 'host')
-    expect(home?.has).toEqual([{ type: 'host', value: 'onevest\\.app' }])
+    expect(home?.has).toEqual([{ type: 'host', value: '1vest\\.app' }])
     expect(home?.permanent).toBe(false)
     expect(home?.destination).toMatch(/^https:\/\/[^/]+\/:path$/)
     // What stays on the host: the assets, the favicon, the language route, /en, the guide's
