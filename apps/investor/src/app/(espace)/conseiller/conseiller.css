@@ -1,0 +1,76 @@
+/* INV-03 « Un conseiller vous invite » (D1 v236 `InvitationCabinet`, `InvitationCabinetEtats`). */
+.inv-firminv-head {
+  gap: 4px 12px;
+  justify-content: space-between;
+}
+/* The adviser's message, set off by a rule at its start. */
+.inv-firminv-quote {
+  margin: 0;
+  padding-inline-start: 16px;
+  border-inline-start: 2px solid var(--border-strong);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.inv-firminv-quote p {
+  margin: 0;
+}
+.inv-firminv-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.inv-firminv-item {
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  gap: 12px;
+}
+/* A state after her answer holds the width of half the page, as drawn (over the stack's rule
+   that widens a box). */
+.inv-stack > .inv-firminv-state {
+  max-width: 600px;
+}
+.inv-firminv-state > .iv-outcome,
+.inv-firminv-state > .iv-adviser {
+  max-width: none;
+}
+/* « Si vous acceptez »: one card on a wide screen; at 390 px the card holds the list and the
+   switch, the buttons (full width) and the note follow it (`MInvitationCabinet`). */
+.inv-firminv-if {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+@media (min-width: 600px) {
+  .inv-firminv-if {
+    padding: 20px;
+    border-radius: var(--radius-8);
+    background: var(--surface);
+    box-shadow: var(--elevation-1);
+    color: var(--text);
+  }
+}
+@media (max-width: 599px) {
+  .inv-firminv-ifcard {
+    padding: 16px;
+    border-radius: var(--radius-8);
+    background: var(--surface);
+    box-shadow: var(--elevation-1);
+    color: var(--text);
+  }
+  .inv-firminv-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .inv-firminv-buttons > * {
+    width: 100%;
+  }
+  /* The message's day under its title. */
+  .inv-firminv-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

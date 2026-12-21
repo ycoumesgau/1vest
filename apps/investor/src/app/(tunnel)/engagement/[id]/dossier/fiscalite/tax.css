@@ -1,0 +1,37 @@
+.inv-et-row {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 16px;
+  align-items: start;
+}
+.inv-et-row--added {
+  grid-template-columns: 200px 1fr 44px;
+}
+.inv-et-row--added > .iv-iconbutton {
+  margin-top: 28px;
+}
+.inv-et-callback {
+  display: block;
+  margin-top: 8px;
+}
+@media (max-width: 640px) {
+  .inv-et-row,
+  .inv-et-row--added {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* The invitation's address (D1 (suite) v54): help beside the error, then « Utiliser … ». */
+.inv-et-invite {
+  display: grid;
+  gap: 6px;
+  max-width: 420px;
+}
+.inv-et-invite > .iv-button {
+  justify-self: start;
+}
+.inv-et-known {
+  gap: 8px;
+  margin: 0;
+  align-items: flex-start;
+}

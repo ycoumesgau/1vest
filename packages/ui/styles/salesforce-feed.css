@@ -1,0 +1,256 @@
+/* SalesforceFeed (D0 v133, #823), copied as published: the Salesforce updates beside the guide card
+   of a journey that declares them. The page's placement is below, in the kit's own words. */
+.iv-crmfeed,
+.iv-crmpill,
+.iv-crmstrip {
+  --crm-blue: #0176d3;
+}
+.iv-guidestack {
+  position: absolute;
+  right: 24px;
+  bottom: 24px;
+  z-index: 15;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+  width: 360px;
+}
+.iv-guidestack.iv-guidestack--static {
+  position: static;
+}
+.iv-crmfeed {
+  display: flex;
+  flex-direction: column;
+  width: 360px;
+  max-width: 100%;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-12);
+  background: var(--surface-raised);
+  color: var(--text);
+  box-shadow: var(--elevation-3);
+}
+.iv-crmfeed .iv-crmfeed__head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 8px 8px 14px;
+  background: var(--crm-blue);
+  color: #fff;
+}
+.iv-crmfeed__logo {
+  display: inline-flex;
+  flex: none;
+}
+.iv-crmfeed__cloud {
+  width: 24px;
+  height: 24px;
+}
+.iv-crmfeed .iv-crmfeed__title {
+  flex: 1;
+  margin: 0;
+  font: 600 0.9375rem / 1.3 var(--font-text);
+}
+.iv-crmfeed .iv-crmfeed__title span {
+  margin-inline-start: 6px;
+  font-weight: 400;
+}
+.iv-crmfeed .iv-crmfeed__head .iv-iconbtn {
+  color: #fff;
+}
+.iv-crmfeed .iv-crmfeed__body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px 14px 14px;
+}
+.iv-crmfeed .iv-crmfeed__now {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 12px;
+  border-radius: var(--radius-8);
+  background: color-mix(in srgb, var(--crm-blue) 8%, var(--surface-raised));
+  box-shadow: inset 3px 0 0 var(--crm-blue);
+}
+.iv-crmfeed .iv-crmfeed__when {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  color: var(--text-muted);
+  font: 600 0.75rem / 1.4 var(--font-text);
+}
+.iv-crmfeed__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--crm-blue);
+}
+.iv-crmfeed .iv-crmfeed__nowlist {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font: 600 0.875rem / 1.4 var(--font-text);
+}
+.iv-crmfeed .iv-crmfeed__none {
+  margin: 0;
+  color: var(--text-muted);
+  font: 400 0.8125rem / 1.385 var(--font-text);
+}
+.iv-crmfeed .iv-crmfeed__before {
+  max-height: 200px;
+  overflow-y: auto;
+}
+.iv-crmfeed .iv-crmfeed__beforebtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  align-self: flex-start;
+  min-height: 32px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text-link);
+  font: 600 0.8125rem / 1.385 var(--font-text);
+  cursor: pointer;
+}
+.iv-crmfeed .iv-crmfeed__logstep {
+  margin: 0 0 2px;
+  color: var(--text-muted);
+  font: 600 0.75rem / 1.4 var(--font-text);
+}
+.iv-crmfeed .iv-crmfeed__log ul {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.iv-crmfeed .iv-crmfeed__log {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.iv-crmfeed .iv-crmfeed__log ul li {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  font: 400 0.8125rem / 1.385 var(--font-text);
+}
+.iv-crmfeed .iv-crmfeed__log .iv-i {
+  flex: none;
+  margin-top: 1px;
+  color: var(--status-success);
+}
+.iv-crmfeed .iv-crmfeed__note {
+  margin: 0;
+  color: var(--text-muted);
+  font: 400 0.75rem / 1.4 var(--font-text);
+}
+.iv-crmpill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: var(--target-touch);
+  padding: 6px 14px 6px 10px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--crm-blue);
+  color: #fff;
+  font: 600 0.875rem / 1.3 var(--font-text);
+  box-shadow: var(--elevation-2);
+  cursor: pointer;
+}
+.iv-crmpill .iv-crmfeed__cloud {
+  width: 20px;
+  height: 20px;
+}
+.iv-crmpill .iv-crmpill__count {
+  font-weight: 400;
+}
+.iv-guidesheetframe.iv-guidesheetframe--crm {
+  gap: 0;
+}
+.iv-crmstrip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-height: var(--target-touch);
+  padding: 8px 14px;
+  border: 0;
+  border-radius: var(--radius-12) var(--radius-12) 0 0;
+  background: var(--crm-blue);
+  color: #fff;
+  font: 400 0.8125rem / 1.385 var(--font-text);
+  text-align: start;
+  cursor: pointer;
+  margin-bottom: -12px;
+  padding-bottom: 20px;
+}
+.iv-crmstrip .iv-crmfeed__cloud {
+  flex: none;
+  width: 20px;
+  height: 20px;
+}
+.iv-crmstrip .iv-crmstrip__text {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.iv-crmfeed.iv-crmfeed--sheet {
+  width: 100%;
+  border-radius: var(--radius-12) var(--radius-12) 0 0;
+  margin-bottom: -12px;
+  padding-bottom: 12px;
+  box-shadow: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .iv-crmfeed__nowlist li {
+    animation: iv-crmfade 0.2s var(--easing-standard);
+  }
+}
+@keyframes iv-crmfade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* On a page: the widget and the guide's card (or their pills) stack in the dock, the widget above
+   (D0 v133, « iv-guidestack »: 12 px apart, aligned on the right); at phone width the strip or the
+   open widget sits flush on the guide's sheet. */
+.iv-guidedock:has(> .iv-crmfeed, > .iv-crmpill, > .iv-crmstrip) {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+.iv-guidedock:has(> .iv-crmstrip, > .iv-crmfeed--sheet) {
+  align-items: stretch;
+  gap: 0;
+}
+.iv-guidedock > .iv-crmfeed--sheet,
+.iv-guidedock > .iv-crmstrip {
+  position: relative;
+  z-index: 0;
+}
+.iv-guidedock > .iv-crmfeed--sheet ~ .iv-guidecard,
+.iv-guidedock > .iv-crmstrip ~ .iv-guidecard,
+.iv-guidedock > .iv-crmstrip ~ .iv-guidepill {
+  position: relative;
+  z-index: 1;
+}

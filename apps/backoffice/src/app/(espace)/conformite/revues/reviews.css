@@ -1,0 +1,16 @@
+/* BO-45 (D3 v172 `BO-45-etats`, tab « Tous »): the search's width, as the canvas sets it. */
+.bo45-filters .bo45-search {
+  flex-basis: 280px;
+}
+/* At 390 px the campaign's button says it short (`BO-45-revues-390`). */
+.bo45-narrow {
+  display: none;
+}
+@media (max-width: 599.98px) {
+  .bo45-wide {
+    display: none;
+  }
+  .bo45-narrow {
+    display: inline;
+  }
+}

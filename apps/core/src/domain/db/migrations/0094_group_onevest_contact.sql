@@ -1,0 +1,1 @@
+ALTER TABLE "app"."organisation" ADD COLUMN "onevest_contact" jsonb;

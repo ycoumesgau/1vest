@@ -1,0 +1,62 @@
+/* An institutional subscription's tunnel (investor PRD 10, D1 v236 `Vehicule`). */
+
+/* INV-60: the side column at 300 px, as the frame sets it. */
+.inv-tunnel .iv-pagecols {
+  --pagecols-side: 300px;
+}
+
+/* « Nature de l'entité »: the field at most 480 px wide, its tag under it. */
+.inv-vehicle-kind {
+  display: flex;
+  flex-direction: column;
+  max-width: 480px;
+}
+
+/* The risk warning, the width of both columns, above the action bar. */
+.inv-tunnel-risk {
+  margin-top: 24px;
+}
+
+/* INV-60 « Une autre société » (D1 v270 `VehiculeRecherche`): the field fills the row, its
+   button at its foot. */
+.inv-vehicle-search {
+  gap: 8px;
+  align-items: flex-end;
+  flex-wrap: nowrap;
+}
+.inv-vehicle-search > .iv-field {
+  flex: 1;
+  min-width: 0;
+}
+.inv-vehicle-search-empty {
+  gap: 8px;
+  justify-content: center;
+}
+/* « Société réelle »: the badge after the name (D1 (suite) v16 `VehiculeReelles`). */
+.inv-vehicle-real-badge {
+  margin-left: 8px;
+}
+/* A foreign entity's four fields, two by two; one column on a phone. */
+.inv-vehicle-foreign {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 24px;
+}
+@media (max-width: 600px) {
+  .inv-vehicle-foreign {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  /* At 390 px the button goes under the field, full width (`MVehiculeReelles`). */
+  .inv-vehicle-search {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  /* The day's cap: its two ways out stacked, full width (D1 (suite) v28 `MVehiculeEtatsCoeur`). */
+  .inv-vehicle-capped .iv-banner__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+.inv-vehicle-foreign-help {
+  margin-top: -8px;
+}

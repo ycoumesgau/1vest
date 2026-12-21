@@ -1,0 +1,581 @@
+/*
+ * The back office's layout glue (issue #138), taken from the frozen canvas of pass D3 (v92,
+ * `bo.css` of its generator): placements only. Every colour, radius, shadow and type size comes
+ * from the tokens and components of the "1vest" design system, through `@1vest/ui`.
+ */
+
+/* The page body of the canvas: 32 px at the sides on a desktop, one column of blocks. */
+.iv-webshell:not(.iv-webshell--drawer) .iv-webshell__body {
+  padding: 24px 32px 32px;
+}
+.bo-page {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+  text-wrap: pretty;
+}
+
+/* The top bar stays at the window's top; the demonstration banner scrolls away with the page
+   (D3 `bo.css`, owner's rule of 27/11). What hangs from the bar starts under it, never over it
+   (`--iv-sticky-top`, the bar's bottom edge in the window, kept by `StickyBar`): before the
+   script, the top of the page as D3 draws it (the banner, 36 px, then the bar, 64 px).
+   The bar is on layer 5: over a row's panel (4), which starts under it, so that its own menus
+   (the bell, the account, the search's list) open over the panel as before; under the drawer,
+   lifted with its scrim (6, 7), and the modals (20), which cover the banner and the bar. */
+:root {
+  --iv-sticky-top: calc(36px + 64px);
+  scroll-padding-top: var(--iv-sticky-top);
+}
+.iv-webshell--page .iv-webshell__main > .iv-webshell__top {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+.iv-webshell--page.iv-webshell--drawer > .iv-webshell__scrim {
+  z-index: 6;
+}
+.iv-webshell--page.iv-webshell--drawer > .iv-sidenav,
+.iv-webshell--page.iv-webshell--drawer .iv-webshell__row > .iv-sidenav {
+  z-index: 7;
+}
+/* Under 600 px a row's panel is a sheet of the window's whole width (the kit's RowPanel is a
+   desk part there): it covers the banner and the bar from the window's top, as it did before
+   the bar stayed (D3 draws the back office at 1440 px only). */
+@media (max-width: 599.98px) {
+  .iv-rowpanel {
+    inset-block-start: 0;
+    /* Above the bar, which stays (z-index 4), as the sheet starts at the window's top. */
+    z-index: 5;
+  }
+}
+
+/* ---- Page furniture ---- */
+.bo-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px 24px;
+}
+.bo-head > .iv-link--back {
+  align-self: center;
+}
+.bo-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+.bo-filters {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px 16px;
+  min-width: 0;
+}
+.bo-filters .iv-field {
+  flex: 0 1 156px;
+  width: auto;
+}
+.bo-filters .iv-check {
+  padding: 10px 0;
+}
+.bo-mine {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.bo-mine__label {
+  font: 400 0.8125rem / 1.385 var(--font-text);
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+.bo-cols {
+  display: grid;
+  gap: 24px;
+  align-items: start;
+}
+.bo-cols--2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.bo-cols--3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.bo-cols--stretch {
+  align-items: stretch;
+}
+.bo-cols--stretch > .iv-box {
+  display: flex;
+  flex-direction: column;
+}
+.bo-cols--stretch > .iv-box > .iv-box__foot {
+  margin-top: auto;
+  padding-top: 16px;
+}
+.iv-kv.bo-kv-top {
+  margin-top: 12px;
+}
+.bo-cols--side {
+  grid-template-columns: minmax(0, 1fr) 380px;
+}
+.bo-cols--form {
+  grid-template-columns: minmax(0, 640px) minmax(0, 1fr);
+}
+.bo-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+.bo-stack--lg {
+  gap: 24px;
+}
+.bo-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+/* A row's actions on one line (D3 v190 BO-94 « Modifier » « Retirer »). */
+.bo-row--nowrap {
+  flex-wrap: nowrap;
+}
+.bo-row--nowrap > * {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+.bo-right {
+  margin-inline-start: auto;
+}
+/* A box's lines, one per link, each with its own gestures (D3 v210 BO-42 state 5). */
+.bo-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.bo-lines > li {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.bo-sub {
+  display: block;
+  color: var(--text-muted);
+  font: 400 0.8125rem / 1.385 var(--font-text);
+}
+.bo-pills {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+.bo-pager {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 24px;
+}
+.bo-pager > p {
+  margin: 0;
+}
+.iv-datatable caption {
+  text-wrap: balance;
+}
+.iv-datatable caption small {
+  text-wrap: pretty;
+}
+.iv-queue__actions > form,
+.bo-actions > form,
+.bo-contents {
+  display: contents;
+}
+.bo-nowrap {
+  white-space: nowrap;
+}
+
+/* « À regarder »: the line says what is left to see and opens it; once seen, who saw it and the comment. */
+.iv-checkrow__ack.bo-ack {
+  justify-content: space-between;
+  padding: 8px 12px;
+  font: 400 0.875rem / 1.4 var(--font-text);
+}
+.iv-checkrow__ack.bo-ack--done {
+  background: var(--surface-alt);
+}
+.bo-ack__text {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  flex: 1;
+  min-width: 200px;
+}
+.bo-ack__text > .iv-i {
+  flex: none;
+  margin-top: 2px;
+  color: var(--status-success);
+}
+/* The line open in the panel beside the list (D3 BO-21-regarder). */
+.iv-checkrow.bo-checkrow--open {
+  background: var(--state-selected);
+  box-shadow: inset 4px 0 0 var(--state-selected-indicator);
+}
+
+/* What is left before the decision (RemainingWork): in the head of a record, under a rule. */
+.iv-todo.bo-todo-sep,
+.bo-todo-sep-wrap > .iv-todo {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+/* Amounts of an order: the label on the left, the figure on the right. */
+.iv-kv.bo-kv-num {
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px 16px;
+}
+.iv-kv.bo-kv-num dd {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.iv-kv.bo-kv-side {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+}
+
+/* A specimen of a document with no image: drawn like the identity card specimen. */
+.bo-docspec {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px 24px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-8);
+  background: var(--surface);
+  box-shadow: var(--elevation-1);
+}
+.bo-docspec__head {
+  font: 600 0.8125rem / 1.385 var(--font-text);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+/* The decision's fields (BO-41): a fieldset with no frame of its own, locked while a point is
+   open. */
+fieldset.bo-cols,
+fieldset.bo-locked {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+.bo-subcard {
+  padding: 16px 20px 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-8);
+}
+.bo-subcard__title {
+  margin: 0;
+  font: 600 1rem / 1.375 var(--font-display);
+}
+.iv-input.bo-w-md {
+  max-width: 560px;
+}
+.iv-input.bo-w-sm {
+  max-width: 240px;
+}
+
+@media (max-width: 1199.98px) {
+  .bo-cols--side,
+  .bo-cols--form,
+  .bo-cols--2,
+  .bo-cols--3 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 599.98px) {
+  .bo-head {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  /* D3 v109 `BO-21-papier-390`: the back link and the page's « Actions » share one line. */
+  .bo-head:has(> .iv-link--back) {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+  }
+}
+
+/* A form in a dialog or a panel: its fields take the whole width (D3 `BO-21-refus`). */
+.iv-dialog .bo-stack .iv-field,
+.iv-sidepanel .bo-stack .iv-field {
+  max-width: none;
+  width: 100%;
+}
+
+/* Glue of D3 v92: a field that takes the form column's width, a control that keeps its own. */
+.bo-page .bo-fill {
+  max-width: none;
+}
+.bo-start {
+  align-self: flex-start;
+}
+/* BO-43: the side cards' terms take two fifths (D3 v92). */
+.iv-kv.bo-kv-hit {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+}
+
+/* D3 v111, the phone shell: under 840 px the bar names the application and the page's title
+   heads the content, under the line of the back link and « Actions ». The page's blocks join the
+   content's grid (its 16 px gaps, as the phone frames draw them), that line first. */
+.iv-webshell--drawer .iv-webshell__body > .bo-page {
+  display: contents;
+}
+.iv-webshell--drawer .iv-webshell__body > .bo-page > * {
+  grid-column: 1 / -1;
+}
+.iv-webshell--drawer .iv-webshell__body > .bo-page > .bo-head:has(> .iv-link--back) {
+  order: -1;
+}
+
+/* D3 v127 « Saisir pour le compte de »: an address in the file's fields, and « Reçu le ». */
+.bo-fs {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+.bo-fs > legend {
+  padding: 0 0 4px;
+}
+.bo-fs .bo-fs__lede {
+  margin: 0 0 12px;
+}
+.bo-addr {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) minmax(0, 2fr);
+  gap: 12px 16px;
+}
+.bo-addr > .bo-span {
+  grid-column: 1 / -1;
+}
+.bo-fs > .iv-field__help:last-child {
+  margin-top: 8px;
+}
+.bo-when {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 200px));
+  gap: 16px;
+}
+/* « Au téléphone avec » one person: running text, not a dialog's muted paragraph. */
+.iv-dialog .bo-callee {
+  margin: 4px 0 0;
+  color: var(--text);
+}
+.bo-dlg-why {
+  margin-top: -8px;
+  margin-bottom: 16px;
+}
+/* BO-21 « Saisir pour le compte de » (D3 v128): two columns of fields, of choices. */
+.bo-grid2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 16px;
+  align-items: start;
+}
+.bo-grid2 > .bo-span {
+  grid-column: 1 / -1;
+}
+/* An empty cell, so that a field opens in the right column (D3 v135 « Autre nationalité »). */
+.bo-grid2 > .bo-skip {
+  min-height: 0;
+}
+.bo-radiogrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px 16px;
+}
+/* A phone (D3's `.iv-compact` frames): the postal code and the city, then the country. */
+@media (max-width: 599px) {
+  .bo-grid2,
+  .bo-radiogrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .bo-grid2 > .bo-skip {
+    display: none;
+  }
+  .bo-addr {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  }
+  .bo-addr > .iv-selectbox {
+    grid-column: 1 / -1;
+  }
+}
+
+/* D3 v132 `BO-21-saisir-fiscal-pays`: a box per country of tax residence. */
+.bo-repeat {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  min-inline-size: 0;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-8);
+}
+.bo-repeat__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 32px;
+}
+.bo-repeat__title {
+  margin: 0;
+  color: var(--text);
+  font: 600 0.9375rem / 1.333 var(--font-text);
+}
+.bo-radiorow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+}
+.bo-radiocol {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 4px;
+}
+
+/* D3 v129 `BO-25-relation-sans-fonds`: every firm in force, in two columns; one on a phone. */
+.bo-cards2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+@media (max-width: 599.98px) {
+  .bo-cards2 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* A reason beside a footer's button, said before the click (#897, D3 v205). */
+.bo-foot-why {
+  flex: 1;
+  min-width: 240px;
+}
+
+/* BO-40: a second look's line for who decided first says for whom it is (#897, D3 v205). */
+.iv-queue__for {
+  align-self: center;
+  color: var(--text-muted);
+  font-size: 0.8125rem;
+}
+
+/* BO-80: a head action that cannot run, kept in place with its reason (#897, D3 v205). */
+.bo-head-off {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  max-width: 320px;
+}
+
+/* BO-42 block 1 under 600 px (D3 v218 `BO-42-graphe-390`): the list carries the drawing's tools
+   and legend; the kit shows it and hides the drawing. */
+.bo-graphlist__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 0;
+}
+/* « 1 à décider » and « 1 chez le client » side by side, under the title when room lacks (D3 v228 2). */
+.bo-badges {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.bo-graphlist__add > * {
+  width: 100%;
+}
+.iv-graph__legend.bo-graphlist__legend {
+  padding: 12px 0;
+  border-top: 0;
+  border-bottom: 1px solid var(--border);
+}
+.iv-graphlist ul.bo-graphlist__tree {
+  margin: 8px 0 0;
+  padding: 0;
+  border: 0;
+}
+.bo-graphlist__loose + ul.bo-graphlist__tree {
+  margin-top: 0;
+}
+.bo-graphlist__open {
+  margin-inline-start: auto;
+}
+.iv-graphlist small.bo-graphlist__state {
+  color: var(--text);
+  font-weight: 600;
+}
+/* A node of the list that opens its record (BO-32's group): its name as a link in the text's
+   colour, which keeps its contrast in the dark scheme. */
+.iv-graphlist b > a {
+  color: var(--text);
+}
+.iv-t-label.bo-graphlist__loose {
+  margin: 16px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+/* BO-12 « Pilotage » (D3 v162): a figure's key and value, the value at its width. */
+.bo-pil__kv {
+  margin-top: 16px;
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+/* Its period, at the frame's width: « Du 01/11/2026 au 12/11/2026 » reads whole. */
+.bo-filters .bo-pil__period {
+  flex-basis: 280px;
+}
+
+/* A table's caption that titles a section of the page (BO-12): a heading of level 2 for the
+   outline (RGAA 9.1), in the caption's own type. */
+.iv-datatable caption .bo-caption-h {
+  display: inline;
+  margin: 0;
+  font: inherit;
+  color: inherit;
+}
+
+/* BO-94 while a reset runs (D3 v235, issue #1229): the endless bar on the info banner, and the
+   line past 30 seconds. */
+.iv-banner .iv-progress.bo-progress-run {
+  margin-top: 8px;
+  background: var(--surface);
+}
+.iv-banner .bo-progress-run + .bo-sub {
+  margin: 6px 0 0;
+}
+
+/* BO-42 on a draft (D3 v236, #1238): a block not sent yet keeps its empty state at desk width,
+   and holds one sentence, no icon, on a phone (`BO-42-brouillon-sections-390`). */
+.bo-flush {
+  margin: 0;
+}
+.bo-narrow-only {
+  display: none;
+}
+@media (max-width: 599.98px) {
+  .bo-wide-only {
+    display: none;
+  }
+  .bo-narrow-only {
+    display: block;
+  }
+}

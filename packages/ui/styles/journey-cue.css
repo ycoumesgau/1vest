@@ -1,0 +1,34 @@
+/* ActionCue (D0 v150) in a journey's foot: the cued « Continuer » sits where the plain one does
+   (at the end, after its reason, as the count of what remains does), and fills the foot's width
+   on a phone, its reason above it. */
+.iv-journey__foot > .iv-cue-reason {
+  flex: 0 1 auto;
+  margin-inline-start: auto;
+  text-align: end;
+}
+.iv-journey__foot > .iv-cue:has(> .iv-journey__next) {
+  margin-inline-start: auto;
+}
+.iv-journey__foot > .iv-cue-reason + .iv-cue {
+  margin-inline-start: 0;
+}
+@media (max-width: 599.98px) {
+  .iv-journey__foot > .iv-cue-reason {
+    order: 1;
+    margin: 0 0 4px;
+    text-align: start;
+  }
+  .iv-journey__foot > .iv-cue:has(> .iv-journey__next) {
+    display: flex;
+    margin: 0;
+  }
+}
+.iv-compact .iv-journey__foot > .iv-cue-reason {
+  order: 1;
+  margin: 0 0 4px;
+  text-align: start;
+}
+.iv-compact .iv-journey__foot > .iv-cue:has(> .iv-journey__next) {
+  display: flex;
+  margin: 0;
+}

@@ -1,0 +1,48 @@
+/* BO-85 « Attributions » (D3 v145 `BO-85-attributions`), the canvas's local rules. */
+.bo-lede {
+  flex: 1;
+  min-width: 0;
+  max-width: 72ch;
+  margin: 0;
+  color: var(--text-muted);
+  font: 400 0.9375rem / 1.4 var(--font-text);
+}
+.bo85-units,
+.bo85-since {
+  width: 110px;
+}
+.bo85-origin {
+  width: 330px;
+}
+.bo85-acts {
+  width: 196px;
+}
+.bo85-who {
+  width: 180px;
+}
+.bo85-proof {
+  width: 130px;
+}
+.bo85-row {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.bo85-flat {
+  margin: 0;
+}
+
+/* At phone width, each row of a stacked table is one column (D3 v172 `BO-85-attributions-390`). */
+@media (max-width: 599.98px) {
+  .bo85-stack1.iv-datatable--stack tr {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .bo85-units,
+  .bo85-since,
+  .bo85-origin,
+  .bo85-acts,
+  .bo85-who,
+  .bo85-proof {
+    width: auto;
+  }
+}

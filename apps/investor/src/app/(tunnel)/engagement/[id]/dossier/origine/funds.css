@@ -1,0 +1,21 @@
+/* INV-66 (D1 v269 `OrigineFonds`): the RIB beside what it says, one column on a phone. */
+.inv-eo-account {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+  gap: 32px;
+  align-items: start;
+}
+@media (max-width: 760px) {
+  .inv-eo-account {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+.inv-eo-callback {
+  display: block;
+  margin-top: 8px;
+}
+/* « Les entités du graphe de détention aux liens validés », right under the cards (v46 2). */
+.inv-eo-mark {
+  margin-top: -8px;
+}

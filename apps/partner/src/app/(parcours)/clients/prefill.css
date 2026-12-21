@@ -1,0 +1,77 @@
+/* PAR-22 « Déposer un document existant » and PAR-23 « Vérification du préremplissage » (D2 v153). */
+.par-prefill {
+  display: flex;
+  flex-direction: column;
+}
+.par-prefill__who {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 40px;
+  padding: 16px 24px;
+  margin-bottom: 16px;
+  border-inline-start: 4px solid var(--state-selected-indicator);
+}
+.par-prefill__name {
+  gap: 12px;
+  align-items: center;
+  flex-wrap: nowrap;
+}
+.par-prefill__namebox {
+  gap: 2px;
+}
+.par-prefill__title {
+  gap: 8px;
+  align-items: center;
+}
+.par-prefill__facts {
+  flex: 1 1 520px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 32px;
+  margin: 0;
+}
+.par-prefill__facts > div {
+  min-width: 0;
+}
+.par-prefill__facts dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.par-prefill__body {
+  gap: 20px;
+}
+.par-prefill__todolead {
+  padding: 0 16px;
+}
+.par-prefill__todo {
+  margin: 4px 0 0;
+  padding: 0 16px 0 32px;
+}
+.par-prefill__img {
+  display: block;
+  max-width: none;
+  height: auto;
+  margin: 0 auto;
+  transform-origin: center;
+}
+.par-prefill__doc > .iv-box__head {
+  margin-bottom: 0;
+}
+.par-prefill__left {
+  max-width: 432px;
+  margin-top: 20px;
+}
+.par-prefill__leftfoot {
+  margin-top: 12px;
+}
+.par-prefill__doc,
+.par-prefill__files,
+.par-prefill__refused {
+  gap: 16px;
+}
+.par-prefill__field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}

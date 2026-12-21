@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Core_Id__c</fullName>
+    <description>The id of the contact request in the platform (core, INV-105). External id: the connector upserts on it, so a replayed pull never makes a second case.</description>
+    <label>Core Id</label>
+    <length>36</length>
+    <required>false</required>
+    <type>Text</type>
+    <externalId>true</externalId>
+    <unique>true</unique>
+    <caseSensitive>false</caseSensitive>
+</CustomField>

@@ -1,0 +1,5 @@
+ALTER TABLE "app"."requirement" DROP CONSTRAINT "requirement_rejected_has_reason";--> statement-breakpoint
+ALTER TABLE "app"."requirement" ADD COLUMN "rejection_code" text;--> statement-breakpoint
+ALTER TABLE "app"."requirement" ADD COLUMN "rejection_comment" text;--> statement-breakpoint
+ALTER TABLE "app"."requirement" ADD CONSTRAINT "requirement_rejection_code" CHECK ("app"."requirement"."rejection_code" IS NULL OR "app"."requirement"."rejection_code" IN ('illegible', 'incomplete', 'expired', 'too_old', 'wrong_person', 'declaration_mismatch', 'wrong_type', 'other'));--> statement-breakpoint
+ALTER TABLE "app"."requirement" ADD CONSTRAINT "requirement_rejected_has_reason" CHECK ("app"."requirement"."status" <> 'rejected' OR "app"."requirement"."rejection_reason" IS NOT NULL OR "app"."requirement"."rejection_code" IS NOT NULL);

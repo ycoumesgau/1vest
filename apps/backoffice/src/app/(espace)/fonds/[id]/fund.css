@@ -1,0 +1,113 @@
+/* BO-61 and BO-62 (#572; D3 v152 `BO-61-fonds`, v145 `BO-61-part`, `BO-61-rachats-video`). */
+
+.bo61-facts {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+@media (max-width: 720px) {
+  .bo61-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.bo61-note {
+  flex: 1;
+  min-width: 240px;
+}
+
+/* « Parts »: the code, then its ISIN (D3 v152); stacked as the kit stacks it on a phone. */
+@media (min-width: 721px) {
+  /* Above the kit's side-column rule (2fr 3fr), as the frame draws it. */
+  .iv-pagecols__side .iv-kv.bo61-classes:not(.iv-kv--stacked) {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+}
+
+/* A segmented control keeps its own width in its fieldset (D3 v152 `bo-start`). */
+.iv-fieldset > .bo-start {
+  justify-self: start;
+}
+
+.bo61-wide {
+  max-width: none;
+}
+
+.bo-checkinline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 28px;
+}
+.bo-checkinline > .iv-check {
+  width: auto;
+  flex: none;
+}
+
+.bo62-fund {
+  flex: 0 1 340px;
+  min-width: 0;
+}
+.bo62-classes {
+  align-self: flex-end;
+}
+
+/* A source read from a long address breaks anywhere, so « État » keeps the frame's width. */
+.bo62-source {
+  overflow-wrap: anywhere;
+  min-width: 8rem;
+}
+
+/* « État »: the lock beside « Non modifiable », its line under them (D3 v145 BO-62-vl). */
+.bo62-state {
+  display: flex;
+  gap: 6px;
+  align-items: flex-start;
+  min-width: 11rem;
+}
+
+/* « Qui peut souscrire » and « Ce qui règle les parcours » (#616; D3 v163 `bo.css`). */
+.bo-checkgrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px 24px;
+}
+@media (max-width: 599.98px) {
+  .bo-checkgrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.bo-formsec {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.bo-formsec + .bo-formsec {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+.bo-formsec > h3 {
+  margin: 0;
+  font: 600 1rem / 1.4 var(--font-text);
+}
+.bo-access {
+  margin: 0;
+}
+.bo-access dd small {
+  display: block;
+  color: var(--text-muted);
+  font: 400 0.8125rem / 1.385 var(--font-text);
+}
+fieldset > .iv-field__help {
+  display: block;
+  margin-top: 6px;
+}
+
+/* The class picker scrolls on one line on a phone (D3 v163 `bo-segscroll`). */
+.bo-segscroll {
+  max-width: 100%;
+  overflow-x: auto;
+  flex-wrap: nowrap;
+  align-self: flex-start;
+}
+.bo-segscroll > button {
+  flex: none;
+}

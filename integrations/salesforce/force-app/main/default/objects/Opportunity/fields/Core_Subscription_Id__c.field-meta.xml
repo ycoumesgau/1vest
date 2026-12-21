@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Core_Subscription_Id__c</fullName>
+    <description>The subscription the platform made from this opportunity. Set by « Lancer la souscription ».</description>
+    <label>Id de la souscription</label>
+    <length>36</length>
+    <required>false</required>
+    <type>Text</type>
+    <externalId>true</externalId>
+    <unique>true</unique>
+    <caseSensitive>false</caseSensitive>
+</CustomField>

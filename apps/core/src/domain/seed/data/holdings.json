@@ -1,0 +1,3073 @@
+{
+  "source": "The table of companies, or the sheets of companies, of each fund’s latest periodic report (public register).",
+  "funds": [
+    {
+      "code": "onevest-capital-europe-3",
+      "report": "onevest-capital-europe-3/rapport-de-gestion-au-30-06-2026-parts-l.pdf",
+      "asOf": "2026-06-30",
+      "holdings": [
+        {
+          "name": "Vorudrim",
+          "sector": "Technologies de l'information",
+          "country": "Allemagne",
+          "activity": "Leader mondial dans le développement et la fabrication de systèmes de nanofabrication",
+          "weightBp": 240,
+          "page": 11,
+          "weightBasis": "nav",
+          "activityEn": "World leader in the development and manufacture of nanofabrication systems"
+        },
+        {
+          "name": "Naraequis Group",
+          "sector": "Soins de santé",
+          "country": "Royaume-Uni",
+          "activity": "Services d'éducation spéciale et de soins résidentiels au Royaume-Uni",
+          "weightBp": 150,
+          "page": 11,
+          "weightBasis": "nav",
+          "activityEn": "Special education and residential care services in the United Kingdom"
+        },
+        {
+          "name": "Voracland",
+          "sector": "Consommation discrétionnaire",
+          "country": "Luxembourg",
+          "activity": "Leader international des services de réparation, de remplacement et de recalibrage de vitrages automobiles",
+          "weightBp": 150,
+          "page": 11,
+          "weightBasis": "nav",
+          "activityEn": "International leader in automotive glass repair, replacement and recalibration services"
+        },
+        {
+          "name": "Ravonyx",
+          "sector": "Finance",
+          "country": "Royaume-Uni",
+          "activity": "Plateforme d'assurance automobile, habitation et animaux domestiques",
+          "weightBp": 150,
+          "page": 11,
+          "weightBasis": "nav",
+          "activityEn": "Car, home and pet insurance platform"
+        },
+        {
+          "name": "The Olunyx Company",
+          "sector": "Biens de consommation de base",
+          "country": "Suède",
+          "activity": "Fabricant d'aliments de qualité supérieure pour animaux de compagnie",
+          "weightBp": 140,
+          "page": 11,
+          "weightBasis": "nav",
+          "activityEn": "Manufacturer of premium pet food"
+        },
+        {
+          "name": "Quoridrim",
+          "sector": "Soins de santé",
+          "country": "France",
+          "activity": "Services de soins personnels",
+          "weightBp": 140,
+          "page": 11,
+          "weightBasis": "nav",
+          "activityEn": "Personal care services"
+        },
+        {
+          "name": "Istiotave",
+          "sector": "Finance",
+          "country": "France",
+          "activity": "Courtier en assurance santé et prévoyance pour les travailleurs indépendants et les PME",
+          "weightBp": 140,
+          "page": 11,
+          "weightBasis": "nav",
+          "activityEn": "Health and protection insurance broker for the self-employed and SMEs"
+        },
+        {
+          "name": "Narumund Path",
+          "sector": "Technologies de l'information",
+          "country": "France",
+          "activity": "Groupe spécialisé dans l’intégration et le conseil autour des systèmes d’information RH",
+          "weightBp": 140,
+          "page": 11,
+          "weightBasis": "nav",
+          "activityEn": "Group specialised in HR information systems integration and consulting"
+        },
+        {
+          "name": "Olaegost Logic",
+          "sector": "Technologies de l'information",
+          "country": "Royaume-Uni",
+          "activity": "Principal acteur de la connectivité intelligente sur le marché européen de l'internet des objets",
+          "weightBp": 120,
+          "page": 11,
+          "weightBasis": "nav",
+          "activityEn": "Leading player in smart connectivity on the European internet of things market"
+        },
+        {
+          "name": "Pryephar",
+          "sector": "Technologies de l'information",
+          "country": "France",
+          "activity": "Fournisseur de logiciels AdTech",
+          "weightBp": 120,
+          "page": 11,
+          "weightBasis": "nav",
+          "activityEn": "AdTech software provider"
+        },
+        {
+          "name": "Zeletave Pharma",
+          "sector": "Soins de santé",
+          "country": "France",
+          "activity": "Industrie pharmaceutique spécialisée",
+          "weightBp": 110,
+          "page": 11,
+          "weightBasis": "nav",
+          "activityEn": "Specialised pharmaceutical industry"
+        },
+        {
+          "name": "Briobex",
+          "sector": "Technologies de l'information",
+          "country": "France",
+          "activity": "Solutions logistiques, de transport et d'entreposage",
+          "weightBp": 110,
+          "page": 11,
+          "weightBasis": "nav",
+          "activityEn": "Logistics, transport and warehousing solutions"
+        },
+        {
+          "name": "Pryiquis",
+          "sector": "Industrie",
+          "country": "France",
+          "activity": "Société de conseil en intelligence stratégique",
+          "weightBp": 110,
+          "page": 11,
+          "weightBasis": "nav",
+          "activityEn": "Strategic intelligence consultancy"
+        },
+        {
+          "name": "Pryalore",
+          "sector": "Finance",
+          "country": "France",
+          "activity": "Conseiller financier indépendant proposant des produits d'épargne aux particuliers",
+          "weightBp": 110,
+          "page": 11,
+          "weightBasis": "nav",
+          "activityEn": "Independent financial adviser offering savings products to individuals"
+        },
+        {
+          "name": "Ravequis",
+          "sector": "Services de communication",
+          "country": "France",
+          "activity": "Opérateur de télécommunication B2B",
+          "weightBp": 110,
+          "page": 11,
+          "weightBasis": "nav",
+          "activityEn": "B2B telecommunications operator"
+        }
+      ]
+    },
+    {
+      "code": "onevest-flexible-opportunities-3",
+      "report": "onevest-flexible-opportunities-3/rapport-semestriel-au-30-06-2026-parts-a.pdf",
+      "asOf": "2026-06-30",
+      "holdings": [
+        {
+          "name": "Vorudrim",
+          "sector": "Technologies de l'information",
+          "country": "Allemagne",
+          "activity": "Un des principaux développeurs et fabricants mondiaux de systèmes de nanofabrication",
+          "weightBp": 600,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "One of the world's leading developers and manufacturers of nanofabrication systems"
+        },
+        {
+          "name": "Ravonyx",
+          "sector": "Produits financiers",
+          "country": "Royaume-Uni",
+          "activity": "Plateforme d'assurance automobile, habitation et animaux de compagnie",
+          "weightBp": 500,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Car, home and pet insurance platform"
+        },
+        {
+          "name": "Arduzor",
+          "sector": "Industrie",
+          "country": "France",
+          "activity": "Prestataire de services français en forte croissance dédié à l'aménagement paysager",
+          "weightBp": 400,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Fast-growing French service provider dedicated to landscaping"
+        },
+        {
+          "name": "Oskumund Group",
+          "sector": "Technologies de l'information",
+          "country": "France",
+          "activity": "Fabricant de dispositifs de connectivité pour l'internet, le divertissement à domicile et la mesure de l'énergie",
+          "weightBp": 400,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Manufacturer of connectivity devices for the internet, home entertainment and energy metering"
+        },
+        {
+          "name": "Kelaeprat Group",
+          "sector": "Services de communication",
+          "country": "France",
+          "activity": "Organisation de congrès professionnels médicaux en France",
+          "weightBp": 400,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Organisation of professional medical conferences in France"
+        },
+        {
+          "name": "Quorolore",
+          "sector": "Industrie",
+          "country": "Pays-Bas",
+          "activity": "Services d'essai, d'inspection et de certification pour l'alimentation, la santé, la sécurité et l'environnement",
+          "weightBp": 300,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Testing, inspection and certification services for food, health, safety and the environment"
+        },
+        {
+          "name": "Pryodane",
+          "sector": "Biens de consommation de base",
+          "country": "France",
+          "activity": "Importateur et distributeur de produits alimentaires et industriels",
+          "weightBp": 300,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Importer and distributor of food and industrial products"
+        },
+        {
+          "name": "Wiloulume",
+          "sector": "Santé",
+          "country": "Italie",
+          "activity": "Développe, produit et conditionne des compléments alimentaires, des dispositifs médicaux et des cosmétiques",
+          "weightBp": 300,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Develops, produces and packages food supplements, medical devices and cosmetics"
+        },
+        {
+          "name": "Sololume",
+          "sector": "Industrie",
+          "country": "Suède",
+          "activity": "Leader des solutions d'installations techniques, ainsi que des services et de la maintenance pour les bâtiments dans les pays nordiques",
+          "weightBp": 300,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Leader in technical installation solutions, and in services and maintenance for buildings in the Nordic countries"
+        },
+        {
+          "name": "Zelivald",
+          "sector": "Technologies de l'information",
+          "country": "Royaume-Uni",
+          "activity": "Fournisseur de solutions technologiques éducatives et de logiciels d’apprentissage assisté",
+          "weightBp": 300,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Provider of educational technology solutions and computer-assisted learning software"
+        },
+        {
+          "name": "Jorurond",
+          "sector": "Consommation discrétionnaire",
+          "country": "Espagne",
+          "activity": "Plateforme leader à l’échelle mondiale pour l’enseignement primaire et secondaire",
+          "weightBp": 300,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "World-leading platform for primary and secondary education"
+        },
+        {
+          "name": "Joriobex Group",
+          "sector": "Santé",
+          "country": "France",
+          "activity": "Spécialiste du marché des affaires règlementaires et de la pharmacovigilance pour le compte de grands laboratoires pharmaceutiques",
+          "weightBp": 300,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Specialist in regulatory affairs and pharmacovigilance for large pharmaceutical laboratories"
+        },
+        {
+          "name": "Loruzor",
+          "sector": "Industrie",
+          "country": "France",
+          "activity": "Leader français spécialisé dans l'installation et la maintenance de systèmes de réfrigération",
+          "weightBp": 300,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "French leader specialised in the installation and maintenance of refrigeration systems"
+        },
+        {
+          "name": "Joradane",
+          "sector": "Services de communication",
+          "country": "France",
+          "activity": "Leader mondial de services de communications par satellite",
+          "weightBp": 300,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "World leader in satellite communications services"
+        },
+        {
+          "name": "Narerond",
+          "sector": "Industrie",
+          "country": "Italie",
+          "activity": "Distributeur de pièces détachées pour les engins de chantier",
+          "weightBp": 300,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Distributor of spare parts for construction machinery"
+        }
+      ]
+    },
+    {
+      "code": "qorval-flexible-opportunities-2",
+      "report": "qorval-flexible-opportunities-2/rapport-semestriel-au-30-06-2026-parts-a.pdf",
+      "asOf": "2026-06-30",
+      "holdings": [
+        {
+          "name": "Naraequis Group",
+          "sector": "Soins de santé",
+          "country": "Royaume-Uni",
+          "activity": "Services spécialisés de soins, d'éducation et de santé destiné aux enfants et aux adultes ayant des besoins complexes",
+          "weightBp": 800,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Specialised care, education and health services for children and adults with complex needs"
+        },
+        {
+          "name": "Tanaedane",
+          "sector": "Consommation discrétionnaire",
+          "country": "Italie",
+          "activity": "Marque de maillots de bain pour les professionnels",
+          "weightBp": 500,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Swimwear brand for professionals"
+        },
+        {
+          "name": "Ravirond Education",
+          "sector": "Consommation discrétionnaire",
+          "country": "France",
+          "activity": "Groupe privé d'enseignement secondaire et supérieur",
+          "weightBp": 500,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Private secondary and higher education group"
+        },
+        {
+          "name": "Loroufenn",
+          "sector": "Soins de santé",
+          "country": "France",
+          "activity": "Leader français dans la conception, la fabrication et la commercialisation de dispositifs orthopédiques",
+          "weightBp": 500,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "French leader in the design, manufacture and sale of orthopaedic devices"
+        },
+        {
+          "name": "Narumund Path",
+          "sector": "Technologies de l'information",
+          "country": "France",
+          "activity": "Intégration et conseil autour des systèmes d’information RH",
+          "weightBp": 400,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Integration and consulting for HR information systems"
+        },
+        {
+          "name": "Oskabex",
+          "sector": "Soins de santé",
+          "country": "France",
+          "activity": "Maisons de retraite et services de soins aux seniors",
+          "weightBp": 400,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Retirement homes and care services for older people"
+        },
+        {
+          "name": "Loradrim Informatica",
+          "sector": "Technologies de l'information",
+          "country": "Italie",
+          "activity": "Leader italien de la mise en œuvre et de la gestion d'applications logicielles et de services informatiques",
+          "weightBp": 300,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Italian leader in the implementation and management of software applications and IT services"
+        },
+        {
+          "name": "Melephar",
+          "sector": "Produits financiers",
+          "country": "Luxembourg",
+          "activity": "Fournisseur indépendant de services aux investisseurs au niveau mondial",
+          "weightBp": 300,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Independent global provider of investor services"
+        },
+        {
+          "name": "Zelaevald",
+          "sector": "Consommation discrétionnaire",
+          "country": "France",
+          "activity": "Revendeur de mobil home et exploitant de parcs de vacances",
+          "weightBp": 300,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Mobile home reseller and operator of holiday parks"
+        },
+        {
+          "name": "Zeledane",
+          "sector": "Soins de santé",
+          "country": "France",
+          "activity": "Maisons de retraite et services de soins aux seniors",
+          "weightBp": 300,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Retirement homes and care services for older people"
+        },
+        {
+          "name": "Voracland",
+          "sector": "Consommation discrétionnaire",
+          "country": "Luxembourg",
+          "activity": "Groupe spécialisé dans la réparation et le remplacement de vitrage automobile",
+          "weightBp": 200,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Group specialised in automotive glass repair and replacement"
+        },
+        {
+          "name": "Braephar Partner",
+          "sector": "Produits industriels",
+          "country": "Allemagne",
+          "activity": "Fournisseur de distributeurs de café en entreprise pour les PME",
+          "weightBp": 200,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Provider of office coffee machines for SMEs"
+        },
+        {
+          "name": "Quoridane",
+          "sector": "Technologies de l'information",
+          "country": "États-Unis",
+          "activity": "Fournisseur leader de logiciels de gouvernance, de gestion des risques et de conformité",
+          "weightBp": 200,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Leading provider of governance, risk management and compliance software"
+        },
+        {
+          "name": "Quorelume",
+          "sector": "Immobilier",
+          "country": "France",
+          "activity": "Agence immobilière en ligne avec des agents indépendants",
+          "weightBp": 200,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Online estate agency working with independent agents"
+        },
+        {
+          "name": "Lorounyx",
+          "sector": "Matériaux",
+          "country": "Espagne",
+          "activity": "Producteur d'emballages en plastique",
+          "weightBp": 200,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Producer of plastic packaging"
+        }
+      ]
+    },
+    {
+      "code": "qorval-founders-club",
+      "report": "qorval-founders-club/rapport-semestriel-au-30-06-2026-parts-a.pdf",
+      "asOf": "2026-06-30",
+      "holdings": [
+        {
+          "name": "Vorugost",
+          "sector": "Fintech",
+          "country": "France",
+          "activity": "Solution de paiement fractionné pour les commerçants",
+          "weightBp": 300,
+          "page": 14,
+          "weightBasis": "portfolio_cost",
+          "activityEn": "Split payment solution for merchants"
+        },
+        {
+          "name": "Jorouquis",
+          "sector": "Market Place",
+          "country": "France",
+          "activity": "Plateforme mettant en relation les grandes marques et les commerçants indépendants",
+          "weightBp": 100,
+          "page": 14,
+          "weightBasis": "portfolio_cost",
+          "activityEn": "Platform connecting major brands with independent retailers"
+        },
+        {
+          "name": "Zelistel",
+          "sector": "Internet",
+          "country": "France",
+          "activity": "Plateforme de recrutement pour les entreprises en pénurie de main d’œuvre",
+          "weightBp": 300,
+          "page": 15,
+          "weightBasis": "portfolio_cost",
+          "activityEn": "Recruitment platform for companies short of staff"
+        },
+        {
+          "name": "Wilaestel",
+          "sector": "Marketplace",
+          "country": "France",
+          "activity": "Plateforme de vente en ligne de produits électroniques reconditionnés",
+          "weightBp": 400,
+          "page": 15,
+          "weightBasis": "portfolio_cost",
+          "activityEn": "Online marketplace for refurbished electronics"
+        },
+        {
+          "name": "Istogost",
+          "sector": "Logiciel",
+          "country": "France",
+          "activity": "Logiciel d’optimisation du référencement des sites web de grandes marques",
+          "weightBp": 100,
+          "page": 16,
+          "weightBasis": "portfolio_cost",
+          "activityEn": "Software that optimises the search ranking of major brands’ websites"
+        },
+        {
+          "name": "Istionyx",
+          "sector": "Logiciel",
+          "country": "France",
+          "activity": "Plateforme d’analyse et d’optimisation de l’expérience utilisateur sur le web et le mobile",
+          "weightBp": 800,
+          "page": 16,
+          "weightBasis": "portfolio_cost",
+          "activityEn": "Platform for analysing and optimising the user experience on web and mobile"
+        },
+        {
+          "name": "Ardevald",
+          "sector": "Logiciel",
+          "country": "France",
+          "activity": "Plateforme logicielle d’industrialisation de la data science et de l’intelligence artificielle en entreprise",
+          "weightBp": 300,
+          "page": 17,
+          "weightBasis": "portfolio_cost",
+          "activityEn": "Software platform for industrialising data science and artificial intelligence in companies"
+        },
+        {
+          "name": "Vorinyx",
+          "sector": "Santé",
+          "country": "France",
+          "activity": "Plateforme de services pour les professionnels et les établissements de santé : consultations, échanges avec les patients, collaboration entre soignants",
+          "weightBp": 1100,
+          "page": 17,
+          "weightBasis": "portfolio_cost",
+          "activityEn": "Service platform for healthcare professionals and institutions: consultations, exchanges with patients, collaboration between carers"
+        },
+        {
+          "name": "Vorougost",
+          "sector": "Logiciel",
+          "country": "France",
+          "activity": "Éditeur européen de logiciels de cybersécurité",
+          "weightBp": 100,
+          "page": 18,
+          "weightBasis": "portfolio_cost",
+          "activityEn": "European cybersecurity software publisher"
+        },
+        {
+          "name": "Ravequis",
+          "sector": "Télécommunication",
+          "country": "France",
+          "activity": "Opérateur de services informatiques et télécoms hébergés pour les entreprises et les collectivités",
+          "weightBp": 100,
+          "page": 18,
+          "weightBasis": "portfolio_cost",
+          "activityEn": "Operator of hosted IT and telecoms services for businesses and local authorities"
+        },
+        {
+          "name": "Yaroucland",
+          "sector": "Logiciel",
+          "country": "France",
+          "activity": "Éditeur de logiciels SaaS d’intranet et de communication interne",
+          "weightBp": 300,
+          "page": 19,
+          "weightBasis": "portfolio_cost",
+          "activityEn": "SaaS publisher of intranet and internal communication software"
+        },
+        {
+          "name": "Quoruvix",
+          "sector": "Market Place",
+          "country": "France",
+          "activity": "Plateforme mettant en relation des entreprises avec des indépendants",
+          "weightBp": 700,
+          "page": 19,
+          "weightBasis": "portfolio_cost",
+          "activityEn": "Platform connecting companies with freelancers"
+        },
+        {
+          "name": "Califenn",
+          "sector": "Market Place",
+          "country": "France",
+          "activity": "Plateforme de vente en ligne de produits de bricolage et de jardinage",
+          "weightBp": 200,
+          "page": 20,
+          "weightBasis": "portfolio_cost",
+          "activityEn": "Online marketplace for DIY and gardening products"
+        },
+        {
+          "name": "Havigost",
+          "sector": "Télécommunication",
+          "country": "France",
+          "activity": "Plateforme de communication entre les entreprises et leurs clients, réunissant plusieurs canaux de messagerie dans un seul outil",
+          "weightBp": 200,
+          "page": 20,
+          "weightBasis": "portfolio_cost",
+          "activityEn": "Platform for communication between businesses and their customers, bringing several messaging channels into one tool"
+        },
+        {
+          "name": "Istetave AI",
+          "sector": "Intelligence Artificielle",
+          "country": "France",
+          "activity": "Développeur de modèles d’intelligence artificielle générative",
+          "weightBp": 400,
+          "page": 21,
+          "weightBasis": "portfolio_cost",
+          "activityEn": "Developer of generative artificial intelligence models"
+        },
+        {
+          "name": "Yarouvix",
+          "sector": "Logiciel",
+          "country": "USA",
+          "activity": "Éditeur d’une base de données orientée graphe, pour exploiter les relations entre les données",
+          "weightBp": 200,
+          "page": 21,
+          "weightBasis": "portfolio_cost",
+          "activityEn": "Publisher of a graph database, for making use of the relationships in data"
+        },
+        {
+          "name": "Ardaeprat",
+          "sector": "Internet",
+          "country": "France",
+          "activity": "École de conduite en ligne",
+          "weightBp": 100,
+          "page": 22,
+          "weightBasis": "portfolio_cost",
+          "activityEn": "Online driving school"
+        },
+        {
+          "name": "Galigost",
+          "sector": "Internet",
+          "country": "France",
+          "activity": "Service en ligne qui gère pour les particuliers leurs démarches administratives, contrats et abonnements",
+          "weightBp": 200,
+          "page": 22,
+          "weightBasis": "portfolio_cost",
+          "activityEn": "Online service that handles individuals’ paperwork, contracts and subscriptions"
+        },
+        {
+          "name": "Ravobex",
+          "sector": "Logiciel",
+          "country": "France",
+          "activity": "Solutions intégrées pour les services de ressources humaines des PME",
+          "weightBp": 400,
+          "page": 23,
+          "weightBasis": "portfolio_cost",
+          "activityEn": "Integrated solutions for the HR departments of SMEs"
+        },
+        {
+          "name": "Yaruvix",
+          "sector": "Logiciel",
+          "country": "France",
+          "activity": "Plateforme cloud pour développer et déployer des applications web de façon automatisée",
+          "weightBp": 500,
+          "page": 23,
+          "weightBasis": "portfolio_cost",
+          "activityEn": "Cloud platform for developing and deploying web applications automatically"
+        },
+        {
+          "name": "Meliwick",
+          "sector": "Logiciel",
+          "country": "Allemagne",
+          "activity": "Prestataire de paiement donnant aux sites d’e-commerce l’accès à de nombreuses méthodes de paiement alternatives",
+          "weightBp": 100,
+          "page": 24,
+          "weightBasis": "portfolio_cost",
+          "activityEn": "Payment provider giving e-commerce sites access to many alternative payment methods"
+        },
+        {
+          "name": "Voriotave",
+          "sector": "Logiciel",
+          "country": "France",
+          "activity": "Néo-banque pour les start-ups et les PME",
+          "weightBp": 100,
+          "page": 24,
+          "weightBasis": "portfolio_cost",
+          "activityEn": "Neobank for start-ups and SMEs"
+        },
+        {
+          "name": "Feniolume",
+          "sector": "Fintech",
+          "country": "France",
+          "activity": "Avantages salariés, dont une carte de titres-restaurant",
+          "weightBp": 400,
+          "page": 25,
+          "weightBasis": "portfolio_cost",
+          "activityEn": "Employee benefits, including a meal voucher card"
+        },
+        {
+          "name": "Kelalume Machine",
+          "sector": "Logiciel",
+          "country": "Royaume-Uni",
+          "activity": "Logiciel pour les grandes banques, qui facilite les échanges financiers et les paiements",
+          "weightBp": 100,
+          "page": 25,
+          "weightBasis": "portfolio_cost",
+          "activityEn": "Software for large banks that eases financial exchanges and payments"
+        },
+        {
+          "name": "Istolume Collective",
+          "sector": "Market Place",
+          "country": "France",
+          "activity": "Place de marché de produits d’occasion de luxe et de mode, à l’authenticité contrôlée",
+          "weightBp": 900,
+          "page": 26,
+          "weightBasis": "portfolio_cost",
+          "activityEn": "Marketplace for second-hand luxury and fashion items, with checked authenticity"
+        },
+        {
+          "name": "Galolore",
+          "sector": "Assurtech",
+          "country": "Suisse",
+          "activity": "Plateforme de gestion d’assurance en ligne pour les particuliers et les courtiers",
+          "weightBp": 200,
+          "page": 26,
+          "weightBasis": "portfolio_cost",
+          "activityEn": "Online insurance management platform for individuals and brokers"
+        },
+        {
+          "name": "Keloustel",
+          "sector": "Fintech",
+          "country": "France",
+          "activity": "Crédit à la consommation en ligne",
+          "weightBp": 900,
+          "page": 27,
+          "weightBasis": "portfolio_cost",
+          "activityEn": "Online consumer credit"
+        }
+      ]
+    },
+    {
+      "code": "pacte-avenir-2",
+      "report": "pacte-avenir-2/rapport-semestriel-au-30-06-2026.pdf",
+      "asOf": "2026-06-30",
+      "holdings": [
+        {
+          "name": "Vorudrim",
+          "sector": "Technologies de l'information",
+          "country": "Allemagne",
+          "activity": "Un des principaux développeurs et fabricants mondiaux de systèmes de nanofabrication",
+          "weightBp": 260,
+          "page": 10,
+          "weightBasis": "portfolio_value",
+          "activityEn": "One of the world's leading developers and manufacturers of nanofabrication systems"
+        },
+        {
+          "name": "Quorolore",
+          "sector": "Industrie",
+          "country": "Pays-Bas",
+          "activity": "Services d'essai, d'inspection et de certification pour l'alimentation, la santé, la sécurité et l'environnement",
+          "weightBp": 230,
+          "page": 10,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Testing, inspection and certification services for food, health, safety and the environment"
+        },
+        {
+          "name": "Oskumund Group",
+          "sector": "Technologies de l'information",
+          "country": "France",
+          "activity": "Fabricant de dispositifs de connectivité pour l'internet, le divertissement à domicile et la mesure de l'énergie",
+          "weightBp": 170,
+          "page": 10,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Manufacturer of connectivity devices for the internet, home entertainment and energy metering"
+        },
+        {
+          "name": "Arduzor",
+          "sector": "Industrie",
+          "country": "France",
+          "activity": "Prestataire de services français en forte croissance dédié à l'aménagement paysager",
+          "weightBp": 170,
+          "page": 10,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Fast-growing French service provider dedicated to landscaping"
+        },
+        {
+          "name": "Ravirond Education",
+          "sector": "Consommation discrétionnaire",
+          "country": "France",
+          "activity": "Groupe privé d'enseignement secondaire et supérieur",
+          "weightBp": 170,
+          "page": 10,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Private secondary and higher education group"
+        },
+        {
+          "name": "Kelaeprat Group",
+          "sector": "Services de communication",
+          "country": "France",
+          "activity": "Organisation de congrès professionnels médicaux en France",
+          "weightBp": 160,
+          "page": 10,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Organisation of professional medical conferences in France"
+        },
+        {
+          "name": "Loruzor",
+          "sector": "Industrie",
+          "country": "France",
+          "activity": "Leader français spécialisé dans l'installation et la maintenance de systèmes de réfrigération",
+          "weightBp": 150,
+          "page": 10,
+          "weightBasis": "portfolio_value",
+          "activityEn": "French leader specialised in the installation and maintenance of refrigeration systems"
+        },
+        {
+          "name": "Zelivald",
+          "sector": "Technologies de l'information",
+          "country": "Royaume-Uni",
+          "activity": "Fournisseur de solutions technologiques éducatives et de logiciels d’apprentissage assisté",
+          "weightBp": 140,
+          "page": 10,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Provider of educational technology solutions and computer-assisted learning software"
+        },
+        {
+          "name": "Sololume",
+          "sector": "Industrie",
+          "country": "Suède",
+          "activity": "Leader des solutions d'installations techniques, ainsi que des services et de la maintenance pour les bâtiments dans les pays nordiques",
+          "weightBp": 130,
+          "page": 10,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Leader in technical installation solutions, and in services and maintenance for buildings in the Nordic countries"
+        },
+        {
+          "name": "Pryodane",
+          "sector": "Produits de première nécessité",
+          "country": "France",
+          "activity": "Importateur et distributeur de produits alimentaires et industriels",
+          "weightBp": 130,
+          "page": 10,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Importer and distributor of food and industrial products"
+        },
+        {
+          "name": "Wiloulume",
+          "sector": "Soins de santé",
+          "country": "Italie",
+          "activity": "Développeur, producteur et conditionneur de compléments alimentaires, de dispositifs médicaux et de cosmétiques",
+          "weightBp": 130,
+          "page": 10,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Developer, producer and packager of food supplements, medical devices and cosmetics"
+        },
+        {
+          "name": "Jorurond",
+          "sector": "Consommation discrétionnaire",
+          "country": "Espagne",
+          "activity": "Plateforme leader à l’échelle mondiale pour l’enseignement primaire et secondaire",
+          "weightBp": 110,
+          "page": 10,
+          "weightBasis": "portfolio_value",
+          "activityEn": "World-leading platform for primary and secondary education"
+        },
+        {
+          "name": "Keliolore Group",
+          "sector": "Immobilier",
+          "country": "Finlande",
+          "activity": "Principal fournisseur nordique de services d'entretien immobilier destinés aux propriétaires de biens immobiliers résidentiels et commerciaux",
+          "weightBp": 110,
+          "page": 10,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Leading Nordic provider of property maintenance services for owners of residential and commercial property"
+        },
+        {
+          "name": "Joriobex Group",
+          "sector": "Soins de santé",
+          "country": "France",
+          "activity": "Spécialiste du marché des affaires règlementaires et de la pharmacovigilance pour le compte de grands laboratoires pharmaceutiques",
+          "weightBp": 110,
+          "page": 10,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Specialist in regulatory affairs and pharmacovigilance for large pharmaceutical laboratories"
+        },
+        {
+          "name": "Joradane",
+          "sector": "Services de communication",
+          "country": "France",
+          "activity": "Leader mondial de services de communication par satellite",
+          "weightBp": 100,
+          "page": 10,
+          "weightBasis": "portfolio_value",
+          "activityEn": "World leader in satellite communication services"
+        }
+      ]
+    },
+    {
+      "code": "qorval-patrimoine-2017",
+      "report": "qorval-patrimoine-2017/rapport-semestriel-au-30-06-2026.pdf",
+      "asOf": "2026-06-30",
+      "holdings": [
+        {
+          "name": "Feniolume",
+          "sector": "Services aux entreprises",
+          "country": "France",
+          "activity": "Carte et plateforme d'avantages salariés (titres-restaurant, cadeaux)",
+          "weightBp": 3090,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Employee benefits card and platform (meal vouchers, gifts)"
+        },
+        {
+          "name": "Yarolore",
+          "sector": "Santé",
+          "country": "Danemark",
+          "activity": "Plateforme d'IA destinée aux développeurs du secteur de la santé et des sciences de la vie",
+          "weightBp": 1180,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "AI platform for developers in healthcare and the life sciences"
+        },
+        {
+          "name": "Pryocland Games",
+          "sector": "Technologie & IA",
+          "country": "France",
+          "activity": "Plateforme de création et publication de jeux mobiles pour développeurs",
+          "weightBp": 1160,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Platform for creating and publishing mobile games for developers"
+        },
+        {
+          "name": "Quoruvix",
+          "sector": "Services aux entreprises",
+          "country": "France",
+          "activity": "Marketplace de freelances dans le secteur du digital en Europe",
+          "weightBp": 1040,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Marketplace for digital freelancers in Europe"
+        },
+        {
+          "name": "Wilivald",
+          "sector": "Services aux entreprises",
+          "country": "France",
+          "activity": "Mutualisation de stocks en temps réel entre e-commerçants",
+          "weightBp": 480,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Real-time stock pooling between online retailers"
+        },
+        {
+          "name": "Istogost",
+          "sector": "Technologie & IA",
+          "country": "France",
+          "activity": "Plateforme d'optimisation du référencement naturel pour entreprises",
+          "weightBp": 410,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Platform optimising organic search ranking for companies"
+        },
+        {
+          "name": "Meludrim.fr",
+          "sector": "Services aux entreprises",
+          "country": "France",
+          "activity": "Courtage en assurance en ligne pour TPE et indépendants",
+          "weightBp": 330,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Online insurance brokerage for very small businesses and the self-employed"
+        },
+        {
+          "name": "Havamund Therapeutics",
+          "sector": "Santé",
+          "country": "Pays-Bas",
+          "activity": "Thérapies géniques contre les maladies neurodégénératives rares",
+          "weightBp": 320,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Gene therapies for rare neurodegenerative diseases"
+        },
+        {
+          "name": "Oliotave",
+          "sector": "Technologie & IA",
+          "country": "France",
+          "activity": "Application de rencontres amicales pour les adolescents",
+          "weightBp": 300,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Friendship app for teenagers"
+        },
+        {
+          "name": "Zelistel",
+          "sector": "Services aux entreprises",
+          "country": "France",
+          "activity": "Plateforme RH de mobilité internationale pour salariés et entreprises",
+          "weightBp": 220,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "HR platform for international mobility, for employees and companies"
+        },
+        {
+          "name": "Lorilore",
+          "sector": "Santé",
+          "country": "Royaume-Uni",
+          "activity": "Logiciel de partage sécurisé de données biomédicales et génétiques",
+          "weightBp": 220,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Software for the secure sharing of biomedical and genetic data"
+        },
+        {
+          "name": "Dorecland Media",
+          "sector": "Technologie & IA",
+          "country": "France",
+          "activity": "Éditeur d'applications mobiles musique, photo, vidéo et dessin",
+          "weightBp": 210,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Publisher of mobile apps for music, photos, video and drawing"
+        },
+        {
+          "name": "Elvecland",
+          "sector": "Energie & Industrie",
+          "country": "France",
+          "activity": "Logements meublés en coliving dans les grandes villes européennes",
+          "weightBp": 190,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Furnished coliving housing in major European cities"
+        },
+        {
+          "name": "Quorawick",
+          "sector": "Technologie & IA",
+          "country": "France",
+          "activity": "Outils d'intelligence artificielle pour la photographie professionnelle et la création visuelle",
+          "weightBp": 190,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Artificial intelligence tools for professional photography and visual creation"
+        },
+        {
+          "name": "Dorunyx",
+          "sector": "Technologie & IA",
+          "country": "Royaume-Uni",
+          "activity": "Publicité mobile ciblée sans données personnelles, basée sur l'IA",
+          "weightBp": 150,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "AI-based targeted mobile advertising without personal data"
+        },
+        {
+          "name": "Pryiovald",
+          "sector": "Services aux entreprises",
+          "country": "France",
+          "activity": "Plateforme de réservation d'événements professionnels pour entreprises",
+          "weightBp": 110,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Booking platform for business events for companies"
+        },
+        {
+          "name": "Melubex",
+          "sector": "Services aux entreprises",
+          "country": "France",
+          "activity": "Plateforme de création de sites web et gestion de contenu",
+          "weightBp": 100,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Platform for building websites and managing content"
+        },
+        {
+          "name": "Joraebex",
+          "sector": "Energie & Industrie",
+          "country": "Allemagne",
+          "activity": "Production d'hydrogène vert par électrolyse haute température",
+          "weightBp": 100,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Green hydrogen production through high-temperature electrolysis"
+        },
+        {
+          "name": "Ulufenn Therapeutics",
+          "sector": "Santé",
+          "country": "France",
+          "activity": "Thérapie génique pour maladies rares de la rétine et du cerveau",
+          "weightBp": 90,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Gene therapy for rare diseases of the retina and brain"
+        },
+        {
+          "name": "Calaebex",
+          "sector": "Santé",
+          "country": "France",
+          "activity": "Capteurs médicaux miniaturisés pour interventions neurologiques en temps réel",
+          "weightBp": 60,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Miniaturised medical sensors for real-time neurological procedures"
+        },
+        {
+          "name": "Melouvix Nautical",
+          "sector": "Energie & Industrie",
+          "country": "Etats-Unis",
+          "activity": "Plateforme de données IA pour le fret maritime",
+          "weightBp": 50,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "AI data platform for sea freight"
+        },
+        {
+          "name": "Yarerond",
+          "sector": "Santé",
+          "country": "France",
+          "activity": "Plateforme de coordination du transport médical pour patients",
+          "weightBp": 10,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Platform coordinating medical transport for patients"
+        },
+        {
+          "name": "Quoralore",
+          "sector": "Santé",
+          "country": "France",
+          "activity": "Simulation chirurgicale par impression 3D d'organes patients (activité arrêtée)",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Surgical simulation by 3D printing of patients' organs (activity discontinued)"
+        },
+        {
+          "name": "Melinyx",
+          "sector": "Services aux entreprises",
+          "country": "Espagne",
+          "activity": "E-commerce de fleurs reliant producteurs et consommateurs en Europe",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Flower e-commerce connecting growers and consumers in Europe"
+        },
+        {
+          "name": "Istostel",
+          "sector": "Services aux entreprises",
+          "country": "France",
+          "activity": "Logistique externalisée pour e-commerçants (stockage, expédition)",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Outsourced logistics for online retailers (storage, shipping)"
+        },
+        {
+          "name": "Pryounyx",
+          "sector": "Défense & Souveraineté",
+          "country": "France",
+          "activity": "Lancement de satellites depuis un avion en vol et nettoyage spatial",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Satellite launches from an aircraft in flight, and space debris removal"
+        },
+        {
+          "name": "Naraedane",
+          "sector": "Technologie & IA",
+          "country": "France",
+          "activity": "Plateforme de podcasts et agence de presse digitale",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Podcast platform and digital news agency"
+        },
+        {
+          "name": "Califenn",
+          "sector": "Services aux entreprises",
+          "country": "France",
+          "activity": "Place de marché e-commerce bricolage, maison et jardinage en Europe",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "DIY, home and garden e-commerce marketplace in Europe"
+        },
+        {
+          "name": "Feniwick",
+          "sector": "Energie & Industrie",
+          "country": "France",
+          "activity": "Production de protéines et engrais durables à base d'insectes",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Production of sustainable insect-based proteins and fertilisers"
+        }
+      ]
+    },
+    {
+      "code": "qorval-patrimoine-2019",
+      "report": "qorval-patrimoine-2019/rapport-semestriel-au-30-06-2026.pdf",
+      "asOf": "2026-06-30",
+      "holdings": [
+        {
+          "name": "Wilivald",
+          "sector": "Marketplace",
+          "country": "France",
+          "activity": "Mutualisation de stocks en temps réel entre e-commerçants",
+          "weightBp": 1620,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Real-time stock pooling between online retailers"
+        },
+        {
+          "name": "Wilavald",
+          "sector": "Smart City",
+          "country": "Allemagne",
+          "activity": "Mobilité autonome avec conduite à distance de véhicules",
+          "weightBp": 1390,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Autonomous mobility with remote driving of vehicles"
+        },
+        {
+          "name": "Vorugost",
+          "sector": "Fintech",
+          "country": "France",
+          "activity": "Solution de paiement fractionné et différé pour commerçants",
+          "weightBp": 1370,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Split and deferred payment solution for merchants"
+        },
+        {
+          "name": "Oskolore",
+          "sector": "Santé",
+          "country": "Pays-Bas",
+          "activity": "Biotech développant un traitement oral contre l’angio-œdème héréditaire",
+          "weightBp": 990,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Biotech developing an oral treatment for hereditary angioedema"
+        },
+        {
+          "name": "Feniolume",
+          "sector": "Fintech",
+          "country": "France",
+          "activity": "Carte et plateforme d’avantages salariés (titres-restaurant, cadeaux)",
+          "weightBp": 820,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Employee benefits card and platform (meal vouchers, gifts)"
+        },
+        {
+          "name": "Fenevix Medical",
+          "sector": "Santé",
+          "country": "Allemagne",
+          "activity": "Réseau de cabinets médicaux connectés en Allemagne",
+          "weightBp": 720,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Network of connected medical practices in Germany"
+        },
+        {
+          "name": "Lorilore",
+          "sector": "Santé",
+          "country": "Royaume-Uni",
+          "activity": "Logiciel de partage sécurisé de données biomédicales et génétiques",
+          "weightBp": 710,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Software for the secure sharing of biomedical and genetic data"
+        },
+        {
+          "name": "Istaquis Health Technologies",
+          "sector": "Santé",
+          "country": "Portugal",
+          "activity": "Plateforme numérique d’aide au traitement des maladies chroniques",
+          "weightBp": 690,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Digital platform helping to treat chronic diseases"
+        },
+        {
+          "name": "Tanouvix",
+          "sector": "Fintech",
+          "country": "France",
+          "activity": "Services financiers crypto : market making et trading pour émetteurs",
+          "weightBp": 670,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Crypto financial services: market making and trading for issuers"
+        },
+        {
+          "name": "Vorilore",
+          "sector": "Cybersécurité",
+          "country": "France",
+          "activity": "Cybersécurité : détection de secrets sensibles dans le code source",
+          "weightBp": 480,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Cybersecurity: detection of sensitive secrets in source code"
+        },
+        {
+          "name": "Melubex",
+          "sector": "SAAS",
+          "country": "France",
+          "activity": "CMS headless SaaS pour création de sites web et gestion de contenu",
+          "weightBp": 350,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Headless SaaS CMS for building websites and managing content"
+        },
+        {
+          "name": "Istogost",
+          "sector": "SAAS",
+          "country": "France",
+          "activity": "Plateforme SEO d’optimisation du référencement naturel pour entreprises",
+          "weightBp": 200,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "SEO platform optimising organic search ranking for companies"
+        },
+        {
+          "name": "Melinyx",
+          "sector": "Marketplace",
+          "country": "Espagne",
+          "activity": "E-commerce de fleurs reliant producteurs et consommateurs en Europe",
+          "weightBp": 0,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Flower e-commerce connecting growers and consumers in Europe"
+        },
+        {
+          "name": "Istostel",
+          "sector": "Smart City",
+          "country": "France",
+          "activity": "Logistique externalisée pour e-commerçants (stockage, expédition)",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Outsourced logistics for online retailers (storage, shipping)"
+        },
+        {
+          "name": "Joriquis",
+          "sector": "Fintech",
+          "country": "Lituanie",
+          "activity": "Infrastructure de paiement par virement pour commerces en ligne/physique",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Bank-transfer payment infrastructure for online and physical shops"
+        },
+        {
+          "name": "Ulawick",
+          "sector": "Santé",
+          "country": "Suède",
+          "activity": "Biotech suédoise traitant les maladies métaboliques rares (oxalate)",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Swedish biotech treating rare metabolic diseases (oxalate)"
+        },
+        {
+          "name": "Pryizor",
+          "sector": "Smart City",
+          "country": "France",
+          "activity": "Contenants réutilisables et consignés pour la restauration zéro déchet",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Reusable deposit-return containers for zero-waste food service"
+        }
+      ]
+    },
+    {
+      "code": "qorval-patrimoine-2020",
+      "report": "qorval-patrimoine-2020/rapport-semestriel-au-30-06-2026.pdf",
+      "asOf": "2026-06-30",
+      "holdings": [
+        {
+          "name": "Wilavald",
+          "sector": "Smart City",
+          "country": "Allemagne",
+          "activity": "Mobilité autonome avec conduite à distance de véhicules",
+          "weightBp": 1850,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Autonomous mobility with remote driving of vehicles"
+        },
+        {
+          "name": "Elvecland",
+          "sector": "Smart City",
+          "country": "France",
+          "activity": "Logements meublés en coliving dans les grandes villes européennes",
+          "weightBp": 1140,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Furnished coliving housing in major European cities"
+        },
+        {
+          "name": "Vorilore",
+          "sector": "Cybersécurité",
+          "country": "France",
+          "activity": "Cybersécurité : détection de secrets sensibles dans le code source",
+          "weightBp": 1100,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Cybersecurity: detection of sensitive secrets in source code"
+        },
+        {
+          "name": "Tanizor",
+          "sector": "Smart City",
+          "country": "France",
+          "activity": "Réseau de recharge ultra-rapide pour véhicules électriques urbains",
+          "weightBp": 970,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Ultra-fast charging network for urban electric vehicles"
+        },
+        {
+          "name": "Tanouvix",
+          "sector": "Fintech",
+          "country": "France",
+          "activity": "Services financiers crypto : market making et trading pour émetteurs",
+          "weightBp": 880,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Crypto financial services: market making and trading for issuers"
+        },
+        {
+          "name": "Istetave AI",
+          "sector": "IA",
+          "country": "France",
+          "activity": "Développement de modèles d’intelligence artificielle générative",
+          "weightBp": 720,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Development of generative artificial intelligence models"
+        },
+        {
+          "name": "Pryocland Games",
+          "sector": "Apps et gaming",
+          "country": "France",
+          "activity": "Plateforme de création et publication de jeux mobiles pour développeurs",
+          "weightBp": 610,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Platform for creating and publishing mobile games for developers"
+        },
+        {
+          "name": "Tanalore",
+          "sector": "SAAS",
+          "country": "France",
+          "activity": "Stockage cloud intelligent et sécurisé pour gros volumes de données",
+          "weightBp": 490,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Smart, secure cloud storage for large volumes of data"
+        },
+        {
+          "name": "Zelouvix",
+          "sector": "Robotique",
+          "country": "France",
+          "activity": "Exosquelettes permettant aux paraplégiques de marcher et robots humanoïdes",
+          "weightBp": 430,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Exoskeletons enabling paraplegics to walk, and humanoid robots"
+        },
+        {
+          "name": "Ardobex",
+          "sector": "Technologie spatiale",
+          "country": "France",
+          "activity": "Moteurs électriques pour petits satellites et mobilité spatiale",
+          "weightBp": 320,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Electric motors for small satellites and space mobility"
+        },
+        {
+          "name": "Melidrim",
+          "sector": "Marketplace",
+          "country": "France",
+          "activity": "Marketplace en ligne de produits agricoles pour agriculteurs européens",
+          "weightBp": 300,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Online marketplace of farm products for European farmers"
+        },
+        {
+          "name": "Zelioquis Hôtels",
+          "sector": "Hôtellerie",
+          "country": "France",
+          "activity": "Chaîne d’hôtels 4 étoiles avec concept club et co-working",
+          "weightBp": 260,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Chain of 4-star hotels with a club and co-working concept"
+        },
+        {
+          "name": "Pryacland Therapeutics",
+          "sector": "Santé",
+          "country": "Espagne",
+          "activity": "Biotech développant un traitement pour l’adrénoleucodystrophie",
+          "weightBp": 240,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Biotech developing a treatment for adrenoleukodystrophy"
+        },
+        {
+          "name": "Istogost",
+          "sector": "SAAS",
+          "country": "France",
+          "activity": "Plateforme SEO d’optimisation du référencement naturel pour entreprises",
+          "weightBp": 230,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "SEO platform optimising organic search ranking for companies"
+        },
+        {
+          "name": "Oskaevix",
+          "sector": "Santé",
+          "country": "France",
+          "activity": "Rééducation musicale pour enfants avec troubles de l’apprentissage",
+          "weightBp": 160,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Music-based rehabilitation for children with learning disorders"
+        },
+        {
+          "name": "Quorilume",
+          "sector": "IA",
+          "country": "Allemagne",
+          "activity": "Automatisation no-code des processus via IA visuelle",
+          "weightBp": 120,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "No-code process automation through visual AI"
+        },
+        {
+          "name": "Ulaegost Pharma",
+          "sector": "Santé",
+          "country": "Pays-Bas",
+          "activity": "Biotech développant une protéine thérapeutique anti-inflammatoire",
+          "weightBp": 90,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Biotech developing an anti-inflammatory therapeutic protein"
+        },
+        {
+          "name": "Feniovald",
+          "sector": "Smart City",
+          "country": "France",
+          "activity": "Application all-in-one pour le bien-être au travail et dans l’habitat",
+          "weightBp": 80,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "All-in-one app for well-being at work and at home"
+        },
+        {
+          "name": "Ulaebex",
+          "sector": "Smart City",
+          "country": "France",
+          "activity": "Logiciel de gestion logistique pour optimiser entrepôts et inventaires",
+          "weightBp": 20,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Logistics management software to optimise warehouses and inventories"
+        },
+        {
+          "name": "Melinyx",
+          "sector": "Marketplace",
+          "country": "Espagne",
+          "activity": "E-commerce de fleurs reliant producteurs et consommateurs en Europe",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Flower e-commerce connecting growers and consumers in Europe"
+        },
+        {
+          "name": "Ravofenn",
+          "sector": "Service",
+          "country": "France",
+          "activity": "Services funéraires digitalisés simplifiant les démarches des familles",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Digital funeral services that simplify the steps for families"
+        },
+        {
+          "name": "Joriquis",
+          "sector": "Fintech",
+          "country": "Lituanie",
+          "activity": "Infrastructure de paiement par virement pour commerces en ligne/physique",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Bank-transfer payment infrastructure for online and physical shops"
+        },
+        {
+          "name": "Voraemund",
+          "sector": "SAAS",
+          "country": "France",
+          "activity": "Plateforme open source de gestion et optimisation d’infrastructure Cloud",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Open-source platform for managing and optimising cloud infrastructure"
+        },
+        {
+          "name": "Pryizor",
+          "sector": "Smart City",
+          "country": "France",
+          "activity": "Contenants réutilisables et consignés pour la restauration zéro déchet",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Reusable deposit-return containers for zero-waste food service"
+        }
+      ]
+    },
+    {
+      "code": "qorval-patrimoine-n-7",
+      "report": "qorval-patrimoine-n-7/rapport-semestriel-au-30-06-2026.pdf",
+      "asOf": "2026-06-30",
+      "holdings": [
+        {
+          "name": "Feniolume",
+          "sector": "Fintech",
+          "country": "France",
+          "activity": "Solution de paiement dématérialisé pour les titres-restaurant et avantages aux salariés",
+          "weightBp": 4300,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Paperless payment solution for meal vouchers and employee benefits"
+        },
+        {
+          "name": "Dorunyx",
+          "sector": "Adtech",
+          "country": "Royaume-Uni",
+          "activity": "Solutions de ciblage publicitaire à destination des développeurs d’applications mobiles.",
+          "weightBp": 920,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Ad-targeting solutions for mobile app developers."
+        },
+        {
+          "name": "Quoruvix",
+          "sector": "Marketplace",
+          "country": "France",
+          "activity": "Plateforme dédiée au recrutement de freelances dans les secteurs de la tech et du marketing",
+          "weightBp": 900,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Platform for recruiting freelancers in tech and marketing"
+        },
+        {
+          "name": "Istogost",
+          "sector": "SAAS",
+          "country": "France",
+          "activity": "Outil d’optimisation pour le référencement naturel des marques et site web",
+          "weightBp": 640,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Search engine optimisation tool for brands and websites"
+        },
+        {
+          "name": "Zelouvix",
+          "sector": "Santé",
+          "country": "France",
+          "activity": "Zelouvix est spécialisée dans la conception d’exosquelettes permettant aux personnes paraplégiques de marcher.",
+          "weightBp": 370,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Zelouvix specialises in designing exoskeletons that enable paraplegic people to walk."
+        },
+        {
+          "name": "Zelistel",
+          "sector": "Service",
+          "country": "France",
+          "activity": "Opérateur de mobilité internationale",
+          "weightBp": 340,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "International mobility operator"
+        },
+        {
+          "name": "Elvecland",
+          "sector": "Smart City",
+          "country": "France",
+          "activity": "Fournisseur de logements en coliving",
+          "weightBp": 300,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Provider of coliving housing"
+        },
+        {
+          "name": "Browick",
+          "sector": "SAAS",
+          "country": "France",
+          "activity": "Service de photographie clé en main, de l’organisation de la prise de vue à la livraison des photos",
+          "weightBp": 290,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Turnkey photography service, from organising the shoot to delivering the photos"
+        },
+        {
+          "name": "Istitave",
+          "sector": "Smart City",
+          "country": "France",
+          "activity": "Plateforme VTC challenger d’Uber, mettant l’accent sur la convivialité et plébiscitée par les « millennials »",
+          "weightBp": 270,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Ride-hailing platform challenging Uber, focused on friendliness and popular with “millennials”"
+        },
+        {
+          "name": "Haviocland Cargo Unlimited",
+          "sector": "Technologie spatiale",
+          "country": "Luxembourg",
+          "activity": "Transport spatial destiné à l’expérimentation scientifique",
+          "weightBp": 230,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Space transport for scientific experiments"
+        },
+        {
+          "name": "Pryiovald",
+          "sector": "Télécom",
+          "country": "France",
+          "activity": "Plateforme en ligne pour la réservation de bureaux et de places de séminaire",
+          "weightBp": 170,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Online platform for booking offices and seminar spaces"
+        },
+        {
+          "name": "Zelioquis Hôtels",
+          "sector": "Hotellerie",
+          "country": "France",
+          "activity": "Chaîne d’hôtels proposant une gamme d’hôtels 4 étoiles designs à un prix accessible pour une clientèle d’affaires et de loisirs.",
+          "weightBp": 170,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Hotel chain offering a range of affordable 4-star design hotels for business and leisure travellers."
+        },
+        {
+          "name": "Fenofenn",
+          "sector": "Télécom",
+          "country": "France",
+          "activity": "Fenofenn Telecom est spécialisée dans le développement et l’édition d’applications mobiles.",
+          "weightBp": 150,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Fenofenn Telecom specialises in developing and publishing mobile applications."
+        },
+        {
+          "name": "Joraebex",
+          "sector": "Smart City",
+          "country": "Allemagne",
+          "activity": "Piles à combustible et électrolyseurs à haute température, pour produire de l’électricité, de la chaleur et de l’hydrogène",
+          "weightBp": 150,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "High-temperature fuel cells and electrolysers, for producing electricity, heat and hydrogen"
+        },
+        {
+          "name": "Dorabex",
+          "sector": "SAAS",
+          "country": "France",
+          "activity": "Application web de conférences en ligne, adaptée à la génération de prospects lors de webinaires",
+          "weightBp": 150,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Web application for online conferences, suited to generating leads during webinars"
+        },
+        {
+          "name": "Braezor",
+          "sector": "Smart City",
+          "country": "France",
+          "activity": "Design et location de lieux pour réunions professionnelles (séminaires…)",
+          "weightBp": 140,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Design and rental of venues for business meetings (seminars…)"
+        },
+        {
+          "name": "Havoutave",
+          "sector": "Foodtech",
+          "country": "Royaume-Uni",
+          "activity": "Produits à base de plantes à destination des consommateurs de viande.",
+          "weightBp": 90,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Plant-based products for meat eaters."
+        },
+        {
+          "name": "Ravivix Script",
+          "sector": "Santé",
+          "country": "France",
+          "activity": "Technologie de synthèse d’ADN qui permet la synthèse d’acides nucléiques longs par méthode enzymatique.",
+          "weightBp": 80,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "DNA synthesis technology enabling the synthesis of long nucleic acids by an enzymatic method."
+        },
+        {
+          "name": "Ulaegost Pharma",
+          "sector": "Santé",
+          "country": "Pays-Bas",
+          "activity": "Société qui développe un nouveau traitement biologique contre l’insuffisance rénale aiguë.",
+          "weightBp": 80,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Company developing a new biological treatment for acute kidney injury."
+        },
+        {
+          "name": "Melouvix Nautical",
+          "sector": "SAAS",
+          "country": "États-Unis",
+          "activity": "Société spécialisée dans le développement, la mise en œuvre et le soutien des solutions qui propulsent le commerce maritime.",
+          "weightBp": 70,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Company specialised in developing, implementing and supporting the solutions that power maritime trade."
+        },
+        {
+          "name": "Joronyx",
+          "sector": "Santé",
+          "country": "Allemagne",
+          "activity": "Développement des thérapies ciblant des antigènes glucidiques spécifiques au cancer.",
+          "weightBp": 70,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Development of therapies targeting cancer-specific carbohydrate antigens."
+        },
+        {
+          "name": "Zelalume / Wilezor",
+          "sector": "Smart City",
+          "country": "Allemagne",
+          "activity": "Entreprise de livraison de plats cuisinés.",
+          "weightBp": 50,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Ready-meal delivery company."
+        },
+        {
+          "name": "Elviozor",
+          "sector": "Média",
+          "country": "France",
+          "activity": "Groupe indépendant de production TV/web/corporate",
+          "weightBp": 30,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Independent TV, web and corporate production group"
+        },
+        {
+          "name": "Ravobex",
+          "sector": "SAAS",
+          "country": "France",
+          "activity": "Logiciel de paie et RH en ligne dédié aux PME européennes",
+          "weightBp": 20,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Online payroll and HR software for European SMEs"
+        },
+        {
+          "name": "Yarerond",
+          "sector": "Santé",
+          "country": "France",
+          "activity": "Réseau de transporteurs sanitaires",
+          "weightBp": 20,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Network of patient transport operators"
+        },
+        {
+          "name": "Melidrim",
+          "sector": "Marketplace",
+          "country": "France",
+          "activity": "Site E-commerce et marketplace spécialisé dans l’agriculture",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "E-commerce site and marketplace specialised in agriculture"
+        },
+        {
+          "name": "Quoralore",
+          "sector": "Santé",
+          "country": "France",
+          "activity": "Impression 3D permettant aux chirurgiens de préparer à l’avance les opérations complexes en reproduisant à l’identique les organes à opérer.",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "3D printing that lets surgeons prepare complex operations in advance by reproducing the organs to be operated on exactly."
+        },
+        {
+          "name": "Ravofenn",
+          "sector": "Service",
+          "country": "France",
+          "activity": "Plateforme d’accompagnement des personnes faisant face au décès d’un proche.",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Platform supporting people facing the death of a loved one."
+        },
+        {
+          "name": "Naraedane",
+          "sector": "Apps et gaming",
+          "country": "France",
+          "activity": "Production audiovisuelle et multimédia, et outils informatiques de diffusion de l’information",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Audiovisual and multimedia production, and software tools for distributing news"
+        },
+        {
+          "name": "Califenn",
+          "sector": "Marketplace",
+          "country": "France",
+          "activity": "Plateforme e-commerce dédiée au bricolage et au jardinage",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "E-commerce platform for DIY and gardening"
+        },
+        {
+          "name": "Ulawick",
+          "sector": "Santé",
+          "country": "Suède",
+          "activity": "Ulawick développe un médicament contre une maladie génétique rare",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Ulawick is developing a medicine for a rare genetic disease"
+        },
+        {
+          "name": "Feniwick",
+          "sector": "Foodtech",
+          "country": "France",
+          "activity": "Fournisseur de nutrition durable à base d’insectes",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Provider of sustainable insect-based nutrition"
+        }
+      ]
+    },
+    {
+      "code": "cap-innovation-2018",
+      "report": "cap-innovation-2018/rapport-semestriel-au-30-06-2026.pdf",
+      "asOf": "2026-06-30",
+      "holdings": [
+        {
+          "name": "Pryocland Games",
+          "sector": "Apps et gaming",
+          "country": "France",
+          "activity": "Plateforme de création et publication de jeux mobiles pour développeurs",
+          "weightBp": 2330,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Platform for creating and publishing mobile games for developers"
+        },
+        {
+          "name": "Yarolore",
+          "sector": "Santé",
+          "country": "Danemark",
+          "activity": "Plateforme d’IA destinée aux développeurs du secteur de la santé et des sciences de la vie",
+          "weightBp": 1450,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "AI platform for developers in healthcare and the life sciences"
+        },
+        {
+          "name": "Quorephar",
+          "sector": "Santé",
+          "country": "France",
+          "activity": "Capteurs médicaux miniaturisés pour interventions neurologiques en temps réel",
+          "weightBp": 1370,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Miniaturised medical sensors for real-time neurological procedures"
+        },
+        {
+          "name": "Quoruvix",
+          "sector": "Marketplace",
+          "country": "France",
+          "activity": "Marketplace de freelances tech et consulting en Europe",
+          "weightBp": 1050,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Marketplace for tech and consulting freelancers in Europe"
+        },
+        {
+          "name": "Wilivald",
+          "sector": "Marketplace",
+          "country": "France",
+          "activity": "Mutualisation de stocks en temps réel entre e-commerçants",
+          "weightBp": 780,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Real-time stock pooling between online retailers"
+        },
+        {
+          "name": "Meludrim.fr",
+          "sector": "Insuretech",
+          "country": "France",
+          "activity": "Courtage en assurance en ligne pour TPE et indépendants",
+          "weightBp": 550,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Online insurance brokerage for very small businesses and the self-employed"
+        },
+        {
+          "name": "Havamund Pharma",
+          "sector": "Santé",
+          "country": "Pays-Bas",
+          "activity": "Thérapies géniques contre les maladies neurodégénératives rares",
+          "weightBp": 520,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Gene therapies for rare neurodegenerative diseases"
+        },
+        {
+          "name": "Oliotave",
+          "sector": "Apps et gaming",
+          "country": "France",
+          "activity": "Application de rencontres amicales pour les adolescents",
+          "weightBp": 500,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Friendship app for teenagers"
+        },
+        {
+          "name": "Dorecland Media",
+          "sector": "Apps et gaming",
+          "country": "France",
+          "activity": "Éditeur d’applications mobiles musique, photo, vidéo et dessin",
+          "weightBp": 350,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Publisher of mobile apps for music, photos, video and drawing"
+        },
+        {
+          "name": "Lorilore",
+          "sector": "Santé",
+          "country": "Royaume-Uni",
+          "activity": "Logiciel de partage sécurisé de données biomédicales et génétiques",
+          "weightBp": 300,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Software for the secure sharing of biomedical and genetic data"
+        },
+        {
+          "name": "Istaquis Health Technologies",
+          "sector": "Santé",
+          "country": "Portugal",
+          "activity": "Plateforme numérique d’aide au traitement des maladies chroniques",
+          "weightBp": 200,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Digital platform helping to treat chronic diseases"
+        },
+        {
+          "name": "New Melubex",
+          "sector": "SAAS",
+          "country": "France",
+          "activity": "CMS headless SaaS pour création de sites web et gestion de contenu",
+          "weightBp": 170,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Headless SaaS CMS for building websites and managing content"
+        },
+        {
+          "name": "Ulaebex",
+          "sector": "Smart City",
+          "country": "France",
+          "activity": "Logiciel de gestion logistique pour optimiser entrepôts et inventaires",
+          "weightBp": 130,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Logistics management software to optimise warehouses and inventories"
+        },
+        {
+          "name": "Ulufenn Therapeutics",
+          "sector": "Santé",
+          "country": "France",
+          "activity": "Thérapie génique pour maladies rares de la rétine et du cerveau",
+          "weightBp": 110,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Gene therapy for rare diseases of the retina and brain"
+        },
+        {
+          "name": "Calaebex",
+          "sector": "Santé",
+          "country": "France",
+          "activity": "Capteurs médicaux minis pour interventions neurologiques en temps réel",
+          "weightBp": 100,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Miniature medical sensors for real-time neurological procedures"
+        },
+        {
+          "name": "Ulaegost Pharma",
+          "sector": "Santé",
+          "country": "Pays-Bas",
+          "activity": "Biotech développant une protéine thérapeutique anti-inflammatoire",
+          "weightBp": 70,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Biotech developing an anti-inflammatory therapeutic protein"
+        },
+        {
+          "name": "Tanodane Invest 1",
+          "sector": "Services",
+          "country": "France",
+          "activity": "Incubateur et accélérateur dédié aux étudiants de l’école 42",
+          "weightBp": 30,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Incubator and accelerator for students of École 42"
+        },
+        {
+          "name": "Istostel",
+          "sector": "Smart City",
+          "country": "France",
+          "activity": "Logistique externalisée pour e-commerçants (stockage, expédition)",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Outsourced logistics for online retailers (storage, shipping)"
+        },
+        {
+          "name": "Pryounyx",
+          "sector": "Technologie spatiale",
+          "country": "France",
+          "activity": "Lancement de satellites depuis un avion en vol et nettoyage spatial",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Satellite launches from an aircraft in flight, and space debris removal"
+        },
+        {
+          "name": "Lorodane",
+          "sector": "Smart City",
+          "country": "Espagne",
+          "activity": "Marketplace digitale connectant expéditeurs et transporteurs routiers",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Digital marketplace connecting shippers and road hauliers"
+        }
+      ]
+    },
+    {
+      "code": "cap-innovation-2019",
+      "report": "cap-innovation-2019/rapport-semestriel-au-30-06-2026.pdf",
+      "asOf": "2026-06-30",
+      "holdings": [
+        {
+          "name": "Wilivald",
+          "sector": "Marketplace",
+          "country": "France",
+          "activity": "Mutualisation de stocks en temps réel entre e-commerçants",
+          "weightBp": 1610,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Real-time stock pooling between online retailers"
+        },
+        {
+          "name": "Wilavald",
+          "sector": "Smart City",
+          "country": "Allemagne",
+          "activity": "Mobilité autonome avec conduite à distance de véhicules",
+          "weightBp": 1400,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Autonomous mobility with remote driving of vehicles"
+        },
+        {
+          "name": "Vorugost",
+          "sector": "Fintech",
+          "country": "France",
+          "activity": "Solution de paiement fractionné et différé pour commerçants",
+          "weightBp": 1360,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Split and deferred payment solution for merchants"
+        },
+        {
+          "name": "Oskolore",
+          "sector": "Santé",
+          "country": "Pays-Bas",
+          "activity": "Biotech développant un traitement oral contre l’angio-œdème héréditaire",
+          "weightBp": 990,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Biotech developing an oral treatment for hereditary angioedema"
+        },
+        {
+          "name": "Feniolume",
+          "sector": "Fintech",
+          "country": "France",
+          "activity": "Carte et plateforme d’avantages salariés (titres-restaurant, cadeaux)",
+          "weightBp": 830,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Employee benefits card and platform (meal vouchers, gifts)"
+        },
+        {
+          "name": "Fenevix Medical",
+          "sector": "Santé",
+          "country": "Allemagne",
+          "activity": "Réseau de cabinets médicaux connectés en Allemagne",
+          "weightBp": 720,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Network of connected medical practices in Germany"
+        },
+        {
+          "name": "Lorilore",
+          "sector": "Santé",
+          "country": "Royaume-Uni",
+          "activity": "Logiciel de partage sécurisé de données biomédicales et génétiques",
+          "weightBp": 710,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Software for the secure sharing of biomedical and genetic data"
+        },
+        {
+          "name": "Istaquis Health Technologies",
+          "sector": "Santé",
+          "country": "Portugal",
+          "activity": "Plateforme numérique d’aide au traitement des maladies chroniques",
+          "weightBp": 700,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Digital platform helping to treat chronic diseases"
+        },
+        {
+          "name": "Tanouvix",
+          "sector": "Fintech",
+          "country": "France",
+          "activity": "Services financiers crypto : market making et trading pour émetteurs",
+          "weightBp": 660,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Crypto financial services: market making and trading for issuers"
+        },
+        {
+          "name": "Vorilore",
+          "sector": "Cybersécurité",
+          "country": "France",
+          "activity": "Cybersécurité : détection de secrets sensibles dans le code source",
+          "weightBp": 480,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Cybersecurity: detection of sensitive secrets in source code"
+        },
+        {
+          "name": "Melubex",
+          "sector": "SAAS",
+          "country": "France",
+          "activity": "CMS headless SaaS pour création de sites web et gestion de contenu",
+          "weightBp": 350,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Headless SaaS CMS for building websites and managing content"
+        },
+        {
+          "name": "Istogost",
+          "sector": "SAAS",
+          "country": "France",
+          "activity": "Plateforme SEO d’optimisation du référencement naturel pour entreprises",
+          "weightBp": 200,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "SEO platform optimising organic search ranking for companies"
+        },
+        {
+          "name": "Melinyx",
+          "sector": "Marketplace",
+          "country": "Espagne",
+          "activity": "E-commerce de fleurs reliant producteurs et consommateurs en Europe",
+          "weightBp": 0,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Flower e-commerce connecting growers and consumers in Europe"
+        },
+        {
+          "name": "Istostel",
+          "sector": "Smart City",
+          "country": "France",
+          "activity": "Logistique externalisée pour e-commerçants (stockage, expédition)",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Outsourced logistics for online retailers (storage, shipping)"
+        },
+        {
+          "name": "Joriquis",
+          "sector": "Fintech",
+          "country": "Lituanie",
+          "activity": "Infrastructure de paiement par virement pour commerces en ligne/physique",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Bank-transfer payment infrastructure for online and physical shops"
+        },
+        {
+          "name": "Ulawick",
+          "sector": "Santé",
+          "country": "Suède",
+          "activity": "Biotech suédoise traitant les maladies métaboliques rares (oxalate)",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Swedish biotech treating rare metabolic diseases (oxalate)"
+        },
+        {
+          "name": "Pryizor",
+          "sector": "Smart City",
+          "country": "France",
+          "activity": "Contenants réutilisables et consignés pour la restauration zéro déchet",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Reusable deposit-return containers for zero-waste food service"
+        }
+      ]
+    },
+    {
+      "code": "cap-innovation-2020",
+      "report": "cap-innovation-2020/rapport-semestriel-au-30-06-2026.pdf",
+      "asOf": "2026-06-30",
+      "holdings": [
+        {
+          "name": "Wilavald",
+          "sector": "Smart City",
+          "country": "Allemagne",
+          "activity": "Mobilité autonome avec conduite à distance de véhicules",
+          "weightBp": 1850,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Autonomous mobility with remote driving of vehicles"
+        },
+        {
+          "name": "Elvecland",
+          "sector": "Smart City",
+          "country": "France",
+          "activity": "Logements meublés en coliving dans les grandes villes européennes",
+          "weightBp": 1140,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Furnished coliving housing in major European cities"
+        },
+        {
+          "name": "Vorilore",
+          "sector": "Cybersécurité",
+          "country": "France",
+          "activity": "Cybersécurité : détection de secrets sensibles dans le code source",
+          "weightBp": 1120,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Cybersecurity: detection of sensitive secrets in source code"
+        },
+        {
+          "name": "Tanizor",
+          "sector": "Smart City",
+          "country": "France",
+          "activity": "Réseau de recharge ultra-rapide pour véhicules électriques urbains",
+          "weightBp": 970,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Ultra-fast charging network for urban electric vehicles"
+        },
+        {
+          "name": "Tanouvix",
+          "sector": "Fintech",
+          "country": "France",
+          "activity": "Services financiers crypto : market making et trading pour émetteurs",
+          "weightBp": 880,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Crypto financial services: market making and trading for issuers"
+        },
+        {
+          "name": "Istetave AI",
+          "sector": "IA",
+          "country": "France",
+          "activity": "Développement de modèles d’intelligence artificielle générative",
+          "weightBp": 720,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Development of generative artificial intelligence models"
+        },
+        {
+          "name": "Pryocland Games",
+          "sector": "Apps et gaming",
+          "country": "France",
+          "activity": "Plateforme de création et publication de jeux mobiles pour développeurs",
+          "weightBp": 610,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Platform for creating and publishing mobile games for developers"
+        },
+        {
+          "name": "Tanalore",
+          "sector": "SAAS",
+          "country": "France",
+          "activity": "Stockage cloud intelligent et sécurisé pour gros volumes de données",
+          "weightBp": 480,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Smart, secure cloud storage for large volumes of data"
+        },
+        {
+          "name": "Zelouvix",
+          "sector": "Robotique",
+          "country": "France",
+          "activity": "Exosquelettes permettant aux paraplégiques de marcher et robots humanoïdes",
+          "weightBp": 430,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Exoskeletons enabling paraplegics to walk, and humanoid robots"
+        },
+        {
+          "name": "Ardobex",
+          "sector": "Technologie spatiale",
+          "country": "France",
+          "activity": "Moteurs électriques pour petits satellites et mobilité spatiale",
+          "weightBp": 320,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Electric motors for small satellites and space mobility"
+        },
+        {
+          "name": "Melidrim",
+          "sector": "Marketplace",
+          "country": "France",
+          "activity": "Marketplace en ligne de produits agricoles pour agriculteurs européens",
+          "weightBp": 300,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Online marketplace of farm products for European farmers"
+        },
+        {
+          "name": "Zelioquis Hôtels",
+          "sector": "Hotellerie",
+          "country": "France",
+          "activity": "Chaîne d’hôtels 4 étoiles avec concept club et co-working",
+          "weightBp": 260,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Chain of 4-star hotels with a club and co-working concept"
+        },
+        {
+          "name": "Pryacland Therapeutics",
+          "sector": "Santé",
+          "country": "Espagne",
+          "activity": "Biotech développant un traitement pour l’adrénoleucodystrophie",
+          "weightBp": 240,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Biotech developing a treatment for adrenoleukodystrophy"
+        },
+        {
+          "name": "Istogost",
+          "sector": "SAAS",
+          "country": "France",
+          "activity": "Plateforme SEO d’optimisation du référencement naturel pour entreprises",
+          "weightBp": 230,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "SEO platform optimising organic search ranking for companies"
+        },
+        {
+          "name": "Oskaevix",
+          "sector": "Santé",
+          "country": "France",
+          "activity": "Rééducation musicale pour enfants avec troubles de l’apprentissage",
+          "weightBp": 160,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Music-based rehabilitation for children with learning disorders"
+        },
+        {
+          "name": "Quorilume",
+          "sector": "IA",
+          "country": "Allemagne",
+          "activity": "Automatisation no-code des processus via IA visuelle",
+          "weightBp": 120,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "No-code process automation through visual AI"
+        },
+        {
+          "name": "Ulaegost Pharma",
+          "sector": "Santé",
+          "country": "Pays-Bas",
+          "activity": "Biotech développant une protéine thérapeutique anti-inflammatoire",
+          "weightBp": 90,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Biotech developing an anti-inflammatory therapeutic protein"
+        },
+        {
+          "name": "Feniovald",
+          "sector": "Smart City",
+          "country": "France",
+          "activity": "Application all-in-one pour le bien-être au travail et dans l’habitat",
+          "weightBp": 80,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "All-in-one app for well-being at work and at home"
+        },
+        {
+          "name": "Ulaebex",
+          "sector": "Smart City",
+          "country": "France",
+          "activity": "Logiciel de gestion logistique pour optimiser entrepôts et inventaires",
+          "weightBp": 20,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Logistics management software to optimise warehouses and inventories"
+        },
+        {
+          "name": "Melinyx",
+          "sector": "Marketplace",
+          "country": "Espagne",
+          "activity": "E-commerce de fleurs reliant producteurs et consommateurs en Europe",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Flower e-commerce connecting growers and consumers in Europe"
+        },
+        {
+          "name": "Ravofenn",
+          "sector": "Service",
+          "country": "France",
+          "activity": "Services funéraires digitalisés simplifiant les démarches des familles",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Digital funeral services that simplify the steps for families"
+        },
+        {
+          "name": "Joriquis",
+          "sector": "Fintech",
+          "country": "Lituanie",
+          "activity": "Infrastructure de paiement par virement pour commerces en ligne/physique",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Bank-transfer payment infrastructure for online and physical shops"
+        },
+        {
+          "name": "Voraemund",
+          "sector": "SAAS",
+          "country": "France",
+          "activity": "Plateforme open source de gestion et optimisation d’infrastructure Cloud",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Open-source platform for managing and optimising cloud infrastructure"
+        },
+        {
+          "name": "Pryizor",
+          "sector": "Smart City",
+          "country": "France",
+          "activity": "Contenants réutilisables et consignés pour la restauration zéro déchet",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Reusable deposit-return containers for zero-waste food service"
+        }
+      ]
+    },
+    {
+      "code": "cap-innovation-patrimoine-n-10",
+      "report": "cap-innovation-patrimoine-n-10/rapport-semestriel-au-30-06-2026.pdf",
+      "asOf": "2026-06-30",
+      "holdings": [
+        {
+          "name": "Feniolume",
+          "sector": "Fintech",
+          "country": "France",
+          "activity": "Solution de paiement dématérialisé pour les titres-restaurant et avantages aux salariés",
+          "weightBp": 4260,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Paperless payment solution for meal vouchers and employee benefits"
+        },
+        {
+          "name": "Dorunyx",
+          "sector": "Adtech",
+          "country": "Royaume-Uni",
+          "activity": "Solutions de ciblage publicitaire à destination des développeurs d’applications mobiles.",
+          "weightBp": 910,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Ad-targeting solutions for mobile app developers."
+        },
+        {
+          "name": "Quoruvix",
+          "sector": "Marketplace",
+          "country": "France",
+          "activity": "Plateforme dédiée au recrutement de freelances dans les secteurs de la tech et du marketing",
+          "weightBp": 880,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Platform for recruiting freelancers in tech and marketing"
+        },
+        {
+          "name": "Istogost",
+          "sector": "SAAS",
+          "country": "France",
+          "activity": "Outil d’optimisation pour le référencement naturel des marques et site web",
+          "weightBp": 630,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Search engine optimisation tool for brands and websites"
+        },
+        {
+          "name": "Zelouvix",
+          "sector": "Robotique",
+          "country": "France",
+          "activity": "Zelouvix est spécialisée dans la conception d’exosquelettes permettant aux personnes paraplégiques de marcher.",
+          "weightBp": 440,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Zelouvix specialises in designing exoskeletons that enable paraplegic people to walk."
+        },
+        {
+          "name": "Zelistel",
+          "sector": "Service",
+          "country": "France",
+          "activity": "Opérateur de mobilité internationale",
+          "weightBp": 340,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "International mobility operator"
+        },
+        {
+          "name": "Istitave",
+          "sector": "Smart City",
+          "country": "France",
+          "activity": "Plateforme VTC challenger d’Uber, mettant l’accent sur la convivialité et plébiscitée par les “millennials”",
+          "weightBp": 310,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Ride-hailing platform challenging Uber, focused on friendliness and popular with “millennials”"
+        },
+        {
+          "name": "Elvecland",
+          "sector": "Smart City",
+          "country": "France",
+          "activity": "Fournisseur de logements en coliving",
+          "weightBp": 290,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Provider of coliving housing"
+        },
+        {
+          "name": "Browick",
+          "sector": "SAAS",
+          "country": "France",
+          "activity": "Service de photographie clé en main, de l’organisation de la prise de vue à la livraison des photos",
+          "weightBp": 290,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Turnkey photography service, from organising the shoot to delivering the photos"
+        },
+        {
+          "name": "Haviocland Cargo",
+          "sector": "Technologie spatiale",
+          "country": "Luxembourg",
+          "activity": "Transport spatial destiné à l’expérimentation scientifique",
+          "weightBp": 200,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Space transport for scientific experiments"
+        },
+        {
+          "name": "Fenofenn",
+          "sector": "Télécom",
+          "country": "France",
+          "activity": "Fenofenn Telecom est spécialisée dans le développement et l’édition d’applications mobiles.",
+          "weightBp": 180,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Fenofenn Telecom specialises in developing and publishing mobile applications."
+        },
+        {
+          "name": "Pryiovald",
+          "sector": "Marketplace",
+          "country": "France",
+          "activity": "Plateforme en ligne pour la réservation de bureaux et de places de séminaire",
+          "weightBp": 160,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Online platform for booking offices and seminar spaces"
+        },
+        {
+          "name": "Joraebex",
+          "sector": "Smart City",
+          "country": "Allemagne",
+          "activity": "Piles à combustible et électrolyseurs à haute température, pour produire de l’électricité, de la chaleur et de l’hydrogène",
+          "weightBp": 150,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "High-temperature fuel cells and electrolysers, for producing electricity, heat and hydrogen"
+        },
+        {
+          "name": "Zelioquis Hôtels",
+          "sector": "Hotellerie",
+          "country": "France",
+          "activity": "Chaîne d’hôtels proposant une gamme d’hôtels 4 étoiles designs à un prix accessible pour une clientèle d’affaires et de loisirs.",
+          "weightBp": 140,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Hotel chain offering a range of affordable 4-star design hotels for business and leisure travellers."
+        },
+        {
+          "name": "Dorabex",
+          "sector": "SAAS",
+          "country": "France",
+          "activity": "Application web de conférences en ligne, adaptée à la génération de prospects lors de webinaires",
+          "weightBp": 120,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Web application for online conferences, suited to generating leads during webinars"
+        },
+        {
+          "name": "Braezor",
+          "sector": "Smart City",
+          "country": "France",
+          "activity": "Design et location de lieux pour réunions professionnelles (séminaires…)",
+          "weightBp": 110,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Design and rental of venues for business meetings (seminars…)"
+        },
+        {
+          "name": "Havoutave",
+          "sector": "Foodtech",
+          "country": "Royaume-Uni",
+          "activity": "Produits à base de plantes à destination des consommateurs de viande.",
+          "weightBp": 110,
+          "page": 5,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Plant-based products for meat eaters."
+        },
+        {
+          "name": "Ravivix Script",
+          "sector": "Santé",
+          "country": "France",
+          "activity": "Technologie de synthèse d’ADN qui permet la synthèse d’acides nucléiques longs par méthode enzymatique.",
+          "weightBp": 100,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "DNA synthesis technology enabling the synthesis of long nucleic acids by an enzymatic method."
+        },
+        {
+          "name": "Ulaegost Pharma",
+          "sector": "Santé",
+          "country": "Pays-Bas",
+          "activity": "Société qui développe un nouveau traitement biologique contre l’insuffisance rénale aiguë.",
+          "weightBp": 90,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Company developing a new biological treatment for acute kidney injury."
+        },
+        {
+          "name": "Joronyx",
+          "sector": "Santé",
+          "country": "Allemagne",
+          "activity": "Développement des thérapies ciblant des antigènes glucidiques spécifiques au cancer.",
+          "weightBp": 80,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Development of therapies targeting cancer-specific carbohydrate antigens."
+        },
+        {
+          "name": "Melouvix Nautical",
+          "sector": "SAAS",
+          "country": "États-Unis",
+          "activity": "Société spécialisée dans le développement, la mise en œuvre et le soutien des solutions qui propulsent le commerce maritime.",
+          "weightBp": 70,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Company specialised in developing, implementing and supporting the solutions that power maritime trade."
+        },
+        {
+          "name": "Wilezor",
+          "sector": "Smart City",
+          "country": "Allemagne",
+          "activity": "Entreprise de livraison de plats cuisinés.",
+          "weightBp": 60,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Ready-meal delivery company."
+        },
+        {
+          "name": "Elviozor",
+          "sector": "Média",
+          "country": "France",
+          "activity": "Groupe indépendant de production TV/web/corporate",
+          "weightBp": 40,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Independent TV, web and corporate production group"
+        },
+        {
+          "name": "Ravobex",
+          "sector": "SAAS",
+          "country": "France",
+          "activity": "Logiciel de paie et RH en ligne dédié aux PME européennes",
+          "weightBp": 30,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Online payroll and HR software for European SMEs"
+        },
+        {
+          "name": "Yarerond",
+          "sector": "Santé",
+          "country": "France",
+          "activity": "Réseau de transporteurs sanitaires",
+          "weightBp": 20,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Network of patient transport operators"
+        },
+        {
+          "name": "Melidrim",
+          "sector": "Marketplace",
+          "country": "France",
+          "activity": "Site E-commerce et marketplace spécialisé dans l’agriculture",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "E-commerce site and marketplace specialised in agriculture"
+        },
+        {
+          "name": "Quoralore",
+          "sector": "Santé",
+          "country": "France",
+          "activity": "Impression 3D permettant aux chirurgiens de préparer à l’avance les opérations complexes en reproduisant à l’identique les organes à opérer.",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "3D printing that lets surgeons prepare complex operations in advance by reproducing the organs to be operated on exactly."
+        },
+        {
+          "name": "Ravofenn",
+          "sector": "Service",
+          "country": "France",
+          "activity": "Plateforme d’accompagnement des personnes faisant face au décès d’un proche.",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Platform supporting people facing the death of a loved one."
+        },
+        {
+          "name": "Naraedane",
+          "sector": "Apps et gaming",
+          "country": "France",
+          "activity": "Production audiovisuelle et multimédia, et outils informatiques de diffusion de l’information",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Audiovisual and multimedia production, and software tools for distributing news"
+        },
+        {
+          "name": "Califenn",
+          "sector": "Marketplace",
+          "country": "France",
+          "activity": "Plateforme e-commerce dédiée au bricolage et au jardinage",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "E-commerce platform for DIY and gardening"
+        },
+        {
+          "name": "Ulawick",
+          "sector": "Santé",
+          "country": "Suède",
+          "activity": "Oxthera développe un médicament contre une maladie génétique rare",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Oxthera is developing a medicine for a rare genetic disease"
+        },
+        {
+          "name": "Feniwick",
+          "sector": "Foodtech",
+          "country": "France",
+          "activity": "Fournisseur de nutrition durable à base d’insectes",
+          "weightBp": 0,
+          "page": 6,
+          "weightBasis": "portfolio_value",
+          "activityEn": "Provider of sustainable insect-based nutrition"
+        }
+      ]
+    },
+    {
+      "code": "qorval-flexible-opportunities-1",
+      "report": "qorval-flexible-opportunities-1/rapport-semestriel-au-30-06-2026.pdf",
+      "asOf": "2026-06-30",
+      "holdings": [
+        {
+          "name": "Loradrim Informatica",
+          "sector": "Technologies de l'information",
+          "country": "Italie",
+          "activity": "Leader italien de la mise en œuvre et de la gestion d'applications logicielles et de services informatiques",
+          "weightBp": 1100,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Italian leader in the implementation and management of software applications and IT services"
+        },
+        {
+          "name": "Tanaedane",
+          "sector": "Consommation discrétionnaire",
+          "country": "Italie",
+          "activity": "Marque de maillots de bain pour les professionnels",
+          "weightBp": 800,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Swimwear brand for professionals"
+        },
+        {
+          "name": "Bronyx Group",
+          "sector": "Produits industriels",
+          "country": "France",
+          "activity": "Fournisseur de solutions de cargo spécialisées et services de fret aux compagnies aériennes",
+          "weightBp": 700,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Provider of specialised cargo solutions and freight services to airlines"
+        },
+        {
+          "name": "Melephar",
+          "sector": "Produits financiers",
+          "country": "Luxembourg",
+          "activity": "Fournisseur indépendant de services aux investisseurs au niveau mondial",
+          "weightBp": 600,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Independent global provider of investor services"
+        },
+        {
+          "name": "Oskabex",
+          "sector": "Soins de santé",
+          "country": "France",
+          "activity": "Maisons de retraite et services de soins aux seniors",
+          "weightBp": 600,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Retirement homes and care services for older people"
+        },
+        {
+          "name": "Zelabex",
+          "sector": "Soins de santé",
+          "country": "Allemagne",
+          "activity": "Fournisseur de soins intensifs en Allemagne",
+          "weightBp": 500,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Provider of intensive care in Germany"
+        },
+        {
+          "name": "Olemund Brands Group",
+          "sector": "Services de communication",
+          "country": "États-Unis",
+          "activity": "Société de gestion de marques et de licences de vêtements, sport et de divertissement",
+          "weightBp": 500,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Brand and licence management company for clothing, sport and entertainment"
+        },
+        {
+          "name": "Havurond",
+          "sector": "Biens de consommation de base",
+          "country": "Espagne",
+          "activity": "Leader espagnol du poisson et des fruits de mer réfrigérés ainsi que des plats cuisinés",
+          "weightBp": 400,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Spanish leader in chilled fish and seafood and in ready meals"
+        },
+        {
+          "name": "Braephar Partner",
+          "sector": "Produits industriels",
+          "country": "Allemagne",
+          "activity": "Machines à café et à eau pour les PME",
+          "weightBp": 400,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Coffee and water machines for SMEs"
+        },
+        {
+          "name": "Lorifenn",
+          "sector": "Soins de santé",
+          "country": "Allemagne",
+          "activity": "Exploitant de centres de soins ambulatoires cardiovasculaires",
+          "weightBp": 300,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Operator of outpatient cardiovascular care centres"
+        },
+        {
+          "name": "Meliowick GmbH",
+          "sector": "Soins de santé",
+          "country": "Allemagne",
+          "activity": "Fabricant leader mondial de prothèses mammaires",
+          "weightBp": 200,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "World-leading manufacturer of breast implants"
+        },
+        {
+          "name": "Olaegost Logic",
+          "sector": "Technologies de l'information",
+          "country": "Royaume-Uni",
+          "activity": "Principal acteur de la connectivité intelligente sur le marché européen de l'internet des objets",
+          "weightBp": 200,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Leading player in smart connectivity on the European internet of things market"
+        },
+        {
+          "name": "Havonyx Education",
+          "sector": "Technologies de l'information",
+          "country": "Royaume-Uni",
+          "activity": "Fournisseur de logiciels SaaS et de services par abonnement destinés aux établissements scolaires au Royaume-Uni et à l’international",
+          "weightBp": 200,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Provider of SaaS software and subscription services for schools in the United Kingdom and internationally"
+        },
+        {
+          "name": "Galumund",
+          "sector": "Produits industriels",
+          "country": "Italie",
+          "activity": "Fabrication de produits céramiques de haute qualité pour l'extérieur et l'intérieur",
+          "weightBp": 200,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Manufacture of high-quality ceramic products for outdoor and indoor use"
+        },
+        {
+          "name": "Oskugost",
+          "sector": "Produits industriels",
+          "country": "Royaume-Uni",
+          "activity": "Services intégrés d’approvisionnement, de gestion de projets et de supply chain pour les enseignes de distribution",
+          "weightBp": 200,
+          "page": 10,
+          "weightBasis": "nav",
+          "activityEn": "Integrated procurement, project management and supply chain services for retail chains"
+        }
+      ]
+    }
+  ]
+}

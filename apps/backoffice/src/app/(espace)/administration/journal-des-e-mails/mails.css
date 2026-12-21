@@ -1,0 +1,12 @@
+/* BO-92 (D3 v92, v116): the filters' widths, as the canvas sets them on each field. */
+.bo92-filters .bo92-recipient,
+.bo92-filters .bo92-period {
+  flex-basis: 260px;
+}
+.bo92-filters .bo92-state {
+  flex-basis: 220px;
+}
+.bo92-filters .iv-daterange {
+  flex: 0 1 380px;
+  max-width: 380px;
+}

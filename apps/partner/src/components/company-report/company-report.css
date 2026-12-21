@@ -1,0 +1,68 @@
+/* « Aider … » on a company's reported file (D2 v212 `PAR-societe-signalement` 2 to 6). */
+.par-cr__card--reported {
+  border-color: var(--iv-warning-border, var(--iv-line));
+}
+.par-cr__quote {
+  gap: 4px;
+  margin-top: 12px;
+}
+.par-cr__quote > p {
+  margin: 0;
+}
+.par-cr__said {
+  margin: 0;
+  padding-left: 12px;
+  border-left: 3px solid var(--iv-line);
+}
+/* The answer kept until « Renvoyer » (D2 v219 1): the info side, under the client's sentence. */
+.par-cr__quote--kept .par-cr__said {
+  border-left-color: var(--status-info, var(--iv-line));
+}
+.par-cr__rows {
+  margin-top: 12px;
+  grid-template-columns: 150px minmax(0, 1fr);
+}
+.par-cr__row {
+  display: contents;
+}
+.par-cr__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+/* « Corriger » disabled (D2 v219 3): its reason under the actions, on a line of its own. */
+.par-cr__why {
+  flex-basis: 100%;
+  margin: 0;
+}
+.par-cr .iv-compare {
+  margin-top: 12px;
+}
+.par-cr__resend {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.par-cr__lines {
+  gap: 8px;
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+/* 390 px (6 b, 6 c): the badges under the title, the actions full width, one under the other. */
+@media (max-width: 600px) {
+  .par-cr .par-aid__head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .par-cr__actions {
+    flex-direction: column;
+  }
+  .par-cr__actions > * {
+    width: 100%;
+  }
+  .par-cr__rows {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

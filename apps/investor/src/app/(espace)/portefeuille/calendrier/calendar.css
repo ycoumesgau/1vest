@@ -1,0 +1,111 @@
+/* INV-27 and INV-25 (D1 v236 `Calendrier`, `CalendrierMois`, `MCalendrier`, `Echeance`): the
+   kit's components placed as the frames draw them. The four rules below that reach a kit
+   component are the frames' own inline styles, copied as drawn: `.iv-kv`'s columns and its
+   figures at the end (`Echeance`: `grid-template-columns`, `.iv-tnum`, `text-align: end`), and
+   `.iv-segmented` across the width with its two halves (`MCalendrier`), nothing more. */
+
+/* The filters on the left, the view and the tools on the right, on one line (D1 `Calendrier`). */
+.inv-cal__bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+.inv-cal__tools {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.inv-ops__filters > .inv-cal__kind {
+  flex: none;
+  width: 220px;
+}
+.inv-ops__filters > .inv-cal__entity {
+  flex: none;
+  width: 260px;
+}
+.inv-cal__about {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.inv-cal__demo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+.inv-cal__demo > p {
+  margin: 0;
+}
+
+/* INV-25: the fund's line and its DemoTag (D1 `Echeance`). */
+.inv-ev__fund {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  align-items: center;
+  margin: 0;
+}
+.inv-ev__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.inv-ev__amount {
+  margin: 0;
+}
+
+/* At 390 px (D1 `MCalendrier`): the fund and the type side by side, the view across the width. */
+@media (max-width: 599.98px) {
+  .inv-cal__bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .inv-ops__filters.inv-cal__filters {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    flex-direction: row;
+    gap: 12px;
+  }
+  .inv-cal__filters > .inv-cal__entity {
+    grid-column: 1 / -1;
+  }
+  .inv-ops__filters > .inv-cal__kind,
+  .inv-ops__filters > .inv-cal__entity,
+  .inv-cal__filters > .inv-ops__fund {
+    width: auto;
+  }
+  .inv-cal__tools > .iv-segmented {
+    flex: 1 1 auto;
+  }
+  .inv-cal__tools > .iv-segmented > * {
+    flex: 1 1 0;
+  }
+  /* « Ajouter à mon agenda » under the switch, at its full width (D1 `MCalendrier`). */
+  .inv-cal__tools {
+    flex-wrap: wrap;
+  }
+  .inv-cal__tools > .iv-button {
+    flex: 1 1 100%;
+  }
+}
+
+/* « Comment ce montant est calculé »: the figures at the end of their line (D1 `Echeance`). */
+/* D1 `Echeance`: the agenda file's footnote beside its button, in the payment card's actions. */
+.inv-ev__agenda {
+  flex: 1 1 220px;
+  align-self: center;
+}
+
+.inv-ev__calc {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+.inv-ev__calc > dd {
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}

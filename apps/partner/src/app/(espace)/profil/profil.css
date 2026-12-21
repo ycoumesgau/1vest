@@ -1,0 +1,203 @@
+/* PAR-80 « Profil et préférences » (D2 v144): the sections' list, then six boxes 24 px apart. */
+.par-acc__main {
+  gap: 24px;
+}
+.par-acc__who {
+  gap: 16px;
+  align-items: flex-start;
+}
+.par-acc__grow {
+  flex: 1;
+  min-width: 0;
+}
+.par-acc .iv-box .par-acc__note {
+  margin-top: 16px;
+}
+.par-acc .iv-box .par-acc__sub {
+  margin: 20px 0 8px;
+}
+.par-acc .iv-box .par-acc__others {
+  gap: 12px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+.par-acc .iv-box .par-acc__after {
+  margin-top: 12px;
+}
+.par-acc .iv-box .par-acc__lead {
+  margin-bottom: 12px;
+}
+.par-acc__refused {
+  margin-top: 8px;
+  color: var(--danger, var(--text));
+}
+.par-acc__form {
+  gap: 16px;
+  max-width: 480px;
+}
+.par-acc__form .iv-field {
+  max-width: none;
+}
+.par-acc__actions {
+  gap: 12px;
+  margin-top: 4px;
+}
+.par-acc__help {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 8px 24px;
+}
+
+/* A category's name over its line, in the table and in the phone's list. */
+.par-acc__cat {
+  display: flex;
+  flex-direction: column;
+}
+
+/* The notifications' table: a category, then a column per channel, 140 px each. */
+.par-acc__table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.par-acc__table th,
+.par-acc__table td {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+  font-weight: inherit;
+  text-align: start;
+  vertical-align: middle;
+}
+.par-acc__table thead th {
+  padding-top: 0;
+  border-bottom-color: var(--border-strong);
+}
+.par-acc__table tbody tr:last-child > * {
+  border-bottom: 0;
+}
+.par-acc__table .par-acc__mid {
+  width: 140px;
+  padding-inline-start: 12px;
+  text-align: center;
+}
+.par-acc__table .par-acc__cat {
+  display: table-cell;
+}
+.par-acc__table .par-acc__cat b,
+.par-acc__table .par-acc__cat small {
+  display: block;
+}
+.par-acc__check {
+  justify-content: center;
+}
+.par-acc__lock {
+  display: inline-flex;
+  gap: 4px;
+  align-items: center;
+}
+.par-acc__stack {
+  display: none;
+}
+.par-acc__set {
+  margin: 0;
+  padding: 12px 0;
+  border: 0;
+  border-bottom: 1px solid var(--border);
+}
+.par-acc__set:last-child {
+  border-bottom: 0;
+}
+.par-acc__set legend {
+  padding: 0;
+}
+.par-acc__pair {
+  gap: 4px 24px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+.par-acc__set .par-acc__lock {
+  margin: 4px 0 0;
+}
+.par-acc__summary {
+  margin-top: 20px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-8);
+  background: var(--bg);
+}
+.par-acc__summary .iv-switch {
+  max-width: none;
+}
+.par-acc__summary-help {
+  margin-top: 4px;
+}
+.par-acc__hour {
+  gap: 16px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+.par-acc__hour .par-acc__hour-field {
+  width: 200px;
+}
+.par-acc__sample {
+  padding: 0 0 10px;
+  border: 0;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+.par-acc__mail-list {
+  margin: 0 0 16px;
+  padding-inline-start: 20px;
+  line-height: 1.6;
+}
+
+/* The phone's list of sections and the way back exist under 600 px only. */
+.par-acc__phone,
+.par-acc__navbar {
+  display: none;
+}
+@media (max-width: 599.98px) {
+  .par-acc__phone {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .par-acc__phone-who {
+    gap: 12px;
+  }
+  /* State 6: the section's bar replaces the page's title; the box holds its rows only. */
+  .par-acc__navbar {
+    display: block;
+    margin: -16px -16px 0;
+  }
+  .par-acc__navbar-end {
+    width: 44px;
+  }
+  .iv-webshell:has(.par-acc[data-section]) .iv-webshell__top {
+    display: none;
+  }
+  .par-acc[data-section] .par-acc__box.is-open > .iv-box__head,
+  .par-acc[data-section] #notifications .par-acc__lead,
+  .par-acc[data-section] #notifications .par-acc__note {
+    display: none;
+  }
+  .par-acc .iv-sectionnav {
+    display: none;
+  }
+  /* The list alone; a section opened from it alone, under its way back. */
+  .par-acc__head,
+  .par-acc:not([data-section]) .iv-pagecols,
+  .par-acc[data-section] .par-acc__phone,
+  .par-acc[data-section] .par-acc__head,
+  .par-acc[data-section] .par-acc__box:not(.is-open) {
+    display: none;
+  }
+  /* State 6: each category over its two boxes, each named. */
+  .par-acc__table {
+    display: none;
+  }
+  .par-acc__stack {
+    display: block;
+  }
+}

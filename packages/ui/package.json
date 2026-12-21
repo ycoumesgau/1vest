@@ -1,0 +1,40 @@
+{
+  "name": "@1vest/ui",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./firmcolor": "./src/firmcolor.ts",
+    "./float": "./src/app/float.ts",
+    "./styles.css": {
+      "types": "./styles/index.css.d.ts",
+      "default": "./styles/index.css"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "logos": "node scripts/generate-logos.ts",
+    "gallery": "vite --config gallery/vite.config.ts",
+    "gallery:build": "vite build --config gallery/vite.config.ts"
+  },
+  "dependencies": {
+    "@1vest/i18n": "workspace:*",
+    "heic-to": "1.6.7",
+    "libphonenumber-js": "1.13.17"
+  },
+  "peerDependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.4",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "happy-dom": "20.14.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "typescript": "6.0.3",
+    "vite": "8.3.8"
+  }
+}

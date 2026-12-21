@@ -1,0 +1,39 @@
+/* INV-70 « Vue du groupe » (D1 v236 `Groupe`): the entities' cards side by side, one under the
+   other on a phone; the note on who sees what beside « Votre contact 1vest ». */
+.inv-group-entities {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+.inv-group-entity {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.inv-group-entity__head {
+  gap: 12px;
+  align-items: flex-start;
+}
+.inv-group-entity__name {
+  flex: 1;
+  min-width: 0;
+}
+.inv-group-entity__kv {
+  grid-template-columns: 120px minmax(0, 1fr);
+}
+.inv-group-entity__foot {
+  gap: 8px 16px;
+  margin-top: auto;
+}
+.inv-group-foot {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  gap: 24px;
+  align-items: start;
+}
+@media (max-width: 899px) {
+  .inv-group-foot {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

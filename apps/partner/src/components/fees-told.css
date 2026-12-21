@@ -1,0 +1,21 @@
+/* PAR-31 step 2, « Ce que perçoit votre cabinet » (D2 v211 `PAR-31-revue` state 6): the selection
+   rule on its edge, to read apart at a glance. */
+.par-fees-firm {
+  border-inline-start: 4px solid var(--state-selected-indicator);
+}
+
+/* PAR-33 « Il lui reste : » (D2 v211 PAR-31-revue 7): what the client has left, one per line. */
+.par-track__left {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.par-track__left > li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}

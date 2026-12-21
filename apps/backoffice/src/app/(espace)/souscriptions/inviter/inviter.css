@@ -1,0 +1,78 @@
+/* BO-23 « Inviter un investisseur institutionnel » (D3 v152 `BO-23-nouvelle`, v226 and -390). */
+.bo23-cols {
+  grid-template-columns: minmax(0, 1fr) 440px;
+  align-items: start;
+}
+@media (max-width: 1099.98px) {
+  .bo23-cols {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.bo23-person {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.bo23-person legend small,
+.bo23-cols .iv-radiocards legend small {
+  display: block;
+  font-weight: 400;
+}
+.bo23-col--contact,
+.bo23-col--actions {
+  width: 220px;
+}
+.bo23-col--state {
+  width: 200px;
+}
+.bo23-gestures {
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.bo23-list__title {
+  margin: 0 0 8px;
+}
+.bo23-menu {
+  position: relative;
+}
+.bo23-menu__list {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 4px);
+  z-index: 20;
+  width: 300px;
+  max-width: calc(100vw - 32px);
+}
+/* « La ligne arrive en tête, mise en évidence un instant » (v226 frame 5). */
+.bo23-row--new {
+  animation: bo23-new 2.4s ease-out 1;
+}
+@keyframes bo23-new {
+  from {
+    background: var(--state-selected);
+  }
+  to {
+    background: transparent;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bo23-row--new {
+    animation: none;
+  }
+}
+.bo23-message summary {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 4px 0;
+}
+.bo23-message[open] summary {
+  margin-bottom: 8px;
+}
+/* At a phone's width: the buttons stacked, the main one first (-390 frame 1). */
+@media (max-width: 599.98px) {
+  .bo23-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

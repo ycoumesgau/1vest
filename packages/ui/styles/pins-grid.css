@@ -1,0 +1,46 @@
+/* D0 v146 (08/12/2026), copied as published: a home's pinned views in a grid, two cards per row from
+   720 px of its area (a container query), a view pinned whole across, and their loading. */
+.iv-pins {
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.iv-pins > .iv-view__meta {
+  margin: 0 0 8px;
+}
+.iv-pins .iv-pins__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  align-items: stretch;
+}
+.iv-pins .iv-pins__grid > .iv-view {
+  max-width: none;
+  margin: 0;
+}
+@container (min-width: 720px) {
+  .iv-pins .iv-pins__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .iv-pins .iv-pins__grid > .iv-view--pinnedwide {
+    grid-column: 1 / -1;
+  }
+  .iv-view--pinnedwide .iv-view__parts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+  }
+  .iv-view--pinnedwide .iv-view__parts > .iv-view__part + .iv-view__part {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 0;
+  }
+}
+.iv-pins .iv-view--pinnedcard {
+  display: flex;
+  flex-direction: column;
+}
+.iv-pins .iv-view--pinnedcard > .iv-view__body {
+  flex: 1;
+}

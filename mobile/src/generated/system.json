@@ -1,0 +1,6 @@
+{
+  "appName": "1vest Démo",
+  "faceIdUsage": "Face ID déverrouille l’application et confirme vos signatures. Votre visage reste dans votre téléphone.",
+  "cameraUsage": "L’appareil photo sert à scanner les pièces que votre dossier demande.",
+  "microphoneUsage": "Le micro sert seulement pendant un appel vidéo avec Claire ou une dictée."
+}

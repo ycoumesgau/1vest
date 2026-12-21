@@ -1,0 +1,29 @@
+/*
+ * BO-63 « Document source et page » (D3 v152, `.bo-srcpage` of its `bo.css`): the fund's
+ * document and its page side by side under one label. Layout only; every field is the kit's.
+ */
+.bo-srcpage {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  min-width: 0;
+}
+.bo-srcpage > .iv-field {
+  flex: 1;
+  min-width: 0;
+}
+.bo-srcpage__page {
+  flex: none;
+  width: 112px;
+}
+
+/*
+ * « Supprimer la ligne » (D3 v155 `.bo-foot2`): the keys line first, then one row with « Supprimer
+ * la ligne » on the left, « Annuler » and « Enregistrer » on the right. Layout only.
+ */
+.iv-sidepanel__foot > .iv-hstack:has(> .bo63-delete) {
+  flex: 1 1 100%;
+}
+.bo63-delete {
+  margin-inline-end: auto;
+}

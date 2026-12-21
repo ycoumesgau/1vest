@@ -1,0 +1,20 @@
+/* An LP team's home (D1 v236 `AccueilInstit`): the coming dates, and « Votre contact 1vest »
+   in a column of 360 px beside them; one column on a phone. */
+.inv-team-row {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  gap: 24px;
+  align-items: start;
+}
+.inv-team-row > :only-child {
+  grid-column: 2;
+}
+@media (max-width: 839px) {
+  .inv-team-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .inv-team-row > :only-child {
+    grid-column: auto;
+  }
+}

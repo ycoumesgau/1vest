@@ -1,0 +1,191 @@
+/* D0 v114's rules for PhoneField (#620), in a file of their own: copied verbatim from
+   `docs/design/frames/kit-d0-v114/css-phonefield-v114.css.txt`, until the sheet of that version
+   is copied. The last block is the kit's. */
+/* Version 114 (02/12/2026): #620, PhoneField, a phone number with its country code picker. */
+.iv-phonefield .iv-phonefield__box {
+  gap: 0;
+  padding: 0;
+}
+.iv-phonefield__box.is-focus {
+  border-color: var(--focus-ring);
+  box-shadow: 0 0 0 1px var(--focus-ring);
+}
+.iv-phonefield__box input {
+  padding: 0 12px;
+}
+.iv-phonefield__country {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+  align-self: stretch;
+  min-height: calc(var(--control-md) - 2px);
+  margin: 0;
+  padding: 0 10px 0 12px;
+  border: 0;
+  border-inline-end: 1px solid var(--border);
+  border-radius: var(--radius-4) 0 0 var(--radius-4);
+  background: transparent;
+  color: var(--text);
+  font: 600 1rem / 1 var(--font-text);
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+.iv-phonefield__country::after {
+  content: "";
+  width: 16px;
+  height: 16px;
+  background: var(--text-muted);
+  -webkit-mask: var(--iv-icon-chevron-down) center / contain no-repeat;
+  mask: var(--iv-icon-chevron-down) center / contain no-repeat;
+  transition: transform var(--motion-fast, 120ms) ease;
+}
+.iv-phonefield--open .iv-phonefield__country::after {
+  transform: rotate(180deg);
+}
+.iv-phonefield__iso {
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+/* D0 v114's sheet sets no rule for the code (it takes the button's: 600, tabular figures); the
+   kit's check wants every class a component writes to be defined, so it is, as the button has it. */
+.iv-phonefield__code {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+@media (hover: hover) {
+  .iv-phonefield__country:not(:disabled):hover {
+    background: var(--state-hover);
+  }
+}
+.iv-phonefield__country:focus-visible,
+.iv-phonefield__country.is-focus {
+  outline: var(--focus-width, 2px) solid var(--focus-ring);
+  outline-offset: calc(-1 * var(--focus-width, 2px));
+}
+.iv-phonefield__country--static {
+  cursor: default;
+}
+.iv-phonefield__country--static::after {
+  display: none;
+}
+.iv-field--disabled .iv-phonefield__country {
+  color: var(--text-disabled);
+  border-inline-end-color: var(--border-input);
+  cursor: not-allowed;
+}
+.iv-field--disabled .iv-phonefield__iso {
+  color: var(--text-disabled);
+}
+.iv-field--disabled .iv-phonefield__country::after {
+  background: var(--text-disabled);
+}
+.iv-phonefield__pop {
+  position: absolute;
+  top: calc(100% + 4px);
+  inset-inline-start: 0;
+  z-index: 6;
+  width: 100%;
+  min-width: 320px;
+  padding: 8px;
+  border-radius: var(--radius-8);
+  background: var(--surface-raised);
+  color: var(--text);
+  box-shadow: var(--elevation-2);
+  /* Floated (useFloatingList), its height is the window's room: the pop scrolls within it. */
+  overflow: auto;
+}
+.iv-phonefield__pop[hidden] {
+  display: none;
+}
+.iv-phonefield__pop .iv-phonefield__list,
+.iv-phonefield__sheet .iv-phonefield__list {
+  position: static;
+  max-height: 288px;
+  margin: 8px 0 0;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.iv-phonefield__sheet .iv-phonefield__list {
+  max-height: none;
+}
+.iv-phonefield__list[hidden] {
+  display: none;
+}
+.iv-phonefield__group {
+  padding: 10px 10px 4px;
+  color: var(--text-muted);
+  font: 600 0.75rem / 1.3 var(--font-text);
+}
+.iv-phonefield__list .iv-combo__meta {
+  font-variant-numeric: tabular-nums;
+}
+.iv-phonefield__empty {
+  position: static;
+  padding: 12px 6px 4px;
+  background: transparent;
+  box-shadow: none;
+}
+.iv-phonefield__note {
+  display: flex;
+  gap: 6px;
+  align-items: flex-start;
+}
+.iv-phonefield__note .iv-i {
+  flex: none;
+  margin-top: 2px;
+}
+.iv-phonefield__sheetframe {
+  height: 560px;
+  max-width: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+.iv-phonefield__sheet .iv-sheet__body {
+  display: flex;
+  flex-direction: column;
+}
+.iv-phonefield__country {
+  min-height: var(--control-md);
+  margin-block: calc(-1 * var(--border-width));
+  margin-inline-start: calc(-1 * var(--border-width));
+  padding-inline-start: 13px;
+}
+.iv-field--error .iv-phonefield__country {
+  margin-block: calc(-1 * var(--border-width-strong));
+  margin-inline-start: calc(-1 * var(--border-width-strong));
+  padding-inline-start: 14px;
+}
+.iv-phonefield__search.is-focus {
+  border-color: var(--focus-ring);
+  box-shadow: 0 0 0 1px var(--focus-ring);
+}
+.iv-phonefield__pop .iv-combo__empty.iv-phonefield__empty {
+  position: static;
+  margin: 0;
+  padding: 12px 6px 4px;
+  background: transparent;
+  box-shadow: none;
+}
+.iv-phonefield__sheet .iv-sheet__body .iv-phonefield__list {
+  max-height: none;
+  overflow: visible;
+}
+.iv-phonefield__sheet .iv-sheet__body {
+  overflow: visible;
+}
+.iv-phonefield__sheet .iv-sheet__body .iv-phonefield__list {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+/* The kit's: the frame's ring is the number's (D0 v114: « focus sur l'indicatif: un anneau de 2 px
+   à l'intérieur du bouton »). `:focus-within` would ring the whole frame for the button too. */
+.iv-phonefield__box:has(.iv-phonefield__country:focus-visible):not(.is-focus) {
+  border-color: var(--border-input);
+  box-shadow: none;
+}

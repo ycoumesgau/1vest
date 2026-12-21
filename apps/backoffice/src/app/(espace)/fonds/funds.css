@@ -1,0 +1,113 @@
+/* BO-60 « Fonds » (D3 v160 `BO-60-fonds`): the ISIN list of a row, and the grey line under a cell. */
+.bo-isins {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--text-muted);
+  font: 400 0.8125rem / 1.385 var(--font-text);
+}
+.bo-isins b {
+  display: inline-block;
+  min-width: 24px;
+  margin-inline-end: 4px;
+  color: var(--text);
+  font-weight: 600;
+}
+.bo60-filters .iv-selectbox {
+  flex-basis: 200px;
+}
+/* « Statut » lists the words with their numbers; the field shows the word alone at every width
+   (D3 v208, #909 state 1), where the kit keeps the short text for the phone. */
+.bo60-filters .iv-selectbox__long {
+  display: none;
+}
+.bo60-filters .iv-selectbox__short {
+  display: inline;
+}
+.bo60-lede {
+  flex: 1;
+  min-width: 0;
+  max-width: 72ch;
+  margin: 0;
+  color: var(--text-muted);
+  font: 400 0.9375rem / 1.4 var(--font-text);
+}
+.bo60-table small {
+  display: block;
+  color: var(--text-muted);
+}
+
+/* The phone's list (D3 v160 `BO-60-fonds-390`): cards by group, no badge. */
+.bo60-phone {
+  display: none;
+}
+.bo60-phone .bo-fgroup {
+  margin: 8px 0 0;
+  color: var(--text-muted);
+  font: 600 0.75rem / 1.333 var(--font-text);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.bo60-phone .bo-flist {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-radius: var(--radius-12);
+  background: var(--surface-raised);
+  box-shadow: var(--elevation-1);
+}
+.bo60-phone .bo-flist > li {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border);
+}
+.bo60-phone .bo-flist > li:last-child {
+  border-bottom: 0;
+}
+.bo60-phone .bo-flist__kv {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 4px 12px;
+  margin: 0;
+  font: 400 0.875rem / 1.4 var(--font-text);
+}
+.bo60-phone .bo-flist__kv dt {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+.bo60-phone .bo-flist__kv dd {
+  margin: 0;
+}
+.bo60-phone .bo-flist small {
+  display: block;
+  color: var(--text-muted);
+  font-size: 0.8125rem;
+}
+.bo60-phone .bo-isins {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 12px;
+}
+.bo60-phone .iv-demotag {
+  max-width: 100%;
+  white-space: normal;
+}
+
+@media (max-width: 599.98px) {
+  .bo60-lede,
+  .bo60-table {
+    display: none;
+  }
+  .bo60-phone {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .bo60-phone__group {
+    display: contents;
+  }
+}

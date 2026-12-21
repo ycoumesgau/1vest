@@ -1,0 +1,1 @@
+ALTER TABLE "app"."fund_holding" DROP CONSTRAINT "fund_holding_weight_or_amount";

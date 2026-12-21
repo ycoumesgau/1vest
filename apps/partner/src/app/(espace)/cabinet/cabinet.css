@@ -1,0 +1,246 @@
+/* PAR-60 « Cabinet » (D2 v144, v145). */
+.par-firm__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+.par-firm__box,
+.par-firm__billing {
+  gap: 16px;
+}
+.par-firm__change {
+  align-self: flex-start;
+}
+.par-firm__vat {
+  flex-wrap: wrap;
+  gap: 24px;
+}
+.par-firm__box .par-firm__field {
+  max-width: none;
+}
+.iv-box .par-firm__kept {
+  margin-top: 12px;
+}
+.par-firm__count {
+  margin-inline-end: auto;
+}
+.par-firm__sent {
+  margin-top: 4px;
+}
+.par-firm__acts {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+.par-firm__nowrap {
+  white-space: nowrap;
+}
+.par-firm__form {
+  gap: 16px;
+}
+.par-firm__form .iv-field {
+  max-width: none;
+}
+.par-firm__roles {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 20px;
+}
+.par-firm__all {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.par-firm__all .iv-field {
+  max-width: 320px;
+  flex: 1 1 220px;
+}
+.par-firm__narrow,
+.par-firm__list {
+  display: none;
+}
+/* At phone width (v145, state 2 d): the team is a list, « Inviter » is short. */
+@media (max-width: 599.98px) {
+  .par-firm__table,
+  .par-firm__wide,
+  .par-firm__count {
+    display: none;
+  }
+  .par-firm__narrow {
+    display: inline;
+  }
+  .par-firm__list {
+    display: block;
+  }
+  .par-firm__team .iv-box__head {
+    justify-content: space-between;
+  }
+  /* v145 2 d: the heading on the page, the list the only box. */
+  .iv-box.par-firm__team {
+    background: none;
+    border: 0;
+    box-shadow: none;
+    padding: 0;
+  }
+}
+/* The actions' column is named for assistive technology only (PAR-60: « Actions » in iv-sr). */
+.par-firm__table th:last-child {
+  font-size: 0;
+}
+/* A household's referent, stacked at phone width: the choice takes the card's width. */
+@media (max-width: 599.98px) {
+  .par-firm__referents td:last-child {
+    grid-column: 1 / -1;
+  }
+  .par-firm__referents td:last-child .iv-field {
+    max-width: none;
+  }
+}
+
+/* PAR-52 « Rémunération » (D2 v145). */
+.par-pay__figures {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  gap: 24px;
+}
+.par-pay__figures .iv-summary {
+  margin: 0;
+}
+.par-pay .par-pay__figure {
+  margin: 4px 0 0;
+}
+.par-pay .par-pay__figure-meta {
+  margin-top: 4px;
+}
+.iv-box .par-pay__note {
+  margin-top: 12px;
+}
+
+/* PAR-53 « Relevé de rétrocessions » (D2 v145). */
+.par-stmt {
+  --pagecols-side: 36%;
+}
+.par-stmt .iv-stmt__actions {
+  justify-content: flex-end;
+}
+/*
+ * D2 v149: no section title over the statement, whose own title heads the page under the trail.
+ * From 840 px the shell's `h1` stays for assistive technology only, as beside `par-head--own`.
+ */
+@media (min-width: 840px) {
+  .iv-webshell--bar:not(.iv-webshell--drawer)
+    .iv-webshell__main:has(.iv-webshell__body > .par-stmt)
+    .iv-webshell__titles
+    > h1 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+.par-stmt .iv-stmt__actions > p {
+  flex: 1 0 100%;
+}
+.par-stmt__side {
+  gap: 24px;
+}
+.iv-box .par-stmt__next {
+  margin-top: 12px;
+}
+/* D2 v147 PAR-53 · États 2, PAR-60 · États 3: the dialog's blocks 16 px apart. */
+.par-dialog-body {
+  gap: 16px;
+}
+.par-dialog-body > p {
+  margin: 0;
+}
+
+/* « Attestations annuelles » (D2 v148 `PAR-62-suite`, states 1, 2 and 6). */
+/* The text keeps its width: the badge and the buttons go under it when the box is narrow. */
+.par-firm__attest .iv-listitem {
+  flex-wrap: wrap;
+}
+.par-firm__attest .iv-listitem__text {
+  flex: 1 1 180px;
+}
+.par-firm__attest .iv-listitem__trail {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-inline-start: auto;
+}
+.par-firm__nowrap {
+  white-space: nowrap;
+}
+
+/* PAR-61 « Personnalisation » (D2 v165 « PAR-61 · Double marque »). */
+.par-brand__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr));
+  gap: 24px;
+  align-items: start;
+}
+.par-brand__fields {
+  gap: 24px;
+}
+.par-brand__box,
+.par-brand__preview {
+  gap: 16px;
+}
+.par-brand__preview {
+  gap: 20px;
+}
+.par-brand__head {
+  margin-bottom: 0;
+}
+.par-brand__place {
+  gap: 8px;
+}
+.par-brand__frame {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-8);
+  overflow: hidden;
+}
+.par-brand__narrow {
+  max-width: 360px;
+}
+.par-brand__thumb {
+  width: 100%;
+  height: auto;
+}
+.par-brand__reset {
+  align-self: flex-start;
+}
+/* « Adresse de votre site » takes the box's width (D2 v165, `max-width: none`). */
+.par-brand__url {
+  max-width: none;
+}
+.par-brand__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+/* A first agreement to come: its note under the dates (D2 v189 `PAR-51-a-venir` 7 f). */
+.par-firm__upcoming {
+  margin-top: 12px;
+}
+
+/* PAR-61 with a white logo (D2 v211 PAR-61-logo-clair): what the preview shows, said above it. */
+.par-brand__light {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+.par-brand__light .iv-icon {
+  flex: none;
+  margin-top: 2px;
+}

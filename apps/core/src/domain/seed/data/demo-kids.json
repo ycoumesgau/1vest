@@ -1,0 +1,45 @@
+{
+  "source": "Rendered by core (domain/documents/demo-kid.ts); its test renders each again and checks it",
+  "documents": {
+    "FR1V93232109": {
+      "sha256": "d475d1e6d633da8d40871a970bc4982bb41dd5cd5b7896a7302cfd06999ed829",
+      "sizeBytes": 27660,
+      "pageCount": 1
+    },
+    "LU1V22768142": {
+      "sha256": "7b7fc814ff22738aba327151be2f6573550562145f5daea565b5e4395f04622d",
+      "sizeBytes": 27767,
+      "pageCount": 1
+    },
+    "LU1V79064445": {
+      "sha256": "266671a4a127a1ad24f68de290c40a38cbe45095cd245495b60fc464e88b3238",
+      "sizeBytes": 27929,
+      "pageCount": 1
+    },
+    "LU1V49511814": {
+      "sha256": "0b06b66b3bc0d96c551e179452dc1146d07f4cb9e98a547d87c348736bc44709",
+      "sizeBytes": 28051,
+      "pageCount": 1
+    },
+    "FR1V42159833": {
+      "sha256": "9fbd2e77cfa095455e4b5d370bac5d4b4cb1e2895c3a50de07a97315dc328ce6",
+      "sizeBytes": 27907,
+      "pageCount": 1
+    },
+    "FR1V48014735": {
+      "sha256": "ebfd7fae6b119c271bf928332e65c8bbd251e287d3646af97bb28db9d1aed2b7",
+      "sizeBytes": 27842,
+      "pageCount": 1
+    },
+    "FR1V08941331": {
+      "sha256": "403758b9e7019296e482871cdc27e741cfd8a458c5eb7449cba19ad66e8ebfe5",
+      "sizeBytes": 27810,
+      "pageCount": 1
+    },
+    "FR1V31791570": {
+      "sha256": "71a9639dec8f74d694340e42b302afed2ce485a25e2bfabf87b324aaaf6098b5",
+      "sizeBytes": 27722,
+      "pageCount": 1
+    }
+  }
+}

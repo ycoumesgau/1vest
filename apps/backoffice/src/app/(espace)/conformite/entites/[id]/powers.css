@@ -1,0 +1,35 @@
+/* BO-42 « 4. Pouvoirs » (D3 v174 `BO-42-entite`, v216 `BO-42-pouvoirs-etats`): blocks 4 and 5
+   side by side, three fifths and two fifths, one column under 1 200 px; the table's columns at
+   the widths the canvas gives them. */
+.bo-cols--32 {
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+}
+.bo-pow-table {
+  margin-top: 12px;
+}
+.bo-pow-who {
+  width: 200px;
+}
+.bo-pow-decision {
+  width: 240px;
+}
+.bo-pow-ask {
+  margin-top: 4px;
+}
+.bo-pow-empty {
+  padding: 16px 0;
+}
+.bo-pow-empty .iv-empty__title {
+  margin: 0 0 4px;
+}
+.bo-pow-empty .bo-sub {
+  margin: 0 0 8px;
+}
+.bo-pow-banner {
+  margin-top: 12px;
+}
+@media (max-width: 1199.98px) {
+  .bo-cols--32 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

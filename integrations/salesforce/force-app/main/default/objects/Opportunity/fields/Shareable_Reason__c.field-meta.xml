@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Shareable_Reason__c</fullName>
+    <description>The reason that can be shared, when the subscription is rejected or cancelled. Never the internal reason.</description>
+    <label>Motif</label>
+    <length>1000</length>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

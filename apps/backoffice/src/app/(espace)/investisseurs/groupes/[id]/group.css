@@ -1,0 +1,136 @@
+/* BO-32 « Fiche groupe client » and BO-34 (D3 v174, v226; the design's `bo.css`): local rules. */
+.iv-datatable th.bo-tree-1,
+.iv-datatable td.bo-tree-1 {
+  padding-inline-start: 40px;
+}
+.iv-datatable th.bo-tree-2,
+.iv-datatable td.bo-tree-2 {
+  padding-inline-start: 64px;
+}
+.bo-lede {
+  flex: 1;
+  min-width: 0;
+  max-width: 72ch;
+  margin: 0;
+  color: var(--text-muted);
+  font: 400 0.9375rem / 1.4 var(--font-text);
+}
+.bo-head .bo-headsearch {
+  flex: 0 1 320px;
+  margin-inline-start: auto;
+}
+.bo-actions--nowrap {
+  flex: none;
+  flex-wrap: nowrap;
+}
+.bo-actions--nowrap > .bo-headsearch {
+  flex: 0 0 320px;
+  margin-inline-start: 0;
+}
+.bo-actions--nowrap > .iv-button {
+  flex: none;
+}
+/* The row's « ⋯ » and its menu beside it. */
+.bo-grp-more {
+  position: relative;
+  display: inline-flex;
+}
+.bo-grp-menu {
+  position: absolute;
+  inset-block-start: 100%;
+  inset-inline-end: 0;
+  z-index: 20;
+  min-width: 260px;
+}
+/* An access that ended or was revoked, under the active ones: in grey (D3 v226 2). */
+.iv-datatable tr.bo-grp-past > td {
+  color: var(--text-muted);
+}
+.bo-grp-who small + small {
+  display: block;
+}
+.bo-filters .bo-grp-family {
+  flex-basis: 240px;
+}
+.bo-filters .bo-grp-by,
+.bo-filters .bo-grp-period {
+  flex-basis: 200px;
+}
+.bo-grp-graph-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+}
+/* « Qui voit quoi »: the people beside what the one chosen sees (D3 v174), the panel filling
+   its column as the note under it does. */
+.bo-cols.bo-grp-who-cols {
+  grid-template-columns: 380px minmax(0, 1fr);
+}
+.bo-grp-who-cols .iv-whosees {
+  max-width: none;
+}
+@media (max-width: 599.98px) {
+  .bo-head .bo-actions--nowrap {
+    flex: 1 1 100%;
+  }
+  .bo-actions--nowrap > .bo-headsearch {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+  .bo-cols.bo-grp-who-cols {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+/* The page's « Actions » keeps its width beside a long back link (D3 v226 `BO-34-acces-390`). */
+.bo-grp-head > :last-child {
+  flex-shrink: 0;
+}
+/* BO-34 at 390 (D3 v226 `BO-34-acces-390` 1): « Avant, après » under the fields, before the
+   buttons; beside the form above that width. */
+.bo-grp-compare--in {
+  display: none;
+}
+.bo-grp-compare-note {
+  margin-top: 12px;
+}
+@media (max-width: 599.98px) {
+  .bo-grp-compare--in {
+    display: block;
+  }
+  .bo-grp-compare--side {
+    display: none;
+  }
+}
+
+/* BO-32 « Vue en graphe » (D3 v174): intermediaries and outside advisers dashed, in the legend too. */
+.iv-graph .iv-node.iv-node--ext {
+  border-style: dashed;
+}
+.iv-graph__legend i.is-ext {
+  border-style: dashed;
+}
+
+/* BO-32 « Personnes et accès » at 390 px (D3 v226 `BO-32-groupe-390` 2): one card per person. */
+.bo-grp-cards {
+  display: none;
+}
+@media (max-width: 599px) {
+  .bo-grp-table {
+    display: none;
+  }
+  .bo-grp-cards {
+    display: block;
+  }
+  .bo-grp-cards .iv-listitem__title .iv-badge {
+    margin-inline-start: 8px;
+  }
+}
+
+/* BO-32's head at 390 px (D3 v226 `BO-32-groupe-390`): the contact without « Corriger », which
+   stays in the « Salesforce » tab. */
+@media (max-width: 599.98px) {
+  .bo-grp-correct {
+    display: none;
+  }
+}

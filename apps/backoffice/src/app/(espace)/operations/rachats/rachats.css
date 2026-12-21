@@ -1,0 +1,18 @@
+/* BO-83 « Rachats » (D3 v153 `BO-83-demandes`): the fund's four facts in a row, the note beside
+   « Centraliser » taking what is left of the foot. */
+.bo83-facts {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+@media (max-width: 720px) {
+  .bo83-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.bo83-foot-note {
+  flex: 1;
+  min-width: 240px;
+}
+.bo83-cap-note {
+  flex: 1;
+  min-width: 320px;
+}

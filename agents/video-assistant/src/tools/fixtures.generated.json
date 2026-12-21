@@ -1,0 +1,350 @@
+{
+  "source": "apps/core/src/domain/seed (funds.json, people.ts CLIENT_1_HOLDINGS)",
+  "observedOn": "2026-11-24",
+  "funds": [
+    {
+      "code": "onevest-capital-europe-3",
+      "name": "1vest Capital Europe 3",
+      "shortName": "VCE 3",
+      "status": "open",
+      "openForSubscription": true
+    },
+    {
+      "code": "onevest-flexible-opportunities-3",
+      "name": "1vest Flexible Opportunities 3",
+      "shortName": "VFO 3",
+      "status": "closed",
+      "openForSubscription": false
+    },
+    {
+      "code": "qorval-flexible-opportunities-2",
+      "name": "Qorval Flexible Opportunities 2",
+      "shortName": "Qorval Flexible Opportunities 2",
+      "status": "closed",
+      "openForSubscription": false
+    },
+    {
+      "code": "onevest-direct-investments",
+      "name": "1vest Direct Investments",
+      "shortName": "1vest Direct Investments",
+      "status": "closed",
+      "openForSubscription": false
+    },
+    {
+      "code": "qorval-founders-club",
+      "name": "Qorval Founders Club",
+      "shortName": "QFC",
+      "status": "closed",
+      "openForSubscription": false
+    },
+    {
+      "code": "qorval-campus-venture-fund",
+      "name": "Qorval Campus Venture Fund",
+      "shortName": "Qorval Campus Venture Fund",
+      "status": "closed",
+      "openForSubscription": false
+    },
+    {
+      "code": "pacte-avenir-2",
+      "name": "Pacte Avenir 2",
+      "shortName": "Pacte Avenir 2",
+      "status": "closed",
+      "openForSubscription": false
+    },
+    {
+      "code": "qorval-patrimoine-2017",
+      "name": "Qorval Patrimoine 2017",
+      "shortName": "Qorval Patrimoine 2017",
+      "status": "pre_liquidation",
+      "openForSubscription": false
+    },
+    {
+      "code": "qorval-patrimoine-2019",
+      "name": "Qorval Patrimoine 2019",
+      "shortName": "Qorval Patrimoine 2019",
+      "status": "pre_liquidation",
+      "openForSubscription": false
+    },
+    {
+      "code": "qorval-patrimoine-2020",
+      "name": "Qorval Patrimoine 2020",
+      "shortName": "QP 2020",
+      "status": "pre_liquidation",
+      "openForSubscription": false
+    },
+    {
+      "code": "qorval-patrimoine-2016",
+      "name": "Qorval Patrimoine 2016",
+      "shortName": "Qorval Patrimoine 2016",
+      "status": "liquidation",
+      "openForSubscription": false
+    },
+    {
+      "code": "qorval-patrimoine-2015",
+      "name": "Qorval Patrimoine 2015",
+      "shortName": "Qorval Patrimoine 2015",
+      "status": "liquidation",
+      "openForSubscription": false
+    },
+    {
+      "code": "qorval-patrimoine-n-3",
+      "name": "Qorval Patrimoine N°3",
+      "shortName": "Qorval Patrimoine N°3",
+      "status": "liquidation",
+      "openForSubscription": false
+    },
+    {
+      "code": "qorval-patrimoine-n-4-ir",
+      "name": "Qorval Patrimoine N°4 IR",
+      "shortName": "Qorval Patrimoine N°4 IR",
+      "status": "liquidation",
+      "openForSubscription": false
+    },
+    {
+      "code": "qorval-patrimoine-n-5",
+      "name": "Qorval Patrimoine N°5",
+      "shortName": "Qorval Patrimoine N°5",
+      "status": "liquidation",
+      "openForSubscription": false
+    },
+    {
+      "code": "qorval-patrimoine-n-6",
+      "name": "Qorval Patrimoine N°6",
+      "shortName": "Qorval Patrimoine N°6",
+      "status": "liquidation",
+      "openForSubscription": false
+    },
+    {
+      "code": "qorval-patrimoine-n-7",
+      "name": "Qorval Patrimoine N°7",
+      "shortName": "Qorval Patrimoine N°7",
+      "status": "pre_liquidation",
+      "openForSubscription": false
+    },
+    {
+      "code": "cap-innovation-2018",
+      "name": "Cap Innovation 2018",
+      "shortName": "CI 2018",
+      "status": "pre_liquidation",
+      "openForSubscription": false
+    },
+    {
+      "code": "cap-innovation-2019",
+      "name": "Cap Innovation 2019",
+      "shortName": "Cap Innovation 2019",
+      "status": "pre_liquidation",
+      "openForSubscription": false
+    },
+    {
+      "code": "cap-innovation-2020",
+      "name": "Cap Innovation 2020",
+      "shortName": "Cap Innovation 2020",
+      "status": "pre_liquidation",
+      "openForSubscription": false
+    },
+    {
+      "code": "cap-innovation-patrimoine-n-6",
+      "name": "Cap Innovation Patrimoine N°6",
+      "shortName": "Cap Innovation Patrimoine N°6",
+      "status": "liquidation",
+      "openForSubscription": false
+    },
+    {
+      "code": "cap-innovation-patrimoine-n-7",
+      "name": "Cap Innovation Patrimoine N°7",
+      "shortName": "Cap Innovation Patrimoine N°7",
+      "status": "liquidation",
+      "openForSubscription": false
+    },
+    {
+      "code": "cap-innovation-patrimoine-n-8",
+      "name": "Cap Innovation Patrimoine N°8",
+      "shortName": "Cap Innovation Patrimoine N°8",
+      "status": "liquidation",
+      "openForSubscription": false
+    },
+    {
+      "code": "cap-innovation-patrimoine-n-9",
+      "name": "Cap Innovation Patrimoine N°9",
+      "shortName": "Cap Innovation Patrimoine N°9",
+      "status": "liquidation",
+      "openForSubscription": false
+    },
+    {
+      "code": "cap-innovation-patrimoine-n-10",
+      "name": "Cap Innovation Patrimoine N°10",
+      "shortName": "CIP 10",
+      "status": "pre_liquidation",
+      "openForSubscription": false
+    },
+    {
+      "code": "territoires-et-industries",
+      "name": "Territoires & Industries",
+      "shortName": "Territoires & Industries",
+      "status": "pre_liquidation",
+      "openForSubscription": false
+    },
+    {
+      "code": "qorval-flexible-opportunities-1",
+      "name": "Qorval Flexible Opportunities",
+      "shortName": "Qorval Flexible Opportunities",
+      "status": "liquidation",
+      "openForSubscription": false
+    },
+    {
+      "code": "onevest-founders-club-3",
+      "name": "1vest Founders Club 3",
+      "shortName": "VFC 3",
+      "status": "open",
+      "openForSubscription": true
+    },
+    {
+      "code": "onevest-momentum-europe-2026",
+      "name": "1vest Momentum Europe 2026",
+      "shortName": "Momentum Europe 2026",
+      "status": "open",
+      "openForSubscription": true
+    },
+    {
+      "code": "onevest-momentum-europe-2025",
+      "name": "1vest Momentum Europe 2025",
+      "shortName": "1vest Momentum Europe 2025",
+      "status": "closed",
+      "openForSubscription": false
+    },
+    {
+      "code": "onevest-founders-club-2",
+      "name": "1vest Founders Club 2",
+      "shortName": "1vest Founders Club 2",
+      "status": "closed",
+      "openForSubscription": false
+    },
+    {
+      "code": "onevest-patrimoine-2021",
+      "name": "1vest Patrimoine 2021",
+      "shortName": "1vest Patrimoine 2021",
+      "status": "closed",
+      "openForSubscription": false
+    },
+    {
+      "code": "onevest-patrimoine-2022",
+      "name": "1vest Patrimoine 2022",
+      "shortName": "1vest Patrimoine 2022",
+      "status": "closed",
+      "openForSubscription": false
+    },
+    {
+      "code": "onevest-patrimoine-2023",
+      "name": "1vest Patrimoine 2023",
+      "shortName": "1vest Patrimoine 2023",
+      "status": "closed",
+      "openForSubscription": false
+    },
+    {
+      "code": "onevest-patrimoine-2024",
+      "name": "1vest Patrimoine 2024",
+      "shortName": "1vest Patrimoine 2024",
+      "status": "closed",
+      "openForSubscription": false
+    },
+    {
+      "code": "qorval-croissance",
+      "name": "Qorval Croissance",
+      "shortName": "Qorval Croissance",
+      "status": "liquidated",
+      "openForSubscription": false
+    },
+    {
+      "code": "vyc-onevest-yield-credit",
+      "name": "VYC (1vest Yield Credit)",
+      "shortName": "VYC",
+      "status": "open",
+      "openForSubscription": true
+    },
+    {
+      "code": "vyo-onevest-yield-opportunities",
+      "name": "VYO (1vest Yield Opportunities)",
+      "shortName": "VYO",
+      "status": "open",
+      "openForSubscription": true
+    },
+    {
+      "code": "onevest-midcap-feeder-fund-v",
+      "name": "1vest Midcap Feeder Fund V",
+      "shortName": "1vest Midcap Feeder Fund V",
+      "status": "open",
+      "openForSubscription": false
+    },
+    {
+      "code": "onevest-secondaries-feeder-fund-v",
+      "name": "1vest Secondaries Feeder Fund V",
+      "shortName": "1vest Secondaries Feeder Fund V",
+      "status": "closed",
+      "openForSubscription": false
+    },
+    {
+      "code": "onevest-european-property-ii-eltif-private-fund",
+      "name": "1vest European Property II ELTIF",
+      "shortName": "1vest European Property II ELTIF",
+      "status": "closed",
+      "openForSubscription": false
+    },
+    {
+      "code": "cap-innovation-2021",
+      "name": "Cap Innovation 2021",
+      "shortName": "Cap Innovation 2021",
+      "status": "closed",
+      "openForSubscription": false
+    },
+    {
+      "code": "cap-innovation-2022",
+      "name": "Cap Innovation 2022",
+      "shortName": "Cap Innovation 2022",
+      "status": "closed",
+      "openForSubscription": false
+    },
+    {
+      "code": "cap-innovation-2023",
+      "name": "Cap Innovation 2023",
+      "shortName": "Cap Innovation 2023",
+      "status": "closed",
+      "openForSubscription": false
+    },
+    {
+      "code": "cap-innovation-2024",
+      "name": "Cap Innovation 2024",
+      "shortName": "Cap Innovation 2024",
+      "status": "closed",
+      "openForSubscription": false
+    },
+    {
+      "code": "onevest-scale-up-fund-iv",
+      "name": "1vest Scale-up Fund IV",
+      "shortName": "Scale-up IV",
+      "status": "open",
+      "openForSubscription": true
+    },
+    {
+      "code": "onevest-direct-lending-viii",
+      "name": "1vest Direct Lending VIII",
+      "shortName": "VDL VIII",
+      "status": "open",
+      "openForSubscription": true
+    },
+    {
+      "code": "onevest-climate-transition-fund",
+      "name": "1vest Climate Transition Fund",
+      "shortName": "Climate Transition",
+      "status": "open",
+      "openForSubscription": true
+    }
+  ],
+  "holdings": [
+    { "fund": "onevest-capital-europe-3", "valueDate": "2025-11-14", "units": 331 },
+    { "fund": "onevest-flexible-opportunities-3", "valueDate": "2022-09-15", "units": 319 },
+    { "fund": "qorval-founders-club", "valueDate": "2021-07-15", "units": 353 },
+    { "fund": "cap-innovation-2018", "valueDate": "2018-12-20", "units": 37 },
+    { "fund": "qorval-patrimoine-2020", "valueDate": "2020-12-15", "units": 279 },
+    { "fund": "cap-innovation-patrimoine-n-10", "valueDate": "2017-05-15", "units": 31 }
+  ]
+}

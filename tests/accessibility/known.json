@@ -1,0 +1,4 @@
+{
+  "about": "Violations the automated accessibility test already knows (scripts/accessibility.mjs). Each has its issue and an expiry date (AGENTS.md, rule 4): past it, or once it no longer occurs, the test fails. `page` names every segment of the page's id, `*` standing for any one; an entry absent from one of the pages it names fails too, so it names only the pages where it occurs. An entry is renewed only on the owner's word in its issue; otherwise the defect is fixed.",
+  "known": []
+}

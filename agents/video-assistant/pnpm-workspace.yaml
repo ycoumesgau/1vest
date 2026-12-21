@@ -1,0 +1,6 @@
+# Its own workspace root: the worker sits outside the repository's pnpm workspace, with its own
+# lockfile (docs/adr/2026-12-01-video-assistant.md).
+packages: []
+onlyBuiltDependencies:
+  - "@livekit/local-inference"
+  - onnxruntime-node

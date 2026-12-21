@@ -1,0 +1,118 @@
+/* D0 v117's rules for the Combobox « recherche », the SidePanel non modal on a clear backdrop and
+   « Annuler » tertiary (#574, BO-44), in a file of their own: copied verbatim from
+   `docs/design/frames/kit-d0-v117/css-search-panel-v117.css.txt` and the sheet of that version
+   (`.iv-sidepanel__foot--end`), but the specimens' frame (`.iv-clearframe`), until the sheet of
+   that version is copied. The last block is the kit's. */
+/* Version 117 (06/12/2026): Combobox « recherche », SidePanel non modal sur fond clair, « Annuler » tertiaire (#574, BO-44). */
+.iv-input--search > .iv-i {
+  flex: none;
+  color: var(--text-muted);
+}
+.iv-input--search input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+}
+.iv-input--search.is-focus {
+  border-color: var(--focus-ring);
+  box-shadow: 0 0 0 1px var(--focus-ring);
+}
+.iv-combo--search .iv-combo__list--search {
+  max-height: 440px;
+  padding: 6px;
+  border-radius: var(--radius-12);
+}
+.iv-combo--search .iv-combo__group {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 8px 4px;
+  color: var(--text-muted);
+  font: 600 0.75rem / 1.333 var(--font-text);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.iv-combo--search .iv-combo__option--rich {
+  align-items: flex-start;
+  padding: 8px;
+  border-radius: var(--radius-8);
+}
+.iv-combo--search .iv-combo__option--rich > .iv-i {
+  flex: none;
+  margin-top: 2px;
+  color: var(--text-muted);
+}
+.iv-combo--search .iv-combo__option--rich mark {
+  background: none;
+  color: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.iv-combo--search .iv-combo__option--rich small {
+  display: block;
+  margin-top: 2px;
+  color: var(--text-muted);
+  font-size: 0.8125rem;
+  line-height: 1.385;
+  font-weight: 400;
+}
+.iv-combo--search .iv-combo__foot {
+  margin-top: 6px;
+  padding: 10px 8px 4px;
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+  font: 400 0.8125rem / 1.385 var(--font-text);
+}
+.iv-combo--search .iv-combo__foot p {
+  margin: 0;
+}
+.iv-combo--search .iv-combo__empty--search {
+  padding: 14px 16px;
+  border-radius: var(--radius-12);
+}
+.iv-combo--search .iv-combo__empty--search span {
+  font-size: 0.875rem;
+  line-height: 1.43;
+}
+.iv-combo--inline .iv-combo__list,
+.iv-combo--inline .iv-combo__empty {
+  position: static;
+  max-height: none;
+  margin-top: 8px;
+  box-shadow: none;
+  border: 1px solid var(--border);
+}
+/* Volet non modal sur fond clair */
+.iv-scrim.iv-scrim--clear {
+  background: transparent;
+  pointer-events: none;
+}
+.iv-scrim.iv-scrim--clear > .iv-sidepanel {
+  pointer-events: auto;
+}
+.iv-compact .iv-scrim.iv-scrim--clear {
+  background: var(--scrim);
+  pointer-events: auto;
+}
+.iv-sidepanel .iv-combo--inline {
+  max-width: none;
+}
+.iv-sidepanel__foot--end {
+  justify-content: flex-end;
+}
+/* The kit's: on a page, the clear backdrop is fixed under the demo banner, whose bottom the panel
+   measures (`--iv-clear-top`), and under a shell's sticky bar (`--iv-sticky-top`, its bottom edge
+   in the back office: D3's `bo-scrim--clear`); it has no `.iv-scrim--modal`, which would cover
+   the banner. Under 600 px the panel is the usual modal sheet (D0 v117), drawn by the modal
+   panel itself. Not modal, it is on the content panels' layer (4, as `.iv-rowpanel`), under a
+   shell's bar and its menus (5) and the drawer (6, 7), not on the modals' (20). */
+.iv-scrim.iv-scrim--side.iv-scrim--clear {
+  position: fixed;
+  inset: max(var(--iv-clear-top, 0px), var(--iv-sticky-top, 0px)) 0 0 0;
+  z-index: 4;
+  width: auto;
+  padding-top: 0;
+  border-radius: 0;
+}
+.iv-scrim--clear > .iv-sidepanel {
+  max-height: 100%;
+}

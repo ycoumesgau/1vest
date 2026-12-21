@@ -1,0 +1,10 @@
+/* The side column of a page is 380 px in the back office (D3 `bo.css`, v24): the kit's default
+   is 360 px. Two equal halves and a section nav keep the kit's own widths. */
+.iv-pagecols:not(.iv-pagecols--halves, .iv-pagecols--nav) {
+  --pagecols-side: 380px;
+}
+
+/* A note under a box's list (D3 v104 `BO-43-ecartee`, « Ce que l'écart a fait »). */
+.iv-note.bo-note-top {
+  margin-top: 12px;
+}

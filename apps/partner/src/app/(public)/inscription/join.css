@@ -1,0 +1,22 @@
+/* PAR-03 « Inscription du cabinet » (D2 v172): the step's blocks 16 px apart, as the board. */
+.par-join__body,
+.par-join__main,
+.par-join__sign {
+  gap: 16px;
+}
+.par-join__next {
+  margin: 0;
+  padding-inline-start: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.iv-app .par-join__after {
+  margin: 12px 0 0;
+}
+.par-join__terms {
+  margin-top: 16px;
+}
+.iv-app .par-join__ask {
+  margin: 0;
+}

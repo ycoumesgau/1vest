@@ -1,0 +1,31 @@
+/* INV-62 « Identité de l'entité » (D1 v269 `IdentiteEntite`, v248): the request's heading, and the
+   section's pieces in a framed list. */
+.inv-ei-subhead {
+  font-weight: 600;
+  margin: 0;
+}
+.inv-ei-reqs > .iv-reqs {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-8);
+  box-shadow: none;
+}
+/* A line reported, once 1vest answered (D3 v219 state 6): the value or the answer on its own
+   line under the mark, the request's link beside it. */
+.inv-ei-report-detail {
+  display: block;
+}
+
+/* « Envoyée par … » under « Votre demande », in grey on its own line (D1 (suite) v47, #1133). */
+.inv-ei-dec-sub {
+  display: block;
+  margin-top: 4px;
+}
+
+/* « Nature de l'entité » (D1 (suite) v68, #1298): a mark on its own line under its value, and the
+   declared type's mark drawn tight under the cards. */
+.inv-en-mark {
+  display: flex;
+}
+.inv-en-help {
+  margin-top: -8px;
+}

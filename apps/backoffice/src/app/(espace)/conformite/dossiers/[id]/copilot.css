@@ -1,0 +1,69 @@
+/* BO-46 (D3 v145 `BO-46-copilote`): the panel at the fixed height the canvas gives it (bo.css,
+   `.bo-chat--fixed { height: 640px }`); its column's width and stay are PageColumns' own
+   (`sideWidth`, `stay`). A draft sits in the thread, after the answer that wrote it (v149). */
+.bo-chat--fixed,
+.bo-chat--fixed .bo-copilot {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.bo-chat--fixed .bo-copilot > .iv-chat {
+  height: 640px;
+  min-height: 0;
+}
+
+/* BO-41's « Décision » shortens only while the panel sits beside the review (D3 v145, v149's
+   note); stacked under it, below PageColumns' break (800 px of the review's width), the review
+   stays whole (v150). The review's width, not the window's, decides: the side menu takes room. */
+.bo-review-cols {
+  container: bo-review / inline-size;
+}
+.bo-review-alone {
+  display: contents;
+}
+@container bo-review (min-width: 800px) {
+  .bo-review-alone {
+    display: none;
+  }
+}
+@container bo-review (max-width: 799.98px) {
+  .bo-review-beside {
+    display: none;
+  }
+}
+
+/* On a phone the panel is a full-screen sheet over the review (D3 v150 `BO-46-copilote-390`,
+   bo.css `.bo-sheet--chat`, `.bo-chat--sheet`): the thread fills it and sits on its latest
+   messages. The column under the review, empty then, goes. */
+.bo-sheet--chat {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+}
+.bo-sheet--chat .bo-copilot {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+.bo-sheet--chat .bo-copilot > .iv-chat {
+  flex: 1;
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.bo-sheet--chat .iv-chat__log {
+  justify-content: flex-end;
+}
+.bo-sheet--chat .iv-chat__log > * {
+  flex: none;
+}
+@media (max-width: 799.98px) {
+  .bo-review-cols .iv-pagecols__side {
+    display: none;
+  }
+}

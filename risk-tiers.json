@@ -1,0 +1,90 @@
+{
+  "rules": [
+    {
+      "tier": 2,
+      "paths": [
+        "AGENTS.md",
+        "CLAUDE.md",
+        "**/AGENTS.md",
+        "**/CLAUDE.md",
+        "**/SKILL.md",
+        ".claude/**",
+        ".cursor/**",
+        ".agents/**",
+        ".github/**",
+        ".githooks/**",
+        "scripts/**",
+        "verify.config.json",
+        "risk-tiers.json",
+        "agent-memory.config.json",
+        "docs/prd/**",
+        "biome.json",
+        ".secretlintrc.json",
+        ".secretlintignore",
+        "vitest.config.ts",
+        "tests/structure/**",
+        "tests/accessibility/**",
+        "**/.npmrc",
+        "**/pnpm-workspace.yaml",
+        "**/pnpm-lock.yaml",
+        "**/package-lock.json",
+        "mobile/scripts/**",
+        "agents/*/scripts/**",
+        "integrations/*/scripts/**",
+        "mobile/vitest.config.ts",
+        "agents/*/vitest.config.ts",
+        "mobile/tsconfig*.json",
+        "agents/*/tsconfig*.json",
+        "integrations/*/vitest.config.ts",
+        "integrations/*/tsconfig*.json",
+        "docs/brand/**",
+        ".gitignore",
+        "**/package.json",
+        "apps/*/vercel.json",
+        "apps/core/src/payload.config.ts",
+        "apps/core/src/instrumentation.ts",
+        "apps/core/src/boot.ts",
+        "apps/core/src/cms/collections/**",
+        "apps/core/src/domain/db/**"
+      ],
+      "secondPass": true
+    },
+    {
+      "tier": 2,
+      "secondPass": true,
+      "paths": [
+        "**/migrations/**",
+        "**/auth/**",
+        "**/access/**",
+        "**/invitations/**",
+        "**/tenancy/**",
+        "**/tenants/**",
+        "**/billing/**",
+        "**/payments/**",
+        "docs/adr/*-auth-*.md"
+      ]
+    },
+    {
+      "tier": 1,
+      "paths": ["docs/adr/**"]
+    },
+    {
+      "tier": 0,
+      "paths": [
+        "docs/**/*.md",
+        "docs/**/*.png",
+        "docs/**/*.jpg",
+        "docs/**/*.webp",
+        "README.md",
+        "**/README.md",
+        "CHANGELOG.md"
+      ]
+    }
+  ],
+  "default": 1,
+  "tiers": {
+    "0": "content only: pages and images under docs/, and README files. Merges once CI is green and one fresh-context review found nothing blocking.",
+    "1": "ordinary code, and decision records. Reviewed with fresh context; the session merges once Verify is green and the findings are settled.",
+    "2": "what binds the project (its checks, CI, contract, instructions for agents and product requirements), or authentication, tenancy, billing and migrations. The session merges after a second fresh-context pass and marks the pull request \"Tier 2\"; the owner reads after the fact (docs/adr/2026-11-25-merging.md)."
+  }
+}

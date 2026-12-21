@@ -1,0 +1,1 @@
+ALTER TABLE "app"."requirement" ADD COLUMN "due_on" date;

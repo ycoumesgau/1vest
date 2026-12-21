@@ -1,0 +1,263 @@
+/* D0 v162-v163's rules for ColorField's picker and the sign-in help page (#1242), in a file of
+   their own: copied from `docs/design/frames/kit-d0-v163/issue-1242/css-99-version162.css.txt`,
+   formatted, until the sheet of that version is copied. */
+/* v162 : sélecteur de couleur de ColorField, page « Aide à la connexion » (#1242) */
+.iv-colorfield .iv-colorfield__pick {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  flex: none;
+  margin: -4px 0 -4px -6px;
+  padding: 4px 4px 4px 6px;
+  border: 0;
+  border-radius: var(--radius-8);
+  background: none;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+.iv-colorfield .iv-colorfield__pick:hover {
+  background: var(--surface-alt);
+}
+.iv-colorfield .iv-colorfield__pick:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+.iv-colorpick-anchor {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.iv-colorpick {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 320px;
+  max-width: 100%;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-12);
+  background: var(--surface-raised);
+  box-shadow: var(--elevation-3);
+  color: var(--text);
+}
+.iv-colorpick .iv-colorpick__area {
+  position: relative;
+  height: 168px;
+  border-radius: var(--radius-8);
+  background:
+    linear-gradient(to top, #000, rgba(0, 0, 0, 0)),
+    linear-gradient(to right, #fff, hsl(var(--iv-cp-hue) 100% 50%));
+  touch-action: none;
+}
+.iv-colorpick .iv-colorpick__thumb,
+.iv-colorpick .iv-colorpick__huethumb {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  border-radius: var(--radius-full);
+  border: 2px solid #fff;
+  box-shadow:
+    0 0 0 1px rgba(0, 0, 0, 0.45),
+    0 1px 3px rgba(0, 0, 0, 0.35);
+  transform: translate(-50%, -50%);
+  cursor: grab;
+}
+.iv-colorpick .iv-colorpick__hue {
+  position: relative;
+  height: 12px;
+  margin: 4px 0;
+  border-radius: var(--radius-full);
+  background: linear-gradient(
+    to right,
+    #f00,
+    #ff0 17%,
+    #0f0 33%,
+    #0ff 50%,
+    #00f 67%,
+    #f0f 83%,
+    #f00
+  );
+  touch-action: none;
+}
+.iv-colorpick .iv-colorpick__huethumb {
+  top: 50%;
+  background: transparent;
+}
+.iv-colorpick .iv-colorpick__thumb:focus-visible,
+.iv-colorpick .iv-colorpick__huethumb:focus-visible,
+.iv-colorpick .is-focus {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+.iv-colorpick .iv-colorpick__keys {
+  margin: -4px 0 0;
+  color: var(--text-muted);
+  font: 400 0.75rem / 1.4 var(--font-text);
+}
+.iv-colorpick .iv-colorpick__row {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+}
+.iv-colorpick .iv-colorpick__hex {
+  flex: 0 0 112px;
+}
+.iv-colorpick .iv-colorpick__hex input {
+  font-variant-numeric: tabular-nums;
+  text-transform: uppercase;
+}
+.iv-colorpick .iv-colorpick__preview {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 44px;
+  padding: 4px 12px;
+  border-radius: var(--radius-8);
+  box-shadow: inset 0 0 0 1px var(--border-strong);
+  font: 600 0.875rem / 1.3 var(--font-text);
+}
+.iv-colorpick .iv-colorpick__preview small {
+  font: 400 0.75rem / 1.3 var(--font-text);
+}
+.iv-colorpick .iv-colorpick__label {
+  margin: 0 0 8px;
+  color: var(--text-muted);
+  font: 600 0.75rem / 1.333 var(--font-text);
+}
+.iv-colorpick .iv-colorpick__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.iv-colorpick .iv-colorpick__chip {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-full);
+  box-shadow: inset 0 0 0 1px var(--border-strong);
+  cursor: pointer;
+}
+.iv-colorpick .iv-colorpick__chip.is-on {
+  box-shadow:
+    0 0 0 2px var(--surface-raised),
+    0 0 0 4px var(--text);
+}
+.iv-colorpick .iv-colorpick__chip:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 4px;
+}
+.iv-colorpick .iv-colorpick__fix {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  border-radius: var(--radius-8);
+  background: var(--surface-alt);
+  font: 400 0.875rem / 1.43 var(--font-text);
+}
+.iv-colorpick .iv-colorpick__fix p {
+  margin: 0;
+}
+.iv-colorpick .iv-colorpick__acts {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+.iv-colorpick.iv-colorpick--sheet {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-12) var(--radius-12) 0 0;
+  gap: 0;
+}
+.iv-colorpick--sheet .iv-sheet__body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.iv-colorpick--sheet .iv-colorpick__thumb,
+.iv-colorpick--sheet .iv-colorpick__huethumb {
+  width: 28px;
+  height: 28px;
+}
+.iv-colorpick--sheet .iv-colorpick__thumb::after,
+.iv-colorpick--sheet .iv-colorpick__huethumb::after {
+  content: "";
+  position: absolute;
+  inset: -10px;
+}
+.iv-colorpick--sheet .iv-colorpick__hue {
+  height: 16px;
+  margin: 8px 0;
+}
+.iv-colorpick--sheet .iv-colorpick__chip {
+  width: 44px;
+  height: 44px;
+}
+.iv-colorpick--sheet .iv-colorpick__acts .iv-button {
+  flex: 1;
+}
+.iv-signhelp {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 24px 0;
+  color: var(--text);
+}
+.iv-signhelp > h1 {
+  margin: 8px 0 0;
+}
+.iv-signhelp .iv-signhelp__lead {
+  margin: 0;
+  color: var(--text-muted);
+  font: 400 1.0625rem / 1.5 var(--font-text);
+}
+.iv-signhelp .iv-signhelp__sec {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 20px 24px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-12);
+  background: var(--surface-raised);
+}
+.iv-signhelp .iv-signhelp__sec h2,
+.iv-signhelp .iv-signhelp__sec p {
+  margin: 0;
+}
+.iv-signhelp .iv-signhelp__list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding-inline-start: 20px;
+}
+.iv-signhelp .iv-signhelp__form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  width: 100%;
+}
+.iv-signhelp .iv-signhelp__form .iv-field {
+  width: 100%;
+}
+.iv-signhelp .iv-link--back {
+  align-self: flex-start;
+}
+.iv-signhelp.iv-signhelp--phone {
+  padding: 16px 0;
+}
+.iv-signhelp--phone .iv-signhelp__sec {
+  padding: 16px;
+}
+.iv-signhelp--phone .iv-signhelp__sec > .iv-button,
+.iv-signhelp--phone .iv-signhelp__form > .iv-button {
+  width: 100%;
+}

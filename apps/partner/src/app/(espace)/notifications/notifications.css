@@ -1,0 +1,81 @@
+/* PAR-11 « Notifications » (D2 v144): the filters over the list, by day; « Ce que vous recevez »
+   beside it. */
+.par-notif__main {
+  gap: 16px;
+}
+.par-notif__bar {
+  gap: 12px 16px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+.par-notif__bar .par-notif__category {
+  width: 240px;
+}
+.par-notif__grow {
+  flex: 1;
+}
+.par-notif__filter,
+.par-notif__settings {
+  display: none;
+}
+.par-notif__list {
+  padding-top: 4px;
+}
+.par-notif__day {
+  margin: 16px 0 4px;
+}
+.par-notif__list .iv-notif {
+  max-width: none;
+}
+.par-notif__older {
+  margin-top: 16px;
+}
+.par-notif__choose {
+  margin-top: 16px;
+}
+.par-notif__note {
+  margin-top: 16px;
+}
+.par-notif__refused {
+  color: var(--danger, var(--text));
+}
+.par-notif__sheet {
+  gap: 4px;
+  margin: 0;
+  padding: 0 16px 16px;
+  border: 0;
+}
+.par-notif__navbar {
+  display: none;
+}
+/* At 390 px (states 5 and 6): the setting goes to the head, the category to a sheet, and the
+   side box away. */
+@media (max-width: 599.98px) {
+  .par-notif__bar .par-notif__category,
+  .par-notif .iv-pagecols__side,
+  .par-notif__grow {
+    display: none;
+  }
+  .par-notif .par-head,
+  .iv-webshell:has(.par-notif) .iv-webshell__top {
+    display: none;
+  }
+  .par-notif__navbar {
+    display: block;
+    margin: -16px -16px 0;
+  }
+  /* The lines on the page, with no box (state 5). */
+  .par-notif .par-notif__list {
+    padding: 0;
+    border: 0;
+    background: none;
+    box-shadow: none;
+  }
+  .par-notif__bar {
+    justify-content: space-between;
+    align-items: center;
+  }
+  .par-notif__filter {
+    display: inline-flex;
+  }
+}

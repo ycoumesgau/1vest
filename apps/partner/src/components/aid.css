@@ -1,0 +1,168 @@
+/* « Aider le client » (D2 v173 `PAR-26-suite` states 3 and 8): the drawer's cards. */
+.par-aid {
+  gap: 16px;
+}
+.par-aid__card {
+  padding: 14px 16px;
+}
+.par-aid__head {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+.par-aid__title {
+  gap: 2px;
+  min-width: 0;
+}
+.par-aid__title > * {
+  margin: 0;
+}
+.par-aid__tools {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex: none;
+}
+.par-aid__change {
+  margin-top: 12px;
+}
+.par-aid__kv {
+  grid-template-columns: 130px minmax(0, 1fr);
+}
+.par-aid__change > p {
+  margin: 8px 0 0;
+}
+.par-aid__nav {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.par-aid__nav > span {
+  flex: 1;
+}
+.par-aid__foot {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* « Aider le client » on an identity piece (D2 v184 `PAR-26-aide` 18 a to 18 f). */
+.par-aid-id__box {
+  gap: 16px;
+}
+.par-aid-id__box > h3 {
+  margin: 0;
+}
+.par-aid-id__slot {
+  gap: 8px;
+}
+.par-aid-id__slot > h4 {
+  margin: 0;
+}
+/* « Origine de la pièce » and « Date de réception » side by side, the date 160 px wide. */
+.par-aid-id__meta {
+  display: flex;
+  gap: 16px 24px;
+  align-items: flex-start;
+}
+.par-aid-id__source {
+  flex: 1 1 200px;
+  min-width: 0;
+}
+.par-aid-id__received {
+  flex: none;
+  width: 160px;
+}
+.par-aid-id__entered {
+  margin: 8px 0 0;
+}
+.par-aid-id__others {
+  grid-template-columns: 150px minmax(0, 1fr);
+  margin: 0;
+}
+/* The phone's words and camera (D2 v176 `PAR-24-verso`, states 5 and 7). */
+.par-aid-id__narrow,
+.par-aid-id__photo {
+  display: none;
+}
+@media (max-width: 599.98px) {
+  .par-aid-id__wide {
+    display: none;
+  }
+  .par-aid-id__narrow {
+    display: inline;
+  }
+  /* « Prendre en photo » comes first, before « Choisir un fichier ». */
+  .par-aid-id__photo {
+    display: inline-flex;
+    order: -1;
+  }
+  .par-aid-id__meta {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  /* In a column the 200 px basis would be a height. */
+  .par-aid-id__source {
+    flex: none;
+  }
+  .par-aid-id__received {
+    width: auto;
+  }
+}
+
+/* The foot with a line under its buttons (D2 v184 `PAR-26-aide` 19 d). */
+.par-aid__actions {
+  gap: 6px;
+  align-items: flex-end;
+}
+.par-aid__buttons {
+  gap: 8px;
+}
+
+/* « Aider le client » on a declared tax residence (D2 v184 `PAR-26-aide` 19 a): the change, 150 px keys. */
+.par-aid-res__kv {
+  grid-template-columns: 150px minmax(0, 1fr);
+  margin: 0;
+}
+
+/* D2 v216 `PAR-26-kbis` (#1312): the extract's note, its field helps and its before/after. */
+.par-kbis > .iv-note > .iv-i {
+  flex: none;
+}
+.par-kbis--neutral > .iv-note > .iv-i {
+  color: var(--text-muted);
+}
+.par-kbis--warning > .iv-note > .iv-i {
+  color: var(--status-warning);
+}
+.par-kbis--error > .iv-note > .iv-i {
+  color: var(--status-error);
+}
+.par-kbis__line {
+  display: block;
+}
+.par-kbis__line + .par-kbis__line {
+  margin-top: 6px;
+}
+.par-kbis__warn {
+  color: var(--status-warning-text, var(--text));
+}
+.par-kbis__take {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+.par-kbis__value {
+  display: block;
+}
+.par-kbis__foot {
+  margin: 0;
+}
+.par-kbis__hold {
+  margin: 0;
+  text-align: end;
+}

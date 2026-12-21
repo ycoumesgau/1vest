@@ -1,0 +1,212 @@
+// BO-84 « Lancer un trimestre », steps 1 to 3 (D3 v145 `BO-84-apercu`; step 1 open follows
+// BO-81's choose step until its frame is drawn, issue #445): choose a quarter and the funds,
+// preview the totals by firm and the anomalies, issue one statement per firm.
+
+export const retrocessionRunFr = {
+  'bo.run.title': 'Lancement des rétrocessions d’un trimestre',
+  'bo.run.step': 'Étape {{n}} : ',
+  'bo.run.state.done': ', fait',
+  'bo.run.state.current': ', en cours',
+  'bo.run.state.ready': ', prêt',
+  'bo.run.state.todo': ', à venir',
+  'bo.run.choose': 'Choisir',
+  'bo.run.edit': 'Modifier',
+  'bo.run.edit.what': ' le choix',
+  'bo.run.summary.one': '{{quarter}}, du {{from}} au {{to}} : {{days}} jours. 1 fonds.',
+  'bo.run.summary.many': '{{quarter}}, du {{from}} au {{to}} : {{days}} jours. {{n}} fonds.',
+  'bo.run.quarter': 'Trimestre',
+  'bo.run.quarter.option': '{{quarter}}, du {{from}} au {{to}}',
+  'bo.run.quarter.none':
+    'Aucun trimestre clos n’attend son lancement. Le {{quarter}} se lance après le {{date}}.',
+  'email.notice.E11.subject': 'Un relevé de rémunération est disponible',
+  'email.notice.E11.body':
+    'Un relevé de rémunération de votre cabinet vient d’être émis. Ouvrez votre espace pour le consulter et valider sa facture.',
+  'bo.run.anomaly.loose.separator': ' ; ',
+  'bo.run.funds.all': 'Le trimestre se lance pour tous les fonds à la fois : {{funds}}.',
+  'bo.run.see': 'Voir l’aperçu',
+  'bo.run.preview': 'Aperçu',
+  'bo.run.preview.unavailable':
+    'L’aperçu ne s’affiche pas pour ce choix. Rien n’est émis : modifiez le choix ou réessayez.',
+  'bo.run.fact.firms': 'Cabinets',
+  'bo.run.fact.lines': 'Lignes',
+  'bo.run.fact.amount': 'Total hors taxe',
+  'bo.run.fact.held': 'En attente à l’émission',
+  'bo.run.fact.held.one': '1 relevé',
+  'bo.run.fact.held.many': '{{n}} relevés',
+  'bo.run.loose.title.one': '1 détention n’a pas de cabinet',
+  'bo.run.loose.title.many': '{{n}} détentions n’ont pas de cabinet',
+  'bo.run.loose.detail.amount': '{{who}} : {{amount}} ne sont dans aucun relevé.',
+  'bo.run.loose.detail': '{{who}} : ces parts ne sont dans aucun relevé.',
+  'bo.run.loose.who': '{{names}}, {{fund}} part {{class}}',
+  'bo.run.loose.action': 'Attribuer',
+  'bo.run.held.detail': 'Le relevé est émis, son paiement reste en attente.',
+  'bo.run.held.attestation.title': '{{firm}} : attestation annuelle {{year}} manquante',
+  'bo.run.held.attestation.detail':
+    'Le relevé est émis, son paiement reste en attente et le cabinet en voit la raison.',
+  'bo.run.held.billing.title': '{{firm}} : compte de facturation non vérifié',
+  'bo.run.held.billing.detail':
+    'Changé le {{date}}. Le relevé est émis, son paiement reste en attente.',
+  'bo.run.held.billing.missing.title': '{{firm}} : aucun compte de facturation',
+  'bo.run.held.agreement.ended.title': '{{firm}} : convention terminée le {{date}}',
+  'bo.run.held.agreement.suspended.title': '{{firm}} : convention suspendue',
+  'bo.run.held.agreement.title': '{{firm}} : convention qui n’est pas en vigueur',
+  'bo.run.rate.title': '{{firm}} : taux au-dessus du maximum de {{fund}}',
+  'bo.run.rate.detail':
+    'Le taux de la convention dépasse celui du règlement : le calcul s’arrête au maximum.',
+  'bo.run.see.firm': 'Voir',
+  'bo.run.table': 'Totaux par cabinet',
+  'bo.run.col.firm': 'Cabinet',
+  'bo.run.col.lines': 'Lignes',
+  'bo.run.col.amount': 'Montant hors taxe',
+  'bo.run.col.state': 'État',
+  'bo.run.ready': 'Prêt',
+  'bo.run.held': 'En attente',
+  'bo.run.total.one': 'Total, 1 cabinet',
+  'bo.run.total.many': 'Total, {{n}} cabinets',
+  'bo.run.empty': 'Aucune ligne sur ce trimestre : aucun relevé ne serait émis.',
+  'bo.run.note.lines':
+    'Une ligne par détention et par cabinet : l’assiette, le taux des frais, le taux de la convention et les jours de droit.',
+  'bo.run.note.base.nav_share':
+    'Assiette de {{fund}} : valeur des parts à la valeur liquidative du {{date}}.',
+  'bo.run.note.base.nav_share.none':
+    'Assiette de {{fund}} : valeur des parts à la dernière valeur liquidative publiée.',
+  'bo.run.note.base.subscriptions_net': 'Assiette de {{fund}} : souscriptions nettes des rachats.',
+  'bo.run.note.base.min_subscriptions_nav':
+    'Assiette de {{fund}} : souscriptions nettes des rachats pendant le blocage, puis la plus faible des souscriptions et de la valeur des parts.',
+  'bo.run.note.base.nav_pro_rata_subscriptions':
+    'Assiette de {{fund}} : valeur liquidative, au prorata des souscriptions du cabinet.',
+  'bo.run.note.rates.none': 'Aucun taux n’est au-dessus du maximum d’un fonds.',
+  'bo.run.note.shared.one': '1 détention partagée entre deux cabinets : {{list}}',
+  'bo.run.note.shared.many': '{{n}} détentions partagées entre deux cabinets : {{list}}',
+  'bo.run.note.shared.holding': '{{name}}, {{fund}} part {{class}}',
+  'bo.run.note.shared.and': ', et ',
+  'bo.run.note.shared.group.one': '{{holdings}}, a changé de cabinet le {{date}}. {{days}}.',
+  'bo.run.note.shared.group.many': '{{holdings}}, ont changé de cabinet le {{date}}. {{days}}.',
+  'bo.run.note.shared.group.one.undated': '{{holdings}} : {{days}}.',
+  'bo.run.note.shared.group.many.undated': '{{holdings}} : {{days}}.',
+  'bo.run.note.shared.days': '{{n}} jours pour {{firm}}',
+  'bo.run.note.shared.see': 'Voir l’attribution',
+  'bo.ret.list.empty.note':
+    'Avant de lancer, un aperçu montre chaque relevé ; rien n’est émis tant que vous ne confirmez pas. Un trimestre émis ne s’annule pas dans l’application. Les relevés et les lancements passés s’afficheront ici.',
+  'bo.run.go': 'Émettre',
+  'bo.run.go.warning':
+    'Un lancement ne s’annule pas dans l’application. Chaque cabinet est prévenu qu’un relevé est disponible dans son espace, avec sa facture à valider ; le message ne contient aucun montant.',
+  'bo.run.go.locked': 'Aucun relevé à émettre : ce trimestre n’a aucune ligne pour ces fonds.',
+  'bo.run.go.action.one': 'Émettre le relevé',
+  'bo.run.go.action.many': 'Émettre les {{n}} relevés',
+  'bo.done.retro.run_issued':
+    'Les relevés du trimestre sont émis. Chaque cabinet est prévenu, sans montant.',
+  'bo.error.conflict.gate.not_ended':
+    'Ce trimestre n’est pas encore clos : il se lance après son dernier jour.',
+  'bo.error.conflict.gate.all_funds':
+    'Un trimestre se lance pour tous les fonds à la fois, et la liste des fonds a changé : rechargez la page.',
+  'bo.error.conflict.gate.not_next':
+    'Ce trimestre ne suit pas le dernier trimestre lancé : les trimestres se lancent dans l’ordre, sans en sauter un.',
+  'bo.error.conflict.run_issued': 'Ce trimestre est déjà lancé. Il ne s’annule pas.',
+  'bo.error.invalid.fundIds.required': 'Choisissez au moins un fonds.',
+  'bo.error.invalid.start.not_a_quarter': 'Choisissez un trimestre.',
+} as const
+
+export const retrocessionRunEn: Record<keyof typeof retrocessionRunFr, string> = {
+  'bo.run.title': 'Launching a quarter’s retrocessions',
+  'bo.run.step': 'Step {{n}}: ',
+  'bo.run.state.done': ', done',
+  'bo.run.state.current': ', in progress',
+  'bo.run.state.ready': ', ready',
+  'bo.run.state.todo': ', to come',
+  'bo.run.choose': 'Choose',
+  'bo.run.edit': 'Change',
+  'bo.run.edit.what': ' the choice',
+  'bo.run.summary.one': '{{quarter}}, from {{from}} to {{to}}: {{days}} days. 1 fund.',
+  'bo.run.summary.many': '{{quarter}}, from {{from}} to {{to}}: {{days}} days. {{n}} funds.',
+  'bo.run.quarter': 'Quarter',
+  'bo.run.quarter.option': '{{quarter}}, from {{from}} to {{to}}',
+  'bo.run.quarter.none':
+    'No closed quarter is waiting to be launched. The {{quarter}} is launched after {{date}}.',
+  'email.notice.E11.subject': 'A remuneration statement is available',
+  'email.notice.E11.body':
+    'A remuneration statement of your firm has just been issued. Open your space to read it and validate its invoice.',
+  'bo.run.anomaly.loose.separator': '; ',
+  'bo.run.funds.all': 'The quarter is launched for every fund at once: {{funds}}.',
+  'bo.run.see': 'See the preview',
+  'bo.run.preview': 'Preview',
+  'bo.run.preview.unavailable':
+    'The preview does not show for this choice. Nothing is issued: change the choice or try again.',
+  'bo.run.fact.firms': 'Firms',
+  'bo.run.fact.lines': 'Lines',
+  'bo.run.fact.amount': 'Total before tax',
+  'bo.run.fact.held': 'On hold when issued',
+  'bo.run.fact.held.one': '1 statement',
+  'bo.run.fact.held.many': '{{n}} statements',
+  'bo.run.loose.title.one': '1 holding has no firm',
+  'bo.run.loose.title.many': '{{n}} holdings have no firm',
+  'bo.run.loose.detail.amount': '{{who}}: {{amount}} are in no statement.',
+  'bo.run.loose.detail': '{{who}}: these units are in no statement.',
+  'bo.run.loose.who': '{{names}}, {{fund}} class {{class}}',
+  'bo.run.loose.action': 'Attribute',
+  'bo.run.held.detail': 'The statement is issued, its payment stays on hold.',
+  'bo.run.held.attestation.title': '{{firm}}: yearly attestation {{year}} missing',
+  'bo.run.held.attestation.detail':
+    'The statement is issued, its payment stays on hold and the firm sees why.',
+  'bo.run.held.billing.title': '{{firm}}: billing account not checked',
+  'bo.run.held.billing.detail':
+    'Changed on {{date}}. The statement is issued, its payment stays on hold.',
+  'bo.run.held.billing.missing.title': '{{firm}}: no billing account',
+  'bo.run.held.agreement.ended.title': '{{firm}}: agreement ended on {{date}}',
+  'bo.run.held.agreement.suspended.title': '{{firm}}: agreement suspended',
+  'bo.run.held.agreement.title': '{{firm}}: agreement not in force',
+  'bo.run.rate.title': '{{firm}}: rate above the maximum of {{fund}}',
+  'bo.run.rate.detail':
+    'The agreement’s rate exceeds the fund rules’: the computation stops at the maximum.',
+  'bo.run.see.firm': 'See',
+  'bo.run.table': 'Totals by firm',
+  'bo.run.col.firm': 'Firm',
+  'bo.run.col.lines': 'Lines',
+  'bo.run.col.amount': 'Amount before tax',
+  'bo.run.col.state': 'State',
+  'bo.run.ready': 'Ready',
+  'bo.run.held': 'On hold',
+  'bo.run.total.one': 'Total, 1 firm',
+  'bo.run.total.many': 'Total, {{n}} firms',
+  'bo.run.empty': 'No line in this quarter: no statement would be issued.',
+  'bo.run.note.lines':
+    'One line per holding and per firm: the base, the fee rate, the agreement’s rate and the days of entitlement.',
+  'bo.run.note.base.nav_share': 'Base of {{fund}}: value of the units at the NAV of {{date}}.',
+  'bo.run.note.base.nav_share.none':
+    'Base of {{fund}}: value of the units at the last published NAV.',
+  'bo.run.note.base.subscriptions_net': 'Base of {{fund}}: subscriptions net of redemptions.',
+  'bo.run.note.base.min_subscriptions_nav':
+    'Base of {{fund}}: subscriptions net of redemptions during the lock-up, then the lower of the subscriptions and the units’ value.',
+  'bo.run.note.base.nav_pro_rata_subscriptions':
+    'Base of {{fund}}: the NAV, pro rata of the firm’s subscriptions.',
+  'bo.run.note.rates.none': 'No rate is above a fund’s maximum.',
+  'bo.run.note.shared.one': '1 holding shared between two firms: {{list}}',
+  'bo.run.note.shared.many': '{{n}} holdings shared between two firms: {{list}}',
+  'bo.run.note.shared.holding': '{{name}}, {{fund}} class {{class}}',
+  'bo.run.note.shared.and': ', and ',
+  'bo.run.note.shared.group.one': '{{holdings}}, changed firm on {{date}}. {{days}}.',
+  'bo.run.note.shared.group.many': '{{holdings}}, changed firm on {{date}}. {{days}}.',
+  'bo.run.note.shared.group.one.undated': '{{holdings}}: {{days}}.',
+  'bo.run.note.shared.group.many.undated': '{{holdings}}: {{days}}.',
+  'bo.run.note.shared.days': '{{n}} days for {{firm}}',
+  'bo.run.note.shared.see': 'See the attribution',
+  'bo.ret.list.empty.note':
+    'Before launching, a preview shows each statement; nothing is issued until you confirm. An issued quarter cannot be cancelled in the application. The statements and past launches will show here.',
+  'bo.run.go': 'Issue',
+  'bo.run.go.warning':
+    'A launch is not undone in the application. Each firm is told that a statement is available in its space, with its invoice to validate; the message holds no amount.',
+  'bo.run.go.locked': 'No statement to issue: this quarter has no line for these funds.',
+  'bo.run.go.action.one': 'Issue the statement',
+  'bo.run.go.action.many': 'Issue the {{n}} statements',
+  'bo.done.retro.run_issued':
+    'The quarter’s statements are issued. Each firm is told, with no amount.',
+  'bo.error.conflict.gate.not_ended':
+    'This quarter has not ended yet: it is launched after its last day.',
+  'bo.error.conflict.gate.all_funds':
+    'A quarter is launched for every fund at once, and the list of funds has changed: reload the page.',
+  'bo.error.conflict.gate.not_next':
+    'This quarter does not follow the last quarter launched: quarters are launched in order, none skipped.',
+  'bo.error.conflict.run_issued': 'This quarter is already launched. It is not undone.',
+  'bo.error.invalid.fundIds.required': 'Choose at least one fund.',
+  'bo.error.invalid.start.not_a_quarter': 'Choose a quarter.',
+}

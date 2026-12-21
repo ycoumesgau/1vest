@@ -1,0 +1,358 @@
+/* D0 v140 (8 December 2026): the home's « Build in-house » chip, its title, the call « Présentation du
+   projet » and its large window (docs/design/frames/kit-d0-v140/). Copied as published, laid out
+   by the formatter; the kit's own few at its end. */
+/* The diagram's frame, from D0's bundle (GuideRelay draws its own around the diagram). */
+.iv-ecosysframe {
+  padding: 16px;
+  border-radius: var(--radius-8);
+  background: var(--ink);
+}
+
+.iv-entry-hero {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px 40px;
+}
+.iv-entry-hero > .iv-entry-intro {
+  flex: 1 1 0;
+  min-width: 0;
+}
+.iv-entry-chip {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  background: var(--bronze);
+  color: var(--ink);
+  font: 600 0.8125rem / 1.2 var(--font-text);
+}
+.iv-entry-pitch {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  gap: 8px;
+  width: 240px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.iv-entry-pitch__art {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-8);
+  background: var(--ink);
+  box-shadow: var(--shadow-2, 0 4px 16px rgba(35, 40, 47, 0.18));
+  transition: transform var(--duration-200, 200ms) var(--easing-standard, ease);
+}
+.iv-entry-pitch__diagram {
+  position: absolute;
+  inset: 8px;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+.iv-entry-pitch__diagram > .iv-ecosys {
+  width: auto;
+  max-width: 100%;
+  height: 100%;
+}
+.iv-entry-pitch__icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--bronze);
+  color: var(--ink);
+  transform: translate(-50%, -50%);
+  transition: transform var(--duration-200, 200ms) var(--easing-standard, ease);
+}
+.iv-entry-pitch__title {
+  font: 600 1rem / 1.35 var(--font-text);
+}
+.iv-entry-pitch:hover .iv-entry-pitch__art {
+  transform: translateY(-2px);
+}
+.iv-entry-pitch:hover .iv-entry-pitch__icon {
+  transform: translate(-50%, -50%) scale(1.08);
+}
+.iv-entry-pitch:hover .iv-entry-pitch__title {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.iv-entry-pitch:focus-visible {
+  outline: none;
+}
+.iv-entry-pitch:focus-visible .iv-entry-pitch__art {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+.iv-scrim > .iv-dialog.iv-entry-pitchdialog {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1080px;
+  max-height: 100%;
+}
+.iv-entry-pitchdialog > .iv-entry-pitchdialog__body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+}
+.iv-entry-pitchdialog__body {
+  container: pitch / inline-size;
+}
+.iv-entry-pitchgrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 24px 32px;
+  align-items: start;
+}
+.iv-entry-pitchgrid__media {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.iv-entry-pitchgrid__text h3 {
+  margin: 0 0 6px;
+  font: 600 1.0625rem / 1.4 var(--font-text);
+}
+.iv-entry-pitchgrid__text p {
+  margin: 0 0 20px;
+  color: var(--text);
+  font: 400 0.9375rem / 1.55 var(--font-text);
+}
+.iv-entry-pitchgrid__text p:last-child {
+  margin-bottom: 0;
+}
+.iv-entry-video {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  aspect-ratio: 16 / 9;
+  padding: 24px;
+  border-radius: var(--radius-8);
+  background: var(--ink);
+  color: var(--white);
+  text-align: center;
+}
+.iv-entry-video.is-soon {
+  background: var(--surface-alt);
+  color: var(--text);
+  box-shadow: inset 0 0 0 1px var(--border);
+}
+.iv-entry-video.is-soon > .iv-i {
+  width: 32px;
+  height: 32px;
+  color: var(--text-muted);
+}
+.iv-entry-video__title {
+  margin: 0;
+  font: 600 1rem / 1.4 var(--font-text);
+}
+.iv-entry-video__sub {
+  margin: 0;
+  max-width: 34ch;
+  color: var(--text-muted);
+  font: 400 0.875rem / 1.45 var(--font-text);
+}
+.iv-entry-video__play {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--bronze);
+  color: var(--ink);
+  cursor: pointer;
+}
+.iv-entry-video__play .iv-i {
+  width: 36px;
+  height: 36px;
+}
+.iv-entry-video__play:focus-visible {
+  outline: 2px solid var(--white);
+  outline-offset: 3px;
+}
+.iv-entry-video__cap {
+  position: absolute;
+  inset-inline: 16px;
+  bottom: 12px;
+  margin: 0;
+  font: 400 0.8125rem / 1.4 var(--font-text);
+}
+.iv-entry-pitchdialog .iv-ecosysframe {
+  padding: 12px;
+}
+@container pitch (max-width: 759.98px) {
+  .iv-entry-pitchgrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .iv-entry-pitchgrid__media {
+    display: contents;
+  }
+  .iv-entry-pitchgrid__media > .iv-ecosysframe {
+    order: 3;
+  }
+}
+@container entry (max-width: 599.98px) {
+  .iv-entry-hero {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .iv-entry-pitch {
+    width: 100%;
+    max-width: 360px;
+  }
+}
+
+/* The kit's own: the Dialog wraps its body itself (`.iv-dialog__body`), which takes the scroll and
+   the container the published file sets on `.iv-entry-pitchdialog__body`; the player once played. */
+.iv-entry-pitchdialog .iv-dialog__body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  container: pitch / inline-size;
+}
+.iv-entry-video > iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: inherit;
+}
+
+/* The project's window (the owner, 8 December 2026): other applications may plug into the core,
+   suggested in dashes, never drawn as spaces. */
+.iv-ecosys__more line,
+.iv-ecosys__more circle {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.45);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 4;
+}
+.iv-ecosys__more path {
+  stroke: var(--bronze);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+.iv-ecosys__more text {
+  fill: rgba(255, 255, 255, 0.75);
+  font: 400 12px / 1 var(--font-text);
+  text-anchor: middle;
+}
+
+/* With a video (the owner, 8 December 2026, option 1): the thumbnail plays it at once, large, on
+   a dark ground; the window of text and diagram is one link below it. */
+.iv-scrim:has(> .iv-entry-player) {
+  padding: 24px;
+  background: rgba(0, 19, 31, 0.96);
+}
+.iv-dialog.iv-entry-player {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: 1200px;
+  max-height: 100%;
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  color: var(--white);
+}
+.iv-entry-player > h2 {
+  margin: 0;
+  padding-inline-end: 48px;
+  color: var(--white);
+  font: 600 1.125rem / 1.3 var(--font-display);
+}
+.iv-entry-player > div {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.iv-entry-player__close {
+  position: absolute;
+  top: -10px;
+  right: 0;
+}
+.iv-entry-player__close .iv-iconbtn {
+  color: var(--white);
+}
+.iv-entry-player__screen {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  max-height: calc(100vh - 200px);
+  border-radius: var(--radius-8);
+  background: var(--ink);
+  overflow: hidden;
+}
+.iv-entry-player__screen > iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.iv-entry-player__foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+}
+.iv-entry-player__read {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--bronze);
+  font: 600 1rem / 1.4 var(--font-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.iv-entry-player__read:focus-visible {
+  outline: 2px solid var(--white);
+  outline-offset: 3px;
+}
+.iv-entry-player__go {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.iv-entry-player__go .iv-button--secondary {
+  background: transparent;
+  color: var(--white);
+  border-color: var(--white);
+}
+.iv-entry-player__go .iv-button--primary {
+  background: var(--bronze);
+  color: var(--ink);
+  border-color: var(--bronze);
+}
+@media (max-width: 599.98px) {
+  .iv-scrim:has(> .iv-entry-player) {
+    padding: 16px;
+  }
+  .iv-entry-player__go,
+  .iv-entry-player__go .iv-button {
+    width: 100%;
+  }
+}

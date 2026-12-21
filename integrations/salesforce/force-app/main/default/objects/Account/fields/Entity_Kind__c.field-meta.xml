@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Entity_Kind__c</fullName>
+    <description>The kind of entity the LP chose for the vehicle, pushed back by the platform (investor PRD, « The choice is pushed back to Salesforce »).</description>
+    <label>Type d&apos;entité</label>
+    <length>80</length>
+    <required>false</required>
+    <type>Text</type>
+</CustomField>

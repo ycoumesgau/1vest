@@ -1,0 +1,69 @@
+/* INV-29 and INV-28 (D1 v269 `AssembleesVotes`, `Consultation`; (suite) v57): the frames' own
+   inline styles, copied as drawn: the filters' widths (260, 260 and 200 px), one under the other
+   at 390 px (`MAssembleesVotes`); a document's links side by side; the « À voter » list and the
+   assemblies' table as sections of 12 px; the fund's line and its DemoTag. */
+.inv-vote__filters > .inv-vote__fund,
+.inv-vote__filters > .inv-vote__entity {
+  flex: none;
+  width: 260px;
+}
+.inv-vote__filters > .inv-vote__state {
+  flex: none;
+  width: 200px;
+}
+.inv-vote__docs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+}
+.inv-vote__section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.inv-vote__demo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  margin: 0;
+}
+.inv-vote__know {
+  margin: 0;
+  padding-inline-start: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.inv-vote__fundline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  align-items: center;
+  margin: 0;
+}
+.inv-vote__confirm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.inv-vote__confirm > p {
+  margin: 0;
+}
+.inv-vote__why {
+  display: flex;
+  gap: 6px;
+  align-items: flex-start;
+}
+@media (max-width: 599.98px) {
+  .inv-vote__filters > .inv-vote__fund,
+  .inv-vote__filters > .inv-vote__entity,
+  .inv-vote__filters > .inv-vote__state {
+    width: auto;
+  }
+}
+
+/* MConsultation 6 a: the page's full title under the phone's bar « Consultation ». */
+.inv-vote__phonetitle {
+  margin: 0;
+}

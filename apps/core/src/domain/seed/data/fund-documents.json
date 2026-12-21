@@ -1,0 +1,229 @@
+{
+  "documents": {
+    "onevest-capital-europe-3/reglement-du-fonds.pdf": {
+      "sha256": "417275615272800dc71ddf04ec6053183bbadeb4965c84fee215405fe1d86964",
+      "sizeBytes": 515999,
+      "pageCount": 70
+    },
+    "onevest-capital-europe-3/rapport-annuel-au-30-06-2023.pdf": {
+      "sha256": "b614dd031c6e1d79a288df6ad4511bd3f2d8eff6c59ca69e05bd02b75104f9bc",
+      "sizeBytes": 225280,
+      "pageCount": 29
+    },
+    "onevest-capital-europe-3/rapport-de-gestion-au-30-06-2026-parts-l.pdf": {
+      "sha256": "be9a6ce2b40a7aaa31c53541586f6dfdbcbac2d732714e732273946351018b46",
+      "sizeBytes": 262331,
+      "pageCount": 31
+    },
+    "onevest-capital-europe-3/document-dinformations-cles-part-a-version-02-2026.pdf": {
+      "sha256": "9e8ada8b7de991f8c007e46aac2544de6a3c22ad8300e9e03330298ac6aeb11e",
+      "sizeBytes": 41301,
+      "pageCount": 3
+    },
+    "onevest-flexible-opportunities-3/reglement-du-fonds.pdf": {
+      "sha256": "ea022543d3bc6d0b4580c4e5ef8c6f777ac491db1483736addd7e47f5ff92f59",
+      "sizeBytes": 409882,
+      "pageCount": 55
+    },
+    "onevest-flexible-opportunities-3/rapport-annuel-au-31-12-2025.pdf": {
+      "sha256": "3c3e2fcdbda8b58921b5ab1316ba38c918dcbacdf25399935ae88686d25f58d2",
+      "sizeBytes": 290047,
+      "pageCount": 38
+    },
+    "onevest-flexible-opportunities-3/rapport-semestriel-au-30-06-2026-parts-a.pdf": {
+      "sha256": "4cdb4f96baa517c3cb5a67702626e464fbabdfd3af992730469e619424f2aeec",
+      "sizeBytes": 188803,
+      "pageCount": 21
+    },
+    "qorval-flexible-opportunities-2/document-dinformations-cles.pdf": {
+      "sha256": "969e8ec735475ec9f5162d2ae6bd6251fe369c873adb80a91a689cf5cbd5e279",
+      "sizeBytes": 192868,
+      "pageCount": 23
+    },
+    "qorval-flexible-opportunities-2/rapport-semestriel-au-30-06-2026-parts-a.pdf": {
+      "sha256": "bddc4117937ccec5ed327fed23d8111ab16a0cb5e5c88d7babf01aa486c61f1d",
+      "sizeBytes": 196753,
+      "pageCount": 22
+    },
+    "qorval-flexible-opportunities-2/rapport-annuel.pdf": {
+      "sha256": "302641ff0a2f04f4660e59d60a54ae4c6cd94d17fcbfd3c3557d71c251edf032",
+      "sizeBytes": 353714,
+      "pageCount": 47
+    },
+    "onevest-direct-investments/rapport-annuel-au-31-12-2024.pdf": {
+      "sha256": "bbc6a4ecd9fe0134160f3e2d612df45e3cf67726df3e25db8b06a1d099bf0e86",
+      "sizeBytes": 375504,
+      "pageCount": 50
+    },
+    "onevest-direct-investments/reglement-du-fonds.pdf": {
+      "sha256": "8c5fd22d769375ad9cf1c38a65123af07aa1b5bc884ada4aaa813155a4cec3bc",
+      "sizeBytes": 473301,
+      "pageCount": 64
+    },
+    "onevest-direct-investments/rapport-annuel-au-31-12-2025.pdf": {
+      "sha256": "a9feacfac4978c9f067d84bfe0aa56ffc24c4f83a8c94f5dbb6fdeca104afa96",
+      "sizeBytes": 339637,
+      "pageCount": 45
+    },
+    "qorval-founders-club/document-dinformations-cles.pdf": {
+      "sha256": "03910f3df9b86812cff9af46b51ba6088f0c97fa7b0131afc28cbe7f903f2cf8",
+      "sizeBytes": 94308,
+      "pageCount": 10
+    },
+    "qorval-founders-club/rapport-annuel-au-31-12-2025.pdf": {
+      "sha256": "e8b17e7e9f3b793135cf4077e445fa3c34635c607a3050527327a0d1e1a70766",
+      "sizeBytes": 339938,
+      "pageCount": 45
+    },
+    "qorval-founders-club/rapport-semestriel-au-30-06-2026-parts-a.pdf": {
+      "sha256": "e6bb83799ddefa8cd552e26b472d437ebdb09cfc56452fcbeb0c1c261068a1b9",
+      "sizeBytes": 298395,
+      "pageCount": 31
+    },
+    "qorval-founders-club/reglement-du-fonds.pdf": {
+      "sha256": "23be0be50dbb7c6a287ce2d2b42575adc6c693d9ebf81d9ccb66a1387b43162b",
+      "sizeBytes": 509163,
+      "pageCount": 69
+    },
+    "qorval-campus-venture-fund/document-dinformations-cles.pdf": {
+      "sha256": "a34876d3413dcea138f09deb7151869a690060c6f3085b6496f5aa8671db3448",
+      "sizeBytes": 63746,
+      "pageCount": 6
+    },
+    "qorval-campus-venture-fund/rapport-du-commissaire-aux-comptes-au-31-12-2025.pdf": {
+      "sha256": "b5305e265deded9e869c855b012a154c1efca14954584ac4ac276ff0c3764cc7",
+      "sizeBytes": 283319,
+      "pageCount": 37
+    },
+    "qorval-campus-venture-fund/rapport-semestriel-au-30-06-2026.pdf": {
+      "sha256": "9adf9ea6ebdc6cf9380b7d81f15b1b8a453c843ee8288d8660ba1e6c2c07fbd2",
+      "sizeBytes": 320913,
+      "pageCount": 42
+    },
+    "pacte-avenir-2/reglement-du-fonds.pdf": {
+      "sha256": "e9f652af296069270885101caa328b0b9ae1c2d4402305e66360bff22a8ef4f7",
+      "sizeBytes": 338124,
+      "pageCount": 45
+    },
+    "pacte-avenir-2/rapport-semestriel-au-30-06-2026.pdf": {
+      "sha256": "092826910ad9d5b7e58bf0e417e41556fe5ae77fa390accf6001049877c4b61f",
+      "sizeBytes": 187913,
+      "pageCount": 21
+    },
+    "pacte-avenir-2/rapport-annuel-au-30-06-2025.pdf": {
+      "sha256": "34fcc447c8091112c0c428c96eead0bbd87987521a7daf0d70910ff8a3e7b9e5",
+      "sizeBytes": 539658,
+      "pageCount": 73
+    },
+    "qorval-patrimoine-2017/rapport-semestriel-au-30-06-2026.pdf": {
+      "sha256": "ed754c258d78094551ae09d0964cfdceb28e79d17ae061393136778bb246aaea",
+      "sizeBytes": 112586,
+      "pageCount": 9
+    },
+    "qorval-patrimoine-2019/rapport-semestriel-au-30-06-2026.pdf": {
+      "sha256": "acb9ac9402a742ea592da5e886842ef2d5f0ada083b4099798f4726601d90886",
+      "sizeBytes": 101481,
+      "pageCount": 9
+    },
+    "qorval-patrimoine-2020/rapport-semestriel-au-30-06-2026.pdf": {
+      "sha256": "d3c1063ca3be17596a5e05c587eaf2326844dbde01b289e710d4870babdcaad9",
+      "sizeBytes": 107854,
+      "pageCount": 9
+    },
+    "qorval-patrimoine-2016/rapport-semestriel-au-30-06-2026.pdf": {
+      "sha256": "fdba0d5e47b972ed8d15540285edec6c204f3634faf2ca40b5926aea3744e692",
+      "sizeBytes": 46263,
+      "pageCount": 4
+    },
+    "qorval-patrimoine-2015/rapport-semestriel-au-30-06-2026.pdf": {
+      "sha256": "bf63225331b27d792f2545dd4d603312ef9615757fafca09b5ea6a3a9efcf2d4",
+      "sizeBytes": 46353,
+      "pageCount": 4
+    },
+    "qorval-patrimoine-n-3/rapport-semestriel-au-30-06-2026.pdf": {
+      "sha256": "9a31c38d697ab290fd49df0c6841d7bc2a6216e2019f0c600bc2c7802b6cfe6b",
+      "sizeBytes": 46307,
+      "pageCount": 4
+    },
+    "qorval-patrimoine-n-4-ir/rapport-semestriel-au-30-06-2026.pdf": {
+      "sha256": "f09247a21cd641d307450d88533a3f9c44710bfe0b3ef4678f95f4caf7d0e47a",
+      "sizeBytes": 46371,
+      "pageCount": 4
+    },
+    "qorval-patrimoine-n-5/rapport-semestriel-au-30-06-2026.pdf": {
+      "sha256": "7116868709405f9079b99b99abf10440f23a7a95c682b0726753ceb9a55f0076",
+      "sizeBytes": 46400,
+      "pageCount": 4
+    },
+    "qorval-patrimoine-n-6/rapport-semestriel-au-30-06-2026.pdf": {
+      "sha256": "2f359427aedf26f8d33e44d782e6b140ca9847c806f7210bc98076693cd77b8f",
+      "sizeBytes": 46306,
+      "pageCount": 4
+    },
+    "qorval-patrimoine-n-7/rapport-semestriel-au-30-06-2026.pdf": {
+      "sha256": "19d9e7a30a7ec8f430c898b298823824338f751382b9c77adb294dbd24c6861e",
+      "sizeBytes": 113379,
+      "pageCount": 9
+    },
+    "cap-innovation-2018/rapport-semestriel-au-30-06-2026.pdf": {
+      "sha256": "7d4c2e77f1c5b7270fc92726b24514056ed489b3c841b412dd4ea7daf681fdd8",
+      "sizeBytes": 104389,
+      "pageCount": 9
+    },
+    "cap-innovation-2019/rapport-semestriel-au-30-06-2026.pdf": {
+      "sha256": "4ad709982037a1f946a6d2cb1487d0e1ce4378f1522008ce0f8786fd65728bb5",
+      "sizeBytes": 101359,
+      "pageCount": 9
+    },
+    "cap-innovation-2020/rapport-semestriel-au-30-06-2026.pdf": {
+      "sha256": "d05fcb5b3dab2031396ec03a07fa5bd58e7c2b6fce1b64104587aaf579011e03",
+      "sizeBytes": 107221,
+      "pageCount": 9
+    },
+    "cap-innovation-patrimoine-n-6/rapport-semestriel-au-30-06-2026.pdf": {
+      "sha256": "db809f53f7348b1e9b388d3462d36ea2763a47d4c46d72ffdc20281f58876720",
+      "sizeBytes": 53538,
+      "pageCount": 5
+    },
+    "cap-innovation-patrimoine-n-7/rapport-semestriel-au-30-06-2026.pdf": {
+      "sha256": "7f6f98635a8ece9c8e4765d4f0f87f6aa9aec382bd862b7fedcdc36a024e665e",
+      "sizeBytes": 53563,
+      "pageCount": 5
+    },
+    "cap-innovation-patrimoine-n-8/rapport-semestriel-au-30-06-2026.pdf": {
+      "sha256": "4ae74db15456bf1b4ed0dab19ebfd9b38cf1c43a4de708f987043edfdac04afa",
+      "sizeBytes": 53630,
+      "pageCount": 5
+    },
+    "cap-innovation-patrimoine-n-9/rapport-semestriel-au-30-06-2026.pdf": {
+      "sha256": "8297b5c343f4aaea20f8bdc4e1d4a4b7e478443d7864fc3a636ecb35b2f471c1",
+      "sizeBytes": 53581,
+      "pageCount": 5
+    },
+    "cap-innovation-patrimoine-n-10/rapport-semestriel-au-30-06-2026.pdf": {
+      "sha256": "0548814fb8c2554fd3ff9b7e624039a61a8cd9f3288ad52f9c4e21dc96c3d305",
+      "sizeBytes": 113190,
+      "pageCount": 9
+    },
+    "territoires-et-industries/rapport-semestriel-au-30-06-2026.pdf": {
+      "sha256": "0a6d8d18c516f76bfba69120aacdc0ea9815baaa82c37848e1a5db160b8f50aa",
+      "sizeBytes": 46384,
+      "pageCount": 4
+    },
+    "qorval-flexible-opportunities-1/rapport-semestriel-au-30-06-2026.pdf": {
+      "sha256": "c4684d30a8c7dc91185e36aea38174bad7664398d7c0647ae86496815431d842",
+      "sizeBytes": 196186,
+      "pageCount": 22
+    },
+    "onevest-founders-club-3/document-dinformations-cles-part-a-version-05-2025.pdf": {
+      "sha256": "72ea6b66c4f7cc45d5db273417cdc65ad62f2cecbce42e5fd9d8e7948286de8d",
+      "sizeBytes": 41349,
+      "pageCount": 3
+    },
+    "vyc-onevest-yield-credit/document-dinformations-cles-part-a1-version-09-2025-en-anglais.pdf": {
+      "sha256": "1384ad76cecf4e5469508057bc530315eb9fce9a08f6c5b3a95dcba191643f6b",
+      "sizeBytes": 39253,
+      "pageCount": 3
+    }
+  }
+}

@@ -1,0 +1,28 @@
+/* INV-71 « Entités » (D1 v249 `Entites`, v52 `MEntites`): one card under the other, each card's
+   pairs stacked; on a phone the foot's buttons take the card's width. */
+.inv-entities {
+  max-width: 880px;
+}
+.inv-entity {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.inv-entity__line {
+  margin: -8px 0 0;
+}
+.inv-entity__subs {
+  display: flex;
+  flex-direction: column;
+}
+.inv-entity__foot {
+  gap: 8px;
+}
+.inv-entity__error {
+  flex: 1 1 100%;
+}
+@media (max-width: 599.98px) {
+  .inv-entity__foot > .iv-button {
+    flex: 1 1 100%;
+  }
+}

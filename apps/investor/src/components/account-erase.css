@@ -1,0 +1,17 @@
+/* INV-103 « Supprimer mon compte » (D1 suite v39, v42). */
+.inv-erase__list,
+.inv-erase__orders {
+  margin: 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.inv-erase__orders {
+  margin-top: 4px;
+}
+@media (max-width: 599px) {
+  .inv-erase__button {
+    width: 100%;
+  }
+}

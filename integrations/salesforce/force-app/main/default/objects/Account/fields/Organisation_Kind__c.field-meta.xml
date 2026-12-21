@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Organisation_Kind__c</fullName>
+    <description>Foundations 13: Salesforce holds client groups, entities and adviser firms. A vehicle the platform sends back is a legal_entity, child of its group.</description>
+    <label>Type d&apos;organisation</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>client_group</fullName>
+                <default>false</default>
+                <label>Groupe client</label>
+            </value>
+            <value>
+                <fullName>legal_entity</fullName>
+                <default>false</default>
+                <label>Entité</label>
+            </value>
+            <value>
+                <fullName>adviser_firm</fullName>
+                <default>false</default>
+                <label>Cabinet de conseil</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

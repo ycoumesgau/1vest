@@ -1,0 +1,20 @@
+{
+  "name": "1vest design system",
+  "version": "1796027901-d98c",
+  "note": "Copied as published (version 98 of pass D0, 1796027901-d98c; its structure kept, its tokens, components sheet, logos and fonts redrawn for 1vest: ink, bronze, IBM Plex Sans). Never edited here: a correction is made in the design system and copied again, or written in ../styles.",
+  "files": {
+    "assets/Logos/onevest-logo-white.svg": "a96b8d8165e1888000a82e745ce2ee47bfdc0c81e02fccba8ea0e1f2e7354967",
+    "assets/Logos/onevest-logo.svg": "81ccc028d5b4202df9db0fe71aa71c2d4c92a1e1b26a85140a79473100deb7c4",
+    "components/bundle.css": "3caf39d89ab7bdc153ce22bd4299a3bb9e61236bd195f09d91f1c31838fc693c",
+    "exports/react/theme.ts": "d817da73978e7363fb329a6f3c683d812df45abc24460c8c900a17a2e781c91f",
+    "exports/web/onevest-tokens.css": "09df025a162a7440097810b5c3df1057844ee70101f487271463ca78c1448712",
+    "fonts/IBMPlexSans-Bold.woff2": "0ee7512b5d3b040fe7c0b874df0965b357777d3929f627dfea202ff63834d05d",
+    "fonts/IBMPlexSans-ExtraLight.woff2": "a5734c1fb4d5a35fcf7d861a99c23acddadab649563d8510877f7fb6156bce8b",
+    "fonts/IBMPlexSans-Light.woff2": "8229894b1dccb86baaa832e3c0bb106c49d68265a9d6ee0fdfc7ba7d41c9631b",
+    "fonts/IBMPlexSans-Medium.woff2": "0497fab52b9c10f9efbec00be509b16d449a1e277098f03af929ef1e7cbddb54",
+    "fonts/IBMPlexSans-Regular.woff2": "78efbe80177406a1b80d5925e706e3366290bf0d5309d7b0bd2d7f0d607f3c4c",
+    "fonts/IBMPlexSans-SemiBold.woff2": "0fe2655c3c88b0b4c578b0046333fde7fb60d18419b9d07b4a1e115ac893e7f6",
+    "fonts/OFL.txt": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+    "tokens.json": "cea669d690e4a1dd2c3d46f8ee6a25b7a32fd5ff92f70d4dc6bf3cdc788a7af2"
+  }
+}

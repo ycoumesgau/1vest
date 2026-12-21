@@ -1,0 +1,24 @@
+/*
+ * The kit's Select: an option that acts (D2 v211 PAR-31-revue 1, « Créer un nouveau client »),
+ * last of the list, under a rule, its icon before it, in the link's colour.
+ */
+.iv-combo__option--action {
+  margin-block-start: 6px;
+  border-block-start: 1px solid var(--border);
+  padding-block-start: 12px;
+  color: var(--text-link, var(--ink));
+}
+.iv-combo__option--action .iv-combo__text {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+/* The Combobox's « nothing found » above its option that acts (D2 v211 PAR-31-revue). */
+.iv-combo__none {
+  padding: 10px 12px 4px;
+  color: var(--text-muted, inherit);
+}
+.iv-combo__none + .iv-combo__option--action {
+  margin-block-start: 0;
+}

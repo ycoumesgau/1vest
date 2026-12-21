@@ -1,0 +1,88 @@
+/* D0 v154 then v155 (14 December 2026): the timing of the change of tab, after v153. v154 took
+   the bounce and the press squeeze away and put the timing in variables; v155 sets them: 360 ms,
+   `cubic-bezier(.2,.8,.2,1)`, the new name fading in 90 ms later. `--tb-dur` stays a variable: the
+   owner may still choose 280, 360 or 440 ms. Copied as published
+   (`design/passes/D0/frames-issues/v154/` and `v155/`), comments in English. */
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar) {
+  --tb-ease: cubic-bezier(0.45, 0, 0.2, 1);
+  --tb-dur: 600ms;
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar) a {
+  transition:
+    padding var(--tb-dur) var(--tb-ease),
+    background-color 0.3s ease,
+    color 0.4s ease;
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar) .iv-tabbar__label {
+  transition:
+    max-width var(--tb-dur) var(--tb-ease),
+    margin var(--tb-dur) var(--tb-ease),
+    opacity 0.2s ease;
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar)
+  a[aria-current="page"]
+  .iv-tabbar__label {
+  transition:
+    max-width var(--tb-dur) var(--tb-ease),
+    margin var(--tb-dur) var(--tb-ease),
+    opacity 0.32s ease 0.22s;
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar) .iv-tabbar__drop {
+  transition:
+    transform var(--tb-dur) var(--tb-ease),
+    width var(--tb-dur) var(--tb-ease);
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar)
+  a[aria-current="page"]:active,
+.iv-tabbar.iv-tabbar--float a.is-pressed[aria-current="page"] {
+  transform: none;
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar).is-measuring
+  :is(a, .iv-tabbar__label) {
+  transition: none !important;
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar)
+  .iv-tabbar__drop:not(.is-ready) {
+  transition: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar)
+    :is(a, .iv-tabbar__label, .iv-tabbar__drop) {
+    transition: none !important;
+  }
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar) {
+  --tb-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --tb-dur: 360ms;
+  --tb-fade-delay: 90ms;
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar) a {
+  transition:
+    padding var(--tb-dur) var(--tb-ease),
+    background-color 0.2s ease,
+    color 0.25s ease;
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar) .iv-tabbar__label {
+  transition:
+    max-width var(--tb-dur) var(--tb-ease),
+    margin var(--tb-dur) var(--tb-ease),
+    opacity 0.14s ease;
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar)
+  a[aria-current="page"]
+  .iv-tabbar__label {
+  transition:
+    max-width var(--tb-dur) var(--tb-ease),
+    margin var(--tb-dur) var(--tb-ease),
+    opacity 0.22s ease var(--tb-fade-delay);
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar).is-measuring
+  :is(a, .iv-tabbar__label) {
+  transition: none !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar)
+    :is(a, .iv-tabbar__label, .iv-tabbar__drop) {
+    transition: none !important;
+  }
+}

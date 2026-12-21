@@ -1,0 +1,147 @@
+/* BO-71 « Dépôt en masse » (D3 v145): the widths the canvas gives its columns, and its notes.
+   The publication's are the canvas's 1440 px widths as shares, so « Qui » keeps its room below. */
+.bo71-table .bo71-c-pick {
+  width: 44px;
+}
+.bo71-table .bo71-c-file {
+  width: 240px;
+}
+.bo71-table .bo71-c-conf {
+  width: 182px;
+}
+.bo71-table .bo71-c-actions {
+  width: 190px;
+}
+.bo71-name {
+  overflow-wrap: anywhere;
+}
+.bo71-why {
+  text-align: end;
+}
+.bo71-ai {
+  flex: 1;
+}
+.bo71-reason {
+  flex: 1;
+  min-width: 240px;
+}
+.bo71-publish th:nth-child(1) {
+  width: 26%;
+}
+.bo71-publish th:nth-child(2) {
+  width: 24%;
+}
+.bo71-publish th:nth-child(3) {
+  width: 8%;
+}
+.bo71-publish th:nth-child(4) {
+  width: 9%;
+}
+.bo71-publish th[scope="colgroup"] {
+  width: auto;
+}
+/* A refusal and a failure are said in red on their line (D3 v202 `BO-71-etats` 1, 2, 4). */
+.bo71-refused {
+  color: var(--status-error);
+}
+.bo71-retry {
+  grid-column: 2 / -1;
+  justify-self: start;
+}
+.bo71-removed {
+  margin-inline-end: 0.25em;
+}
+.bo71-narrow,
+.bo71-phone {
+  display: none;
+}
+.bo71-kv {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+/* Step 1 (D3 v202 `BO-71-depot`): both boxes as tall as each other, the drop zone filling its
+   own, the note 16 px under it. */
+.bo71-depot {
+  align-items: stretch;
+}
+.bo71-depot > .iv-box {
+  display: flex;
+  flex-direction: column;
+}
+.bo71-depot .iv-drop {
+  flex: 1;
+  justify-content: center;
+  min-height: 280px;
+}
+.bo71-depot .iv-drop + .iv-note {
+  margin-top: 16px;
+}
+
+/* « Annuler le dépôt » at the far end of step 3's foot, away from « Publier » (D3 v204). */
+.bo71-cancel-end {
+  margin-inline-start: auto;
+}
+
+/* At 390 px (D3 v202 `BO-71-depot-390`, `-affectation-390`, `-publication-390`): the steps
+   without their notes and « Publier » for step 3, the actions in a column, the primary first,
+   the publication in cards. */
+@media (max-width: 599.98px) {
+  .bo71-wide {
+    display: none;
+  }
+  .bo71-narrow {
+    display: inline;
+  }
+  .bo71-phone {
+    display: flex;
+  }
+  .bo71-steps {
+    padding: 0;
+    background: none;
+    box-shadow: none;
+  }
+  .bo71-foot,
+  .bo71-foot .bo-actions,
+  .bo71-column,
+  .bo71-publish-foot {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .iv-box__foot.bo71-publish-foot,
+  .iv-compact .iv-box__foot.bo71-publish-foot {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  /* « Publier » first, then « Retour », then « Annuler le dépôt » (D3 v204). */
+  .bo71-publish-foot > .iv-button--primary {
+    order: -1;
+  }
+  .bo71-publish-foot > .bo71-cancel-end {
+    margin-inline-start: 0;
+  }
+  /* The kit's compact foot gives each button `flex: 1 1 100%`, a full height in a column. */
+  .iv-box__foot.bo71-publish-foot .iv-button,
+  .iv-compact .iv-box__foot.bo71-publish-foot .iv-button {
+    flex: 0 0 auto;
+  }
+  /* Step 1 at 390 (`BO-71-depot-390`): no boxes, the zone under the steps, the list on the page. */
+  .bo71-depot > .iv-box {
+    padding: 0;
+    border: 0;
+    background: none;
+    box-shadow: none;
+  }
+  .bo71-depot .iv-drop {
+    min-height: 0;
+  }
+  /* « 8 fichiers » and « 3 à vérifier » share one line (`BO-71-affectation-390`). */
+  .bo-head.bo71-headrow,
+  .bo71-depot .iv-box__head {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+  }
+  .bo71-why {
+    text-align: start;
+  }
+}

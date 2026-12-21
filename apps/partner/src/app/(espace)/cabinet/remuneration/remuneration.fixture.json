@@ -1,0 +1,576 @@
+{
+  "remuneration": {
+    "firm": {
+      "id": "509d4152-890b-59d9-a946-94a1f184f03e",
+      "name": "Hélianthe Patrimoine"
+    },
+    "agreement": {
+      "startsOn": "2026-01-15",
+      "status": "in_force"
+    },
+    "bankToConfirm": null,
+    "current": {
+      "start": "2026-10-01",
+      "end": "2026-11-27",
+      "amount": 185974
+    },
+    "nextStatement": {
+      "period": {
+        "year": 2026,
+        "q": 4
+      },
+      "issuedOn": "2027-01-15"
+    },
+    "paidThisYear": {
+      "year": 2026,
+      "amount": 479712,
+      "quarters": [
+        {
+          "year": 2026,
+          "q": 1
+        },
+        {
+          "year": 2026,
+          "q": 2
+        }
+      ]
+    },
+    "entryFees": {
+      "year": 2026,
+      "amount": 392095,
+      "count": 5
+    },
+    "waiting": {
+      "attestation": {
+        "year": 2026
+      },
+      "invoices": [
+        {
+          "statementId": "672f4db0-0c1d-5c87-a305-d0ae98e63c7b",
+          "period": {
+            "year": 2026,
+            "q": 3
+          }
+        }
+      ]
+    },
+    "statements": [
+      {
+        "id": "672f4db0-0c1d-5c87-a305-d0ae98e63c7b",
+        "number": "HEL-2026-T3",
+        "period": {
+          "start": "2026-07-01",
+          "end": "2026-09-30",
+          "year": 2026,
+          "q": 3
+        },
+        "startsOn": null,
+        "issuedOn": "2026-10-15",
+        "amountBeforeTax": 271928,
+        "status": "issued",
+        "holdReasons": ["attestation_missing"],
+        "paidOn": null
+      },
+      {
+        "id": "d1259eed-008b-5346-9b5a-40827ae8036e",
+        "number": "HEL-2026-T2",
+        "period": {
+          "start": "2026-04-01",
+          "end": "2026-06-30",
+          "year": 2026,
+          "q": 2
+        },
+        "startsOn": null,
+        "issuedOn": "2026-07-15",
+        "amountBeforeTax": 262302,
+        "status": "paid",
+        "holdReasons": [],
+        "paidOn": "2026-08-20"
+      },
+      {
+        "id": "1185c61f-7962-5f25-874c-34754f986660",
+        "number": "HEL-2026-T1",
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-03-31",
+          "year": 2026,
+          "q": 1
+        },
+        "startsOn": "2026-01-15",
+        "issuedOn": "2026-04-15",
+        "amountBeforeTax": 217410,
+        "status": "paid",
+        "holdReasons": [],
+        "paidOn": "2026-05-20"
+      }
+    ],
+    "assets": [
+      {
+        "shareClassId": "1cb68bc5-f94c-5db8-a93d-3b017d723308",
+        "fundName": "1vest Capital Europe 3",
+        "fundShortName": "VCE 3",
+        "classCode": "A",
+        "rule": {
+          "base": "nav_share",
+          "feeBp": 180,
+          "maxBp": 5000,
+          "isMaximum": true,
+          "pureRegisteredBp": null,
+          "validUntil": null
+        },
+        "navDate": "2026-11-13",
+        "baseAmount": 77527606,
+        "rateBp": 81,
+        "amount": 93878
+      },
+      {
+        "shareClassId": "fc376c20-1855-5d6b-a780-73e355f17dc3",
+        "fundName": "1vest Flexible Opportunities 3",
+        "fundShortName": "VFO 3",
+        "classCode": "A",
+        "rule": {
+          "base": "min_subscriptions_nav",
+          "feeBp": 250,
+          "maxBp": 4000,
+          "isMaximum": false,
+          "pureRegisteredBp": 3600,
+          "validUntil": "2030-12-31"
+        },
+        "navDate": "2026-10-30",
+        "baseAmount": 34860000,
+        "rateBp": 90,
+        "amount": 49854
+      },
+      {
+        "shareClassId": "5b09f176-5dc8-5b0a-9e67-4492c7bac17b",
+        "fundName": "Qorval Founders Club",
+        "fundShortName": "QFC",
+        "classCode": "A",
+        "rule": {
+          "base": "subscriptions_net",
+          "feeBp": 250,
+          "maxBp": 4000,
+          "isMaximum": true,
+          "pureRegisteredBp": 3600,
+          "validUntil": "2027-12-31"
+        },
+        "navDate": null,
+        "baseAmount": 33230000,
+        "rateBp": 80,
+        "amount": 42242
+      }
+    ]
+  },
+  "q3": {
+    "id": "672f4db0-0c1d-5c87-a305-d0ae98e63c7b",
+    "number": "HEL-2026-T3",
+    "period": {
+      "start": "2026-07-01",
+      "end": "2026-09-30",
+      "year": 2026,
+      "q": 3
+    },
+    "startsOn": null,
+    "issuedOn": "2026-10-15",
+    "amountBeforeTax": 271928,
+    "status": "issued",
+    "holdReasons": ["attestation_missing"],
+    "paidOn": null,
+    "firm": {
+      "id": "509d4152-890b-59d9-a946-94a1f184f03e",
+      "name": "Hélianthe Patrimoine"
+    },
+    "periodDays": 92,
+    "groups": [
+      {
+        "shareClassId": "1cb68bc5-f94c-5db8-a93d-3b017d723308",
+        "fundName": "1vest Capital Europe 3",
+        "fundShortName": "VCE 3",
+        "classCode": "A",
+        "base": "nav_share",
+        "navValue": "158.260000",
+        "navDate": "2026-09-25",
+        "rateBp": 81,
+        "subtotal": 128113,
+        "lines": [
+          {
+            "holderId": "9ceb169c-66e0-5761-8414-89e685801320",
+            "name": "Léonie Barthès",
+            "via": null,
+            "since": null,
+            "baseAmount": 4747800,
+            "rateBp": 81,
+            "days": 92,
+            "amount": 9693
+          },
+          {
+            "holderId": "0c50737d-9089-5d60-9adc-bf01cf3a28c7",
+            "name": "Margaux Delorme",
+            "via": null,
+            "since": null,
+            "baseAmount": 7422394,
+            "rateBp": 81,
+            "days": 92,
+            "amount": 15154
+          },
+          {
+            "holderId": "b30a4a0b-85a3-57be-b6de-fc5be46d7178",
+            "name": "Thibault Lescure",
+            "via": null,
+            "since": null,
+            "baseAmount": 4747800,
+            "rateBp": 81,
+            "days": 92,
+            "amount": 9693
+          },
+          {
+            "holderId": "72a4dccc-d4b3-5135-be36-36db643fd24f",
+            "name": "Antoine Mercadier",
+            "via": null,
+            "since": "2026-08-16",
+            "baseAmount": 3165200,
+            "rateBp": 81,
+            "days": 46,
+            "amount": 3231
+          },
+          {
+            "holderId": "096860ef-2add-5546-9a72-a56de444b2ff",
+            "name": "Albane Ravier",
+            "via": null,
+            "since": null,
+            "baseAmount": 7913000,
+            "rateBp": 81,
+            "days": 92,
+            "amount": 16156
+          },
+          {
+            "holderId": "9376d1ff-cee2-5bbf-a9b5-44b5a41806da",
+            "name": "Olivier Santerre",
+            "via": "Santerre Participations SAS",
+            "since": null,
+            "baseAmount": 15272090,
+            "rateBp": 81,
+            "days": 92,
+            "amount": 31180
+          },
+          {
+            "holderId": "399f1abb-bedd-505b-945c-34c6b6477136",
+            "name": "Camille Vasseur",
+            "via": null,
+            "since": null,
+            "baseAmount": 5238406,
+            "rateBp": 81,
+            "days": 92,
+            "amount": 10695
+          },
+          {
+            "holderId": "28c3a19d-c13d-5ef4-86c5-55c01c9b7a62",
+            "name": "Florent Vételay",
+            "via": null,
+            "since": null,
+            "baseAmount": 15826000,
+            "rateBp": 81,
+            "days": 92,
+            "amount": 32311
+          }
+        ]
+      },
+      {
+        "shareClassId": "fc376c20-1855-5d6b-a780-73e355f17dc3",
+        "fundName": "1vest Flexible Opportunities 3",
+        "fundShortName": "VFO 3",
+        "classCode": "A",
+        "base": "min_subscriptions_nav",
+        "navValue": "128.260000",
+        "navDate": "2026-09-30",
+        "rateBp": 90,
+        "subtotal": 76809,
+        "lines": [
+          {
+            "holderId": "9ceb169c-66e0-5761-8414-89e685801320",
+            "name": "Léonie Barthès",
+            "via": null,
+            "since": null,
+            "baseAmount": 7000000,
+            "rateBp": 90,
+            "days": 92,
+            "amount": 15879
+          },
+          {
+            "holderId": "b30a4a0b-85a3-57be-b6de-fc5be46d7178",
+            "name": "Thibault Lescure",
+            "via": null,
+            "since": null,
+            "baseAmount": 1500000,
+            "rateBp": 90,
+            "days": 92,
+            "amount": 3403
+          },
+          {
+            "holderId": "04d37969-69b3-5ce6-bfcf-2426d867770f",
+            "name": "Corentin Mercadier",
+            "via": null,
+            "since": "2026-08-16",
+            "baseAmount": 2000000,
+            "rateBp": 90,
+            "days": 46,
+            "amount": 2268
+          },
+          {
+            "holderId": "096860ef-2add-5546-9a72-a56de444b2ff",
+            "name": "Albane Ravier",
+            "via": null,
+            "since": null,
+            "baseAmount": 5000000,
+            "rateBp": 90,
+            "days": 92,
+            "amount": 11342
+          },
+          {
+            "holderId": "5a4a74f4-b452-561a-ac85-477c063c7f93",
+            "name": "Olivier Santerre",
+            "via": "Alcyon Invest SAS",
+            "since": null,
+            "baseAmount": 9670000,
+            "rateBp": 90,
+            "days": 92,
+            "amount": 21936
+          },
+          {
+            "holderId": "399f1abb-bedd-505b-945c-34c6b6477136",
+            "name": "Camille Vasseur",
+            "via": null,
+            "since": null,
+            "baseAmount": 3190000,
+            "rateBp": 90,
+            "days": 92,
+            "amount": 7236
+          },
+          {
+            "holderId": "28c3a19d-c13d-5ef4-86c5-55c01c9b7a62",
+            "name": "Florent Vételay",
+            "via": null,
+            "since": null,
+            "baseAmount": 6500000,
+            "rateBp": 90,
+            "days": 92,
+            "amount": 14745
+          }
+        ]
+      },
+      {
+        "shareClassId": "5b09f176-5dc8-5b0a-9e67-4492c7bac17b",
+        "fundName": "Qorval Founders Club",
+        "fundShortName": "QFC",
+        "classCode": "A",
+        "base": "subscriptions_net",
+        "navValue": null,
+        "navDate": null,
+        "rateBp": 80,
+        "subtotal": 67006,
+        "lines": [
+          {
+            "holderId": "9ceb169c-66e0-5761-8414-89e685801320",
+            "name": "Léonie Barthès",
+            "via": null,
+            "since": null,
+            "baseAmount": 8000000,
+            "rateBp": 80,
+            "days": 92,
+            "amount": 16132
+          },
+          {
+            "holderId": "7f1ba399-9940-5738-aa69-d3be0dbe359c",
+            "name": "Olivier Santerre",
+            "via": null,
+            "since": null,
+            "baseAmount": 11700000,
+            "rateBp": 80,
+            "days": 92,
+            "amount": 23592
+          },
+          {
+            "holderId": "399f1abb-bedd-505b-945c-34c6b6477136",
+            "name": "Camille Vasseur",
+            "via": null,
+            "since": null,
+            "baseAmount": 3530000,
+            "rateBp": 80,
+            "days": 92,
+            "amount": 7118
+          },
+          {
+            "holderId": "28c3a19d-c13d-5ef4-86c5-55c01c9b7a62",
+            "name": "Florent Vételay",
+            "via": null,
+            "since": null,
+            "baseAmount": 10000000,
+            "rateBp": 80,
+            "days": 92,
+            "amount": 20164
+          }
+        ]
+      }
+    ],
+    "lineCount": 19,
+    "vatBp": 2000,
+    "vat": 54386,
+    "amountWithTax": 326314,
+    "invoice": {
+      "number": "AF-2026-T3-0042",
+      "issuer": "onevest",
+      "mode": "self_billing",
+      "documentId": null,
+      "receivedAt": null,
+      "receivedBy": null
+    },
+    "approvedAt": null,
+    "payment": {
+      "ibanEnd": "0042",
+      "country": "FR00",
+      "verifiedOn": "2026-01-20",
+      "vatRegime": "standard"
+    }
+  },
+  "q2": {
+    "id": "d1259eed-008b-5346-9b5a-40827ae8036e",
+    "number": "HEL-2026-T2",
+    "period": {
+      "start": "2026-04-01",
+      "end": "2026-06-30",
+      "year": 2026,
+      "q": 2
+    },
+    "startsOn": null,
+    "issuedOn": "2026-07-15",
+    "amountBeforeTax": 262302,
+    "status": "paid",
+    "holdReasons": [],
+    "paidOn": "2026-08-20",
+    "firm": {
+      "id": "509d4152-890b-59d9-a946-94a1f184f03e",
+      "name": "Hélianthe Patrimoine"
+    },
+    "periodDays": 91,
+    "groups": [
+      {
+        "shareClassId": "1cb68bc5-f94c-5db8-a93d-3b017d723308",
+        "fundName": "1vest Capital Europe 3",
+        "fundShortName": "VCE 3",
+        "classCode": "A",
+        "base": "nav_share",
+        "navValue": "156.680000",
+        "navDate": "2026-06-26",
+        "rateBp": 81,
+        "subtotal": 122291,
+        "lines": [
+          {
+            "holderId": "9ceb169c-66e0-5761-8414-89e685801320",
+            "name": "Léonie Barthès",
+            "via": null,
+            "since": null,
+            "baseAmount": 4700400,
+            "rateBp": 81,
+            "days": 91,
+            "amount": 9492
+          },
+          {
+            "holderId": "0c50737d-9089-5d60-9adc-bf01cf3a28c7",
+            "name": "Margaux Delorme",
+            "via": null,
+            "since": null,
+            "baseAmount": 7348292,
+            "rateBp": 81,
+            "days": 91,
+            "amount": 14840
+          }
+        ]
+      },
+      {
+        "shareClassId": "fc376c20-1855-5d6b-a780-73e355f17dc3",
+        "fundName": "1vest Flexible Opportunities 3",
+        "fundShortName": "VFO 3",
+        "classCode": "A",
+        "base": "min_subscriptions_nav",
+        "navValue": "128.420000",
+        "navDate": "2026-06-30",
+        "rateBp": 90,
+        "subtotal": 73733,
+        "lines": [
+          {
+            "holderId": "9ceb169c-66e0-5761-8414-89e685801320",
+            "name": "Léonie Barthès",
+            "via": null,
+            "since": null,
+            "baseAmount": 7000000,
+            "rateBp": 90,
+            "days": 91,
+            "amount": 15707
+          },
+          {
+            "holderId": "b30a4a0b-85a3-57be-b6de-fc5be46d7178",
+            "name": "Thibault Lescure",
+            "via": null,
+            "since": null,
+            "baseAmount": 1500000,
+            "rateBp": 90,
+            "days": 91,
+            "amount": 3366
+          }
+        ]
+      },
+      {
+        "shareClassId": "5b09f176-5dc8-5b0a-9e67-4492c7bac17b",
+        "fundName": "Qorval Founders Club",
+        "fundShortName": "QFC",
+        "classCode": "A",
+        "base": "subscriptions_net",
+        "navValue": null,
+        "navDate": null,
+        "rateBp": 80,
+        "subtotal": 66278,
+        "lines": [
+          {
+            "holderId": "9ceb169c-66e0-5761-8414-89e685801320",
+            "name": "Léonie Barthès",
+            "via": null,
+            "since": null,
+            "baseAmount": 8000000,
+            "rateBp": 80,
+            "days": 91,
+            "amount": 15956
+          },
+          {
+            "holderId": "7f1ba399-9940-5738-aa69-d3be0dbe359c",
+            "name": "Olivier Santerre",
+            "via": null,
+            "since": null,
+            "baseAmount": 11700000,
+            "rateBp": 80,
+            "days": 91,
+            "amount": 23336
+          }
+        ]
+      }
+    ],
+    "lineCount": 17,
+    "vatBp": 2000,
+    "vat": 52460,
+    "amountWithTax": 314762,
+    "invoice": {
+      "number": "AF-2026-T2-0042",
+      "issuer": "onevest",
+      "mode": "self_billing",
+      "documentId": null,
+      "receivedAt": "2026-07-20T10:00:00.000Z",
+      "receivedBy": "Nadia Ferrand"
+    },
+    "approvedAt": "2026-07-27T10:00:00.000Z",
+    "payment": {
+      "ibanEnd": "0042",
+      "country": "FR00",
+      "verifiedOn": "2026-01-20",
+      "vatRegime": "standard"
+    }
+  }
+}

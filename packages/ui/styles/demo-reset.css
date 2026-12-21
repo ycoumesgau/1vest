@@ -1,0 +1,153 @@
+/* D0 v159 (15 December 2026): the reset of the demo announced ten seconds ahead, `DemoReset`.
+   The message on every open page of the three portals (`.iv-toast--reset`, its bronze bar
+   emptying), the confirmation and countdown of a played journey's card (`.iv-reset`), and the
+   card's own line for « Remettre la démo à zéro et rejouer » (`.iv-reset-li`). Copied as
+   published (`design/passes/D0/frames-issues/v159/`), comments in English. */
+.iv-toast.iv-toast--reset {
+  position: relative;
+  overflow: hidden;
+}
+.iv-toast--reset .iv-toast__msg span {
+  display: block;
+  font-size: 0.875rem;
+  opacity: 0.9;
+}
+.iv-toast--reset .iv-toast__msg .iv-sr {
+  position: absolute;
+}
+.iv-toast--reset .iv-toast__msg b span[aria-hidden] {
+  display: inline;
+  font-size: inherit;
+  opacity: 1;
+}
+.iv-toast--reset .iv-toast__timer {
+  position: absolute;
+  inset-inline-start: 0;
+  bottom: 0;
+  height: 3px;
+  background: var(--bronze);
+  transition: width 1s linear;
+}
+.iv-reset .iv-reset__body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 12px 0 24px;
+}
+.iv-reset .iv-reset__body p {
+  margin: 0;
+}
+.iv-reset .iv-reset__quiet {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-muted);
+}
+.iv-reset .iv-reset__quiet .iv-i {
+  color: var(--status-success);
+}
+.iv-reset .iv-reset__count {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.iv-reset .iv-reset__track {
+  display: block;
+  height: 6px;
+  border-radius: var(--radius-full);
+  background: var(--border);
+}
+.iv-reset .iv-reset__fill {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--action-primary);
+  transition: width 1s linear;
+}
+.iv-reset-li {
+  list-style: none;
+}
+.iv-reset-li .iv-journeycard__act {
+  flex-wrap: wrap;
+}
+.iv-reset-li .iv-journeycard__act > .iv-button--tertiary {
+  flex-basis: 100%;
+  justify-content: flex-start;
+  padding-inline: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .iv-toast--reset .iv-toast__timer,
+  .iv-reset .iv-reset__fill {
+    transition: none;
+  }
+}
+
+/* D0 v160 (15 December 2026, issue #1229): the reset while it runs. The open pages' toast stays
+   with a sliding segment and a turning icon, the card's dialog the same, and the sign-in after
+   it shows an information banner. Copied as published
+   (`design/passes/D0/frames-issues/issue-1229/css-99-version160.css.txt`), comments in English.
+   D3 v235 draws BO-94's banner with D0's endless bar, `.iv-progress--indeterminate`: its two rules
+   below are copied from D0's whole sheet (`bundle.css`, lines 432-433), which the kit's D0 copy
+   (v98) predates. They also move the kit's other endless bars, as D0 draws them. */
+.iv-toast--reset .iv-toast__timer--run,
+.iv-toast--running .iv-toast__timer--run {
+  width: 30%;
+  animation: iv-reset-slide 1.4s cubic-bezier(0.45, 0, 0.2, 1) infinite;
+}
+.iv-reset .iv-reset__fill--run {
+  width: 30%;
+  animation: iv-reset-slide 1.4s cubic-bezier(0.45, 0, 0.2, 1) infinite;
+}
+.iv-reset .iv-reset__track {
+  overflow: hidden;
+}
+@keyframes iv-reset-slide {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(340%);
+  }
+}
+.iv-reset__spin {
+  animation: iv-reset-turn 1.2s linear infinite;
+}
+@keyframes iv-reset-turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.iv-reset .iv-reset__runline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.iv-reset .iv-reset__body--run {
+  margin-bottom: 8px;
+}
+.iv-reset-signin .iv-banner {
+  margin: 12px 0 4px;
+}
+.iv-progress--indeterminate > span {
+  width: 40%;
+  animation: iv-indet 1.4s var(--easing-standard) infinite;
+}
+@keyframes iv-indet {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(250%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .iv-toast--reset .iv-toast__timer--run,
+  .iv-reset .iv-reset__fill--run {
+    animation: none;
+    width: 100%;
+    opacity: 0.5;
+  }
+  .iv-reset__spin {
+    animation: none;
+  }
+}

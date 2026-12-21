@@ -1,0 +1,101 @@
+/* INV-72 « Équipe et droits » (D1 v269 `Equipe`, D1 suite v52): the page's own arrangement;
+   every part is the kit's. */
+.inv-team {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.inv-team__review {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  align-items: center;
+}
+.inv-team__review-text {
+  flex: 1 1 420px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.inv-team__review-text h2 {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.inv-team .iv-who > span:not(.iv-avatar) {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+}
+.inv-team__end {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+.inv-team__more {
+  position: relative;
+  display: inline-flex;
+}
+.inv-team__menu {
+  position: absolute;
+  inset-block-start: 100%;
+  inset-inline-end: 0;
+  z-index: 20;
+  min-width: 260px;
+}
+.inv-team__ended {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.inv-team__ended li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  align-items: center;
+  justify-content: space-between;
+}
+.inv-team__lines {
+  margin: 0;
+  padding-inline-start: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.inv-team__invite {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.inv-team__person {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.inv-team__pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+.inv-team__send {
+  gap: 8px 16px;
+}
+@media (max-width: 599.98px) {
+  .inv-team__pair {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+/* The stacked list keeps its caption across the width (D1 suite v52 `MEquipe` 10 a). */
+.inv-team .iv-rights caption {
+  display: block;
+}

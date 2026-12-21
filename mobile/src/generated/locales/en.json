@@ -1,0 +1,9 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "1vest Demo",
+    "NSFaceIDUsageDescription": "Face ID unlocks the app and confirms your signatures. Your face stays on your phone.",
+    "NSCameraUsageDescription": "The camera scans the documents your file asks for.",
+    "NSMicrophoneUsageDescription": "The microphone is used only during a video call with Claire or a dictation."
+  },
+  "android": { "app_name": "1vest Demo" }
+}

@@ -1,0 +1,33 @@
+/* BO-84 « Rétrocessions » (D3 v143 `BO-84-retrocessions`). */
+.bo84l-facts {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+@media (max-width: 1023px) {
+  .bo84l-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.bo84l-when {
+  flex: 1;
+  min-width: 240px;
+}
+.bo84l-amount {
+  width: 120px;
+}
+.bo84l-state {
+  width: 330px;
+}
+.bo84l-acts {
+  width: 124px;
+}
+.bo84l-author {
+  width: 160px;
+}
+.bo84l-row {
+  flex-wrap: nowrap;
+  justify-content: flex-end;
+}
+.bo84l-row .iv-button {
+  flex: none;
+  white-space: nowrap;
+}

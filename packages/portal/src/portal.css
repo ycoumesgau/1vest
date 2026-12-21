@@ -1,0 +1,406 @@
+/*
+ * The portals' own layout around the kit (issue #135): the signed-out pages of D1 INV-01 and
+ * INV-02 (the head, the sign-in card beside the demo profiles, the footer at the bottom), and the
+ * few placements the kit leaves to its consumer. Tokens only: no colour of its own.
+ */
+.iv-portal-public {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+.iv-portal-public__main {
+  flex-grow: 1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 48px;
+  padding: 56px 32px;
+}
+.iv-portal-public__main:focus {
+  outline: none;
+}
+.iv-portal-profiles {
+  flex: 0 1 620px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+/* INV-01, PAR-01, BO-01 (D0 v138): the entry's page takes the main's width and its own gutters. */
+.iv-portal-public__main > .iv-entry-page {
+  flex: 1 1 100%;
+  align-self: stretch;
+  margin: -56px -32px;
+}
+/* « Changer de profil » as a phone's sheet (D0 v99): « Se déconnecter » takes the foot's width. */
+.iv-sheet--profiles .iv-sheet__foot > form,
+.iv-sheet--profiles .iv-sheet__foot > form > .iv-button {
+  width: 100%;
+}
+.iv-portal-public .iv-cobrand__end .iv-field {
+  width: 172px;
+}
+.iv-portal-legal {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 680px;
+}
+.iv-portal-legal section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.iv-portal-legal h2,
+.iv-portal-legal h3,
+.iv-portal-legal p {
+  margin: 0;
+}
+.iv-portal-legal__lead {
+  font-weight: 600;
+}
+.iv-portal-legal__date {
+  color: var(--iv-color-text-muted, inherit);
+}
+.iv-portal-soon {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 620px;
+}
+/* « Renvoyer le code »: a link to the eye, a button of its own form (a POST). */
+.iv-portal-linkbutton {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
+}
+.iv-portal-navlogo {
+  height: 20px;
+  width: auto;
+  margin-inline-start: 12px;
+}
+.iv-portal-search {
+  width: 280px;
+}
+/* Under 840 px the back office's bar holds a « Rechercher » button, the field heads the drawer
+   (D3 v111). */
+@media (max-width: 839.98px) {
+  .iv-portal-search {
+    display: none;
+  }
+}
+@media (max-width: 599.98px) {
+  .iv-portal-public__main {
+    padding: 24px 16px;
+    gap: 32px;
+  }
+  /* The entry page's own 16 px gutter (D0 v138) stands for the main's. */
+  .iv-portal-public__main > .iv-entry-page {
+    margin: -24px -16px;
+  }
+}
+
+/* A journey's page (D1 INV-50 to INV-55): the cobranded head, the step in its JourneyShell. */
+.iv-portal-journey {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.iv-portal-journey .iv-cobrand__end {
+  gap: 16px;
+}
+.iv-portal-journey__main {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 32px 40px;
+}
+.iv-portal-journey__main:focus {
+  outline: none;
+}
+.iv-portal-journey__main > .iv-journey {
+  flex-grow: 1;
+}
+@media (max-width: 599px) {
+  .iv-portal-journey__main {
+    padding: 0;
+  }
+}
+
+/* The demonstration's home page (D0 v101): the page itself, full height, with the narrow language Select. */
+.iv-demohome--page {
+  min-height: 100dvh;
+}
+.iv-demohome--page .iv-demohome__main {
+  flex-grow: 1;
+}
+.iv-demohome .iv-cobrand__end .iv-field {
+  width: 172px;
+}
+
+/* A word and its shorter form on a phone (D2 v172 PAR-03: « Quitter l'inscription », « Quitter »). */
+.iv-portal-narrow {
+  display: none;
+}
+@media (max-width: 599px) {
+  .iv-portal-wide {
+    display: none;
+  }
+  .iv-portal-narrow {
+    display: inline;
+  }
+}
+/* PAR-01's « Devenir partenaire », under the form (D2 v172). */
+.iv-portal-join {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 4px 0;
+}
+
+/* BO-11 « Recherche » (D3 v160 `BO-11-recherche`, `-etats`, `-390`; its `bo.css`): the list under
+   the back office's field. */
+.bo-searchbox {
+  position: relative;
+  flex: none;
+}
+.iv-sidenav__search .bo-searchbox,
+.iv-sidenav__search .bo-search {
+  width: 100%;
+}
+.bo-searchpanel {
+  position: absolute;
+  top: calc(100% + 8px);
+  inset-inline-end: 0;
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  width: 520px;
+  max-width: calc(100vw - 32px);
+  padding: 6px;
+  border-radius: var(--radius-12);
+  background: var(--surface-raised);
+  color: var(--text);
+  box-shadow: var(--elevation-2);
+}
+.bo-sp__group {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 8px 4px;
+  color: var(--text-muted);
+  font: 600 0.75rem / 1.333 var(--font-text);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.bo-sp__opt {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: var(--target-touch);
+  padding: 6px 8px;
+  border-radius: var(--radius-8);
+  cursor: pointer;
+}
+.bo-sp__opt:hover {
+  background: var(--state-hover);
+}
+.bo-sp__opt.is-active {
+  background: var(--state-hover);
+  box-shadow: inset 0 0 0 2px var(--focus-ring);
+}
+.bo-sp__opt > .iv-i {
+  flex: none;
+  color: var(--text-muted);
+}
+.bo-sp__text {
+  flex: 1;
+  min-width: 0;
+  font: 400 0.9375rem / 1.3 var(--font-text);
+}
+.bo-sp__text small {
+  display: block;
+  color: var(--text-muted);
+  font-size: 0.8125rem;
+  line-height: 1.385;
+}
+.bo-sp__opt mark {
+  background: none;
+  color: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+/* « Voir les n … », the last option of its kind (D3 v208, #914 state 5). */
+.bo-sp__optmore {
+  min-height: 0;
+  font-size: 0.8125rem;
+}
+/* A previous list while a search takes more than a second (state 6): faded, opens nothing. */
+.bo-sp__opt.is-stale {
+  opacity: 0.6;
+  cursor: default;
+}
+.bo-sp__busy {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.bo-sp__msg {
+  margin: 0;
+  padding: 14px 10px 10px;
+}
+.bo-sp__msg + .bo-sp__msg {
+  padding-top: 0;
+  color: var(--text-muted);
+  font-size: 0.8125rem;
+}
+.bo-sp__foot {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 6px;
+  padding: 10px 8px 4px;
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+  font: 400 0.8125rem / 1.385 var(--font-text);
+}
+.bo-sp__foot p {
+  margin: 0;
+}
+/* In the drawer at 390 px: the list in the menu's place, its scope under it. */
+.bo-sp--phone {
+  position: static;
+  width: auto;
+  max-width: none;
+  padding: 0 4px 12px;
+  box-shadow: none;
+  background: transparent;
+}
+.bo-sp--phone .bo-sp__foot {
+  border-top: 0;
+}
+.iv-sidenav:has(.bo-sp--phone) .iv-sidenav__nav,
+.iv-sidenav:has(.bo-sp--phone) .iv-sidenav__scope {
+  display: none;
+}
+
+/* DL-10: an e-mail of the demonstration mailbox, as its reader gets it, in a sandboxed frame. */
+.iv-portal-mailframe {
+  display: block;
+  width: 100%;
+  min-height: 480px;
+  border: 0;
+  border-radius: var(--radius-8);
+  background: var(--white);
+}
+
+/* The demonstration mailbox: an e-mail that could not be read (`ui.guide.mail.failed`). */
+.iv-portal-mailfailed {
+  margin: 0;
+  padding: 16px 0;
+  color: var(--text-muted);
+}
+
+/*
+ * Claire's views (the owner, 8 December 2026): each chart of a view in its own block, a rule and
+ * space between two, so that one ends where the next begins; « Voir plus » under a breakdown cut
+ * at its first lines.
+ */
+.iv-view__part + .iv-view__part {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+.iv-view__part > .iv-button {
+  margin-top: 8px;
+}
+
+/* The sign-in pages' entry hero (D0 v147): the kit's grid, not the frame's column. */
+.iv-portal-public.iv-entryhero {
+  display: grid;
+}
+/* « Écrire à 1vest » (INV-105, D1 v239; PAR-80-aide, D2): the form's blocks set by its gap. */
+.iv-portal-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+/* D1 suite v66 1 a: « Souscription concernée » as wide as the box (`max-width: none`). */
+.iv-portal-contact .iv-portal-contact__about {
+  max-width: none;
+}
+.iv-portal-contact__choices {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+.iv-portal-contact__file-actions {
+  gap: 4px;
+}
+.iv-portal-flush {
+  margin: 0;
+}
+/* PAR-80-aide: the caption beside « Envoyer ». */
+.iv-portal-contact__foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+/* « Aide à la connexion » (D0 v163 `SignInHelp`, #1242): the sent banner's holder, which takes the
+   focus; on a phone, the column's padding of `.iv-signhelp--phone`. */
+.iv-signhelp__done {
+  width: 100%;
+}
+@media (max-width: 599px) {
+  .iv-signhelp {
+    padding: 16px 0;
+  }
+}
+
+/* A page of a stored PDF drawn by pdf.js (#692): the image fills the kit's sheet, its margins
+   are the document's own; the sheet stays white while the page is drawn. */
+.iv-docviewer__sheet:has(> .iv-pdfpage, > .iv-pdfpage-wait) {
+  padding: 0;
+}
+.iv-pdfpage {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.iv-pdfpage-wait {
+  display: block;
+  flex: 1;
+}
+/* A page still to draw (D0 v115, #1266): its spinner and « Page 3 sur 12 » a quarter down. */
+.iv-docviewer__sheet.iv-docviewer__sheet--pending:has(> .iv-pdfpage-wait) {
+  padding: min(25%, 120px) 0 0;
+}
+.iv-docviewer__sheet--pending > .iv-pdfpage-wait {
+  display: none;
+}
+
+/* A document's title that opens the viewer (D2 v213, 6 b): a button that reads as the row's
+   link, its area the row's, underlined on hover. */
+button.iv-docrow__link,
+button[data-doc-open].iv-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+button.iv-docrow__link {
+  color: inherit;
+}
+.iv-docrow:hover button.iv-docrow__link {
+  text-decoration: underline;
+}

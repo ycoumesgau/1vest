@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Client_Group_Locked_After_Start</fullName>
+    <active>true</active>
+    <description>Once the platform holds the subscription, its client group stays: the vehicle, the signatories and the beneficial owners come back under it.</description>
+    <errorConditionFormula>AND(ISCHANGED(AccountId), NOT(ISBLANK(PRIORVALUE(Core_Subscription_Id__c))))</errorConditionFormula>
+    <errorDisplayField>AccountId</errorDisplayField>
+    <errorMessage>La souscription est lancée : son groupe client ne change plus.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,104 @@
+/* D0 version 151 (14/12/2026): on a phone, « Accueil de la démo » becomes a house icon before
+   « Changer de profil », the actions on one line. Copied as published (css-99-version151.css.txt). */
+.iv-demobanner.iv-demobanner .iv-demobanner__home > .iv-i {
+  display: none;
+  width: 20px;
+  height: 20px;
+}
+@media (max-width: 600px) {
+  .iv-demobanner.iv-demobanner:not(.iv-demobanner--journey):has(.iv-demobanner__whoname):has(
+    .iv-demobanner__home
+  ) {
+    grid-template-columns: 1fr auto auto;
+    column-gap: 12px;
+  }
+  .iv-demobanner.iv-demobanner:not(.iv-demobanner--journey):has(.iv-demobanner__whoname)
+    .iv-demobanner__who
+    .iv-demobanner__switch.iv-demobanner__home {
+    grid-column: 2;
+    grid-row: 3;
+    justify-self: end;
+    display: inline-grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    margin: -7px 0;
+    border-radius: 6px;
+    text-decoration: none;
+  }
+  .iv-demobanner.iv-demobanner:not(.iv-demobanner--journey):has(.iv-demobanner__whoname)
+    .iv-demobanner__who
+    .iv-demobanner__home
+    > .iv-i {
+    display: block;
+  }
+  .iv-demobanner.iv-demobanner:not(.iv-demobanner--journey):has(.iv-demobanner__whoname)
+    .iv-demobanner__who
+    .iv-demobanner__homelabel {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .iv-demobanner.iv-demobanner:not(.iv-demobanner--journey):has(.iv-demobanner__whoname)
+    .iv-demobanner__who
+    > .iv-demobanner__home
+    + .iv-demobanner__switch {
+    grid-column: 3;
+    grid-row: 3;
+  }
+}
+.iv-compact
+  .iv-demobanner.iv-demobanner:not(.iv-demobanner--journey):has(.iv-demobanner__whoname):has(
+    .iv-demobanner__home
+  ) {
+  grid-template-columns: 1fr auto auto;
+  column-gap: 12px;
+}
+.iv-compact
+  .iv-demobanner.iv-demobanner:not(.iv-demobanner--journey):has(.iv-demobanner__whoname)
+  .iv-demobanner__who
+  .iv-demobanner__switch.iv-demobanner__home {
+  grid-column: 2;
+  grid-row: 3;
+  justify-self: end;
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  margin: -7px 0;
+  border-radius: 6px;
+  text-decoration: none;
+}
+.iv-compact
+  .iv-demobanner.iv-demobanner:not(.iv-demobanner--journey):has(.iv-demobanner__whoname)
+  .iv-demobanner__who
+  .iv-demobanner__home
+  > .iv-i {
+  display: block;
+}
+.iv-compact
+  .iv-demobanner.iv-demobanner:not(.iv-demobanner--journey):has(.iv-demobanner__whoname)
+  .iv-demobanner__who
+  .iv-demobanner__homelabel {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.iv-compact
+  .iv-demobanner.iv-demobanner:not(.iv-demobanner--journey):has(.iv-demobanner__whoname)
+  .iv-demobanner__who
+  > .iv-demobanner__home
+  + .iv-demobanner__switch {
+  grid-column: 3;
+  grid-row: 3;
+}
+.iv-demobanner.iv-demobanner .iv-demobanner__home:focus-visible {
+  outline: 2px solid var(--white);
+  outline-offset: 2px;
+}

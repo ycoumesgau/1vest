@@ -1,0 +1,761 @@
+[
+  {
+    "slug": "dpi",
+    "terms": {
+      "fr": "DPI",
+      "en": "DPI"
+    },
+    "aliases": {
+      "fr": [],
+      "en": ["distributions to paid-in"]
+    },
+    "short": {
+      "fr": "Ce que le fonds vous a déjà rendu : les sommes distribuées ou rachetées, divisées par les sommes versées. Exemple : 30 000 € reçus pour 100 000 € versés, soit 0,30x.",
+      "en": "What the fund has already given back to you: the sums distributed or redeemed, divided by the sums paid in. Example: €30,000 received for €100,000 paid in, so 0.30x."
+    },
+    "long": {
+      "fr": "Ce qui vous est revenu compte les distributions et les rachats reçus.",
+      "en": "What has come back counts the distributions and redemptions received."
+    },
+    "related": ["distribue", "verse", "rvpi", "multiple"],
+    "audiences": ["investor", "partner"],
+    "source": null,
+    "compliance": false
+  },
+  {
+    "slug": "rvpi",
+    "terms": {
+      "fr": "RVPI",
+      "en": "RVPI"
+    },
+    "aliases": {
+      "fr": [],
+      "en": ["residual value to paid-in"]
+    },
+    "short": {
+      "fr": "La valeur de vos parts encore détenues, divisée par ce que vous avez versé.",
+      "en": "The value of the units you still hold, divided by what you paid in."
+    },
+    "long": {
+      "fr": "Elle dépend de la dernière valorisation des parts.",
+      "en": "It depends on the latest valuation of the units."
+    },
+    "related": ["valeur-restante", "verse", "dpi", "multiple"],
+    "audiences": ["investor", "partner"],
+    "source": null,
+    "compliance": false
+  },
+  {
+    "slug": "multiple",
+    "terms": {
+      "fr": "Multiple",
+      "en": "Multiple"
+    },
+    "aliases": {
+      "fr": ["TVPI", "multiplicateur d’investissement"],
+      "en": ["TVPI", "investment multiple"]
+    },
+    "short": {
+      "fr": "Ce que vaut aujourd’hui 1 euro versé : la valeur totale de votre investissement, divisée par ce que vous avez versé. Un multiple de 1,5x correspond à une hausse de 50 %.",
+      "en": "What 1 euro paid in is worth today: the total value of your investment, divided by what you paid in. A multiple of 1.5x means a 50% increase."
+    },
+    "long": {
+      "fr": "La valeur totale additionne ce qui vous est revenu et la valeur de vos parts. Pour un investisseur institutionnel, on l’appelle TVPI.",
+      "en": "The total value adds what has come back to you and the value of your units. For an institutional investor, it is called TVPI."
+    },
+    "related": ["dpi", "rvpi", "rendement-annuel-net", "verse"],
+    "audiences": ["investor", "partner"],
+    "source": null,
+    "compliance": false
+  },
+  {
+    "slug": "rendement-annuel-net",
+    "terms": {
+      "fr": "Rendement annuel net",
+      "en": "Net annual return"
+    },
+    "aliases": {
+      "fr": ["TRI", "TRI net", "taux de rendement interne"],
+      "en": ["IRR", "net IRR", "internal rate of return"]
+    },
+    "short": {
+      "fr": "Le rendement moyen par an de votre investissement, après frais. Il tient compte de la date de chaque versement et de chaque somme reçue.",
+      "en": "The average yearly return on your investment, after fees. It takes into account the date of each payment and each amount received."
+    },
+    "long": {
+      "fr": "On l’appelle aussi taux de rendement interne (TRI). Les performances passées ne préjugent pas des performances futures.",
+      "en": "It is also called the internal rate of return (IRR). Past performance is not indicative of future results."
+    },
+    "related": ["multiple", "verse", "distribue"],
+    "audiences": ["investor", "partner"],
+    "source": null,
+    "compliance": false
+  },
+  {
+    "slug": "verse",
+    "terms": {
+      "fr": "Versé",
+      "en": "Paid in"
+    },
+    "aliases": {
+      "fr": ["montant versé"],
+      "en": ["amount paid in"]
+    },
+    "short": {
+      "fr": "Le total de ce que vous avez payé pour souscrire, frais d’entrée compris.",
+      "en": "The total you paid to subscribe, entry fees included."
+    },
+    "long": {
+      "fr": "Dans un fonds qui appelle les sommes en plusieurs fois, les appels de fonds payés en font partie.",
+      "en": "In a fund that calls the money in several instalments, the capital calls paid are part of it."
+    },
+    "related": ["frais-d-entree", "engagement", "appel-de-fonds", "multiple"],
+    "audiences": ["investor", "partner"],
+    "source": null,
+    "compliance": false
+  },
+  {
+    "slug": "distribue",
+    "terms": {
+      "fr": "Distribué",
+      "en": "Distributed"
+    },
+    "aliases": {
+      "fr": ["distributions reçues"],
+      "en": ["distributions received"]
+    },
+    "short": {
+      "fr": "Le total de ce que le fonds vous a déjà reversé : distributions et rachats reçus.",
+      "en": "The total the fund has already paid back to you: distributions and redemptions received."
+    },
+    "long": null,
+    "related": ["distribution", "rachat", "dpi", "verse"],
+    "audiences": ["investor", "partner"],
+    "source": null,
+    "compliance": false
+  },
+  {
+    "slug": "valeur-restante",
+    "terms": {
+      "fr": "Valeur restante",
+      "en": "Remaining value"
+    },
+    "aliases": {
+      "fr": ["valeur de vos parts"],
+      "en": ["value of your units", "residual value"]
+    },
+    "short": {
+      "fr": "La valeur de vos parts encore détenues : leur nombre multiplié par la dernière valeur liquidative.",
+      "en": "The value of the units you still hold: their number multiplied by the latest net asset value."
+    },
+    "long": null,
+    "related": ["valeur-liquidative", "rvpi", "part"],
+    "audiences": ["investor", "partner"],
+    "source": null,
+    "compliance": false
+  },
+  {
+    "slug": "valeur-liquidative",
+    "terms": {
+      "fr": "Valeur liquidative",
+      "en": "Net asset value"
+    },
+    "aliases": {
+      "fr": ["VL", "valeur de la part"],
+      "en": ["NAV", "unit value"]
+    },
+    "short": {
+      "fr": "Le prix d’une part à une date donnée. C’est la valeur de ce que détient le fonds, frais et dettes déduits, divisée par le nombre de parts.",
+      "en": "The price of one unit on a given date. It is the value of what the fund holds, after fees and debts, divided by the number of units."
+    },
+    "long": {
+      "fr": "Un fonds non coté l’établit aux dates prévues par son règlement. Pour 1vest Capital Europe 3, elle est établie chaque vendredi. Celles du 30 juin et du 31 décembre sont certifiées par le commissaire aux comptes.",
+      "en": "An unlisted fund sets it on the dates its regulations provide. For 1vest Capital Europe 3, it is set every Friday. Those of 30 June and 31 December are certified by the statutory auditor."
+    },
+    "related": ["part", "centralisation", "date-de-prise-en-compte", "valeur-restante"],
+    "audiences": ["investor", "partner"],
+    "source": {
+      "title": "Règlement du FCPR 1vest Capital Europe 3",
+      "url": null,
+      "date": "2026-10-20"
+    },
+    "compliance": true
+  },
+  {
+    "slug": "appel-de-fonds",
+    "terms": {
+      "fr": "Appel de fonds",
+      "en": "Capital call"
+    },
+    "aliases": {
+      "fr": ["appelé", "non appelé"],
+      "en": ["called", "uncalled"]
+    },
+    "short": {
+      "fr": "La demande de verser une partie de votre engagement, quand le fonds en a besoin pour investir.",
+      "en": "The request to pay part of your commitment, when the fund needs it to invest."
+    },
+    "long": {
+      "fr": "« Appelé » est ce qui a déjà été demandé. « Non appelé » est ce qui reste à verser jusqu’à votre engagement.",
+      "en": "“Called” is what has already been requested. “Uncalled” is what remains to be paid up to your commitment."
+    },
+    "related": ["engagement", "verse"],
+    "audiences": ["investor", "partner"],
+    "source": null,
+    "compliance": false
+  },
+  {
+    "slug": "engagement",
+    "terms": {
+      "fr": "Engagement",
+      "en": "Commitment"
+    },
+    "aliases": {
+      "fr": ["engagé", "montant engagé"],
+      "en": ["committed", "amount committed"]
+    },
+    "short": {
+      "fr": "Le montant que vous vous engagez à investir dans un fonds. Le fonds peut vous le demander en plusieurs fois, par appels de fonds.",
+      "en": "The amount you undertake to invest in a fund. The fund may ask for it in several instalments, through capital calls."
+    },
+    "long": null,
+    "related": ["appel-de-fonds", "verse"],
+    "audiences": ["investor", "partner"],
+    "source": null,
+    "compliance": false
+  },
+  {
+    "slug": "distribution",
+    "terms": {
+      "fr": "Distribution",
+      "en": "Distribution"
+    },
+    "aliases": {
+      "fr": ["distributions"],
+      "en": ["distributions"]
+    },
+    "short": {
+      "fr": "Une somme que le fonds vous reverse, par exemple après la vente d’une participation. Son montant n’est pas garanti.",
+      "en": "An amount the fund pays back to you, for example after selling a holding. Its amount is not guaranteed."
+    },
+    "long": {
+      "fr": "Le règlement du fonds en fixe les règles. Certains fonds ne distribuent rien et gardent les sommes dans la valeur des parts.",
+      "en": "The fund’s regulations set its rules. Some funds distribute nothing and keep the money in the value of the units."
+    },
+    "related": ["distribue", "dpi"],
+    "audiences": ["investor", "partner"],
+    "source": {
+      "title": "Règlement du FCPR 1vest Direct Investments",
+      "url": null,
+      "date": "2024-03-25"
+    },
+    "compliance": true
+  },
+  {
+    "slug": "rachat",
+    "terms": {
+      "fr": "Rachat",
+      "en": "Redemption"
+    },
+    "aliases": {
+      "fr": ["demande de rachat"],
+      "en": ["redemption request"]
+    },
+    "short": {
+      "fr": "La demande de revendre vos parts au fonds, qui vous les paie à leur valeur liquidative. Le règlement fixe quand c’est possible, et dans quelles limites.",
+      "en": "A request to sell your units back to the fund, which pays you their net asset value. The regulations set when this is possible, and within which limits."
+    },
+    "long": {
+      "fr": "Le règlement de 1vest Capital Europe 3 permet de demander un rachat chaque mois. Les rachats sont en principe honorés dans la limite de 5 % de l’actif net par trimestre.",
+      "en": "The regulations of 1vest Capital Europe 3 allow a redemption request every month. Redemptions are in principle met within 5% of net assets per quarter."
+    },
+    "related": ["valeur-liquidative", "duree-de-blocage", "centralisation"],
+    "audiences": ["investor", "partner"],
+    "source": {
+      "title": "Règlement du FCPR 1vest Capital Europe 3",
+      "url": null,
+      "date": "2026-10-20"
+    },
+    "compliance": true
+  },
+  {
+    "slug": "centralisation",
+    "terms": {
+      "fr": "Centralisation",
+      "en": "Centralisation"
+    },
+    "aliases": {
+      "fr": ["date de centralisation"],
+      "en": ["cut-off"]
+    },
+    "short": {
+      "fr": "Le regroupement des ordres reçus avant une heure limite. Ils sont traités ensemble, à la même valeur liquidative.",
+      "en": "The grouping of the orders received before a cut-off time. They are processed together, at the same net asset value."
+    },
+    "long": {
+      "fr": "Le règlement du fonds fixe ce calendrier. Pour 1vest Capital Europe 3, les souscriptions sont centralisées chaque jeudi à 12 h (heure de Paris).",
+      "en": "The fund’s regulations set this calendar. For 1vest Capital Europe 3, subscriptions are centralised every Thursday at 12 noon (Paris time)."
+    },
+    "related": ["date-de-prise-en-compte", "valeur-liquidative", "rachat"],
+    "audiences": ["investor", "partner"],
+    "source": {
+      "title": "Règlement du FCPR 1vest Capital Europe 3",
+      "url": null,
+      "date": "2026-10-20"
+    },
+    "compliance": true
+  },
+  {
+    "slug": "date-de-prise-en-compte",
+    "terms": {
+      "fr": "Date de prise en compte",
+      "en": "Date taken into account"
+    },
+    "aliases": {
+      "fr": ["prise en compte"],
+      "en": ["cut-off date"]
+    },
+    "short": {
+      "fr": "La date à laquelle votre ordre est centralisé. Il est ensuite exécuté à la valeur liquidative qui suit cette date.",
+      "en": "The date on which your order is centralised. It is then executed at the net asset value that follows this date."
+    },
+    "long": null,
+    "related": ["centralisation", "valeur-liquidative", "part"],
+    "audiences": ["investor", "partner"],
+    "source": {
+      "title": "Règlement du FCPR 1vest Capital Europe 3",
+      "url": null,
+      "date": "2026-10-20"
+    },
+    "compliance": true
+  },
+  {
+    "slug": "part",
+    "terms": {
+      "fr": "Part",
+      "en": "Unit"
+    },
+    "aliases": {
+      "fr": ["parts", "catégorie de parts"],
+      "en": ["units", "share class"]
+    },
+    "short": {
+      "fr": "Une fraction d’un fonds. Chaque part d’une même catégorie correspond à la même fraction de l’actif net du fonds.",
+      "en": "A fraction of a fund. Each unit of the same class corresponds to the same fraction of the fund’s net assets."
+    },
+    "long": {
+      "fr": "Un fonds peut avoir plusieurs catégories de parts (A, C, L…). Elles se distinguent notamment par leurs frais et par qui peut les souscrire.",
+      "en": "A fund may have several classes of units (A, C, L…). They differ in particular by their fees and by who may subscribe to them."
+    },
+    "related": ["valeur-liquidative", "frais-de-gestion"],
+    "audiences": ["investor", "partner"],
+    "source": {
+      "title": "Règlement du FCPR 1vest Capital Europe 3",
+      "url": null,
+      "date": "2026-10-20"
+    },
+    "compliance": true
+  },
+  {
+    "slug": "frais-d-entree",
+    "terms": {
+      "fr": "Frais d’entrée",
+      "en": "Entry fees"
+    },
+    "aliases": {
+      "fr": ["droits d’entrée"],
+      "en": ["subscription fees"]
+    },
+    "short": {
+      "fr": "Des frais payés une fois, à la souscription, en plus du prix des parts. Leur taux maximal figure dans le règlement et le DIC du fonds.",
+      "en": "Fees paid once, when you subscribe, on top of the price of the units. Their maximum rate is in the fund’s regulations and key information document."
+    },
+    "long": null,
+    "related": ["frais-de-gestion", "verse", "dic"],
+    "audiences": ["investor", "partner"],
+    "source": {
+      "title": "Règlement du FCPR 1vest Capital Europe 3",
+      "url": null,
+      "date": "2026-10-20"
+    },
+    "compliance": true
+  },
+  {
+    "slug": "frais-de-gestion",
+    "terms": {
+      "fr": "Frais de gestion",
+      "en": "Management fees"
+    },
+    "aliases": {
+      "fr": ["commission de gestion"],
+      "en": ["management fee"]
+    },
+    "short": {
+      "fr": "Les frais prélevés chaque année sur l’actif du fonds pour rémunérer sa gestion. Ils réduisent la valeur des parts.",
+      "en": "The fees taken each year from the fund’s assets to pay for its management. They reduce the value of the units."
+    },
+    "long": {
+      "fr": "Leur taux figure dans le règlement et le DIC du fonds.",
+      "en": "Their rate is in the fund’s regulations and key information document."
+    },
+    "related": ["frais-d-entree", "retrocession", "dic"],
+    "audiences": ["investor", "partner"],
+    "source": {
+      "title": "Règlement du FCPR 1vest Capital Europe 3",
+      "url": null,
+      "date": "2026-10-20"
+    },
+    "compliance": true
+  },
+  {
+    "slug": "retrocession",
+    "terms": {
+      "fr": "Rétrocession",
+      "en": "Retrocession"
+    },
+    "aliases": {
+      "fr": ["rétrocessions"],
+      "en": ["retrocessions", "trail commission"]
+    },
+    "short": {
+      "fr": "La part de la commission de gestion que la société de gestion reverse au distributeur. Ce peut être le cabinet de votre conseiller.",
+      "en": "The share of the management fee that the management company pays to the distributor, for example your adviser’s firm."
+    },
+    "long": null,
+    "related": ["frais-de-gestion"],
+    "audiences": ["investor", "partner"],
+    "source": {
+      "title": "Règlement du FCPR 1vest Capital Europe 3",
+      "url": null,
+      "date": "2026-10-20"
+    },
+    "compliance": true
+  },
+  {
+    "slug": "dic",
+    "terms": {
+      "fr": "Document d’informations clés",
+      "en": "Key information document"
+    },
+    "aliases": {
+      "fr": ["DIC"],
+      "en": ["KID"]
+    },
+    "short": {
+      "fr": "Un document de 3 pages au plus, au même format dans toute l’Union européenne. Il présente l’objectif, les risques et les coûts d’un placement.",
+      "en": "A document of no more than 3 pages, in the same format throughout the European Union. It sets out the objective, risks and costs of an investment."
+    },
+    "long": {
+      "fr": "Le producteur du placement le publie avant de le proposer aux particuliers. Il se lit avant de souscrire.",
+      "en": "The maker of the product publishes it before offering it to retail investors. It is read before subscribing."
+    },
+    "related": ["indicateur-de-risque", "duree-de-placement-recommandee", "frais-d-entree"],
+    "audiences": ["investor", "partner"],
+    "source": {
+      "title": "Règlement (UE) n° 1286/2014, articles 5 et 6",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32014R1286",
+      "date": "2014-11-26"
+    },
+    "compliance": true
+  },
+  {
+    "slug": "indicateur-de-risque",
+    "terms": {
+      "fr": "Indicateur de risque",
+      "en": "Summary Risk Indicator"
+    },
+    "aliases": {
+      "fr": ["ISR", "indicateur synthétique de risque"],
+      "en": ["SRI", "risk indicator"]
+    },
+    "short": {
+      "fr": "Une note de 1 à 7, donnée dans le DIC, qui compare le risque d’un produit à celui d’autres produits. 1 est la classe la plus basse, 7 la plus haute.",
+      "en": "A rating from 1 to 7, given in the key information document, that compares a product’s risk with others. 1 is the lowest class, 7 the highest."
+    },
+    "long": {
+      "fr": "La classe la plus basse ne signifie pas un placement sans risque.",
+      "en": "The lowest class does not mean a risk-free investment."
+    },
+    "related": ["dic"],
+    "audiences": ["investor", "partner"],
+    "source": {
+      "title": "Règlement délégué (UE) 2017/653, annexe II",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32017R0653",
+      "date": "2017-03-08"
+    },
+    "compliance": true
+  },
+  {
+    "slug": "fonds-evergreen",
+    "terms": {
+      "fr": "Fonds evergreen",
+      "en": "Evergreen fund"
+    },
+    "aliases": {
+      "fr": ["fonds perpétuel", "evergreen"],
+      "en": ["perpetual fund"]
+    },
+    "short": {
+      "fr": "Un fonds sans date de clôture fixée à l’avance, aussi appelé fonds perpétuel.",
+      "en": "A fund with no closing date set in advance, also called a perpetual fund."
+    },
+    "long": {
+      "fr": "Il ne vend pas ses participations à une date imposée par sa durée de vie. Il les vend quand le projet de chaque entreprise est réalisé.",
+      "en": "It does not sell its holdings at a date imposed by its lifetime. It sells them when each company’s plan has been carried out."
+    },
+    "related": ["fonds-ferme", "rachat"],
+    "audiences": ["investor", "partner"],
+    "source": null,
+    "compliance": false
+  },
+  {
+    "slug": "fonds-ferme",
+    "terms": {
+      "fr": "Fonds fermé",
+      "en": "Closed-end fund"
+    },
+    "aliases": {
+      "fr": ["fonds à durée de vie limitée"],
+      "en": ["fixed-life fund"]
+    },
+    "short": {
+      "fr": "Un fonds à durée de vie limitée, souvent 8 à 10 ans. On y souscrit pendant une période fixée, puis il investit, vend et rend l’argent.",
+      "en": "A fund with a limited life, often 8 to 10 years. You subscribe during a set period, then it invests, sells and returns the money."
+    },
+    "long": {
+      "fr": "À ne pas confondre avec « Souscription fermée », qui indique seulement qu’on ne peut plus souscrire.",
+      "en": "Not to be confused with “Subscription closed”, which only means you can no longer subscribe."
+    },
+    "related": ["fonds-evergreen", "duree-de-blocage", "distribution"],
+    "audiences": ["investor", "partner"],
+    "source": null,
+    "compliance": false
+  },
+  {
+    "slug": "duree-de-blocage",
+    "terms": {
+      "fr": "Durée de blocage",
+      "en": "Lock-up period"
+    },
+    "aliases": {
+      "fr": ["blocage des parts", "blocage"],
+      "en": ["lock-up"]
+    },
+    "short": {
+      "fr": "La période où vous ne pouvez pas demander le rachat de vos parts, sauf cas prévus par le règlement.",
+      "en": "The period during which you cannot request the redemption of your units, except in exceptional cases set by the regulations."
+    },
+    "long": {
+      "fr": "Dans certains fonds, elle dure toute la vie du fonds. L’argent revient alors par les distributions et à la liquidation.",
+      "en": "In some funds, it lasts for the whole life of the fund. The money then comes back through distributions and at the winding-up."
+    },
+    "related": ["rachat", "fonds-ferme", "duree-de-placement-recommandee"],
+    "audiences": ["investor", "partner"],
+    "source": {
+      "title": "Règlement du FCPR 1vest Direct Investments",
+      "url": null,
+      "date": "2024-03-25"
+    },
+    "compliance": true
+  },
+  {
+    "slug": "duree-de-placement-recommandee",
+    "terms": {
+      "fr": "Durée de placement recommandée",
+      "en": "Recommended holding period"
+    },
+    "aliases": {
+      "fr": ["horizon d’investissement"],
+      "en": ["investment horizon"]
+    },
+    "short": {
+      "fr": "La durée pendant laquelle il est recommandé de garder vos parts. Elle figure dans le règlement et le DIC du fonds.",
+      "en": "How long it is recommended to keep your units. It is stated in the fund’s regulations and key information document."
+    },
+    "long": {
+      "fr": "Pour 1vest Capital Europe 3, elle est de 8 ans.",
+      "en": "For 1vest Capital Europe 3, it is 8 years."
+    },
+    "related": ["duree-de-blocage", "dic"],
+    "audiences": ["investor", "partner"],
+    "source": {
+      "title": "Règlement du FCPR 1vest Capital Europe 3",
+      "url": null,
+      "date": "2026-10-20"
+    },
+    "compliance": true
+  },
+  {
+    "slug": "mandat-de-prelevement",
+    "terms": {
+      "fr": "Mandat de prélèvement",
+      "en": "Direct debit mandate"
+    },
+    "aliases": {
+      "fr": ["mandat SEPA"],
+      "en": ["SEPA mandate"]
+    },
+    "short": {
+      "fr": "L’autorisation que vous donnez pour qu’une somme soit prélevée sur votre compte, par exemple pour régler une souscription.",
+      "en": "The authorisation you give for an amount to be debited from your account, for example to pay for a subscription."
+    },
+    "long": null,
+    "related": [],
+    "audiences": ["investor", "partner"],
+    "source": {
+      "title": "Règlement (UE) n° 260/2012, article 2",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32012R0260",
+      "date": "2012-03-14"
+    },
+    "compliance": true
+  },
+  {
+    "slug": "beneficiaire-effectif",
+    "terms": {
+      "fr": "Bénéficiaire effectif",
+      "en": "Beneficial owner"
+    },
+    "aliases": {
+      "fr": ["BE", "bénéficiaires effectifs"],
+      "en": ["UBO", "ultimate beneficial owner"]
+    },
+    "short": {
+      "fr": "La ou les personnes physiques qui contrôlent en dernier lieu une société ou une autre entité, directement ou non.",
+      "en": "The natural person or persons who ultimately control a company or other entity, directly or indirectly."
+    },
+    "long": {
+      "fr": "C’est aussi la personne pour qui une opération est réalisée. La loi demande de l’identifier pour lutter contre le blanchiment.",
+      "en": "It is also the person on whose behalf a transaction is carried out. The law requires identifying them to fight money laundering."
+    },
+    "related": [],
+    "audiences": ["investor", "partner"],
+    "source": {
+      "title": "Code monétaire et financier, article L561-2-2",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033517537",
+      "date": "2016-12-03"
+    },
+    "compliance": true
+  },
+  {
+    "slug": "nominatif-pur",
+    "terms": {
+      "fr": "Nominatif pur",
+      "en": "Direct registered holding (nominatif pur)"
+    },
+    "aliases": {
+      "fr": ["au nominatif pur"],
+      "en": ["nominatif pur"]
+    },
+    "short": {
+      "fr": "Vos parts sont inscrites à votre nom dans le registre du fonds. Vous n’avez pas besoin d’un compte-titres en banque.",
+      "en": "Your units are recorded in your name in the fund’s register. You do not need a securities account at a bank."
+    },
+    "long": null,
+    "related": ["part"],
+    "audiences": ["investor", "partner"],
+    "source": {
+      "title": "Règlement du FCPR 1vest Capital Europe 3",
+      "url": null,
+      "date": "2026-10-20"
+    },
+    "compliance": true
+  },
+  {
+    "slug": "fcpr",
+    "terms": {
+      "fr": "FCPR",
+      "en": "FCPR"
+    },
+    "aliases": {
+      "fr": ["fonds commun de placement à risques"],
+      "en": ["venture capital mutual fund"]
+    },
+    "short": {
+      "fr": "Fonds commun de placement à risques : un fonds français investi pour au moins 50 % dans des sociétés non cotées.",
+      "en": "Fonds commun de placement à risques: a French fund that invests at least 50% in unlisted companies."
+    },
+    "long": {
+      "fr": "Il présente un risque de perte en capital. Ses parts sont peu liquides.",
+      "en": "It carries a risk of capital loss. Its units are hard to sell."
+    },
+    "related": ["eltif", "duree-de-blocage"],
+    "audiences": ["investor", "partner"],
+    "source": {
+      "title": "Code monétaire et financier, article L214-28",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049876856",
+      "date": "2024-07-05"
+    },
+    "compliance": true
+  },
+  {
+    "slug": "eltif",
+    "terms": {
+      "fr": "ELTIF",
+      "en": "ELTIF"
+    },
+    "aliases": {
+      "fr": ["fonds européen d’investissement de long terme"],
+      "en": ["European long-term investment fund"]
+    },
+    "short": {
+      "fr": "Fonds européen d’investissement de long terme : un fonds encadré par un règlement de l’Union européenne.",
+      "en": "European long-term investment fund: a fund governed by a European Union regulation."
+    },
+    "long": {
+      "fr": "Il investit sur la durée dans l’économie réelle, par exemple dans des entreprises non cotées.",
+      "en": "It invests over the long term in the real economy, for example in unlisted companies."
+    },
+    "related": ["fcpr", "duree-de-placement-recommandee"],
+    "audiences": ["investor", "partner"],
+    "source": {
+      "title": "Règlement (UE) 2015/760 modifié par le règlement (UE) 2023/606, article 1",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32023R0606",
+      "date": "2023-03-15"
+    },
+    "compliance": true
+  },
+  {
+    "slug": "adequation",
+    "terms": {
+      "fr": "Adéquation",
+      "en": "Suitability"
+    },
+    "aliases": {
+      "fr": [],
+      "en": ["suitability assessment"]
+    },
+    "short": {
+      "fr": "La vérification que le fonds convient au client : ses connaissances, son expérience, sa situation, ses objectifs et les pertes supportables. Le conseiller l’atteste avant la signature.",
+      "en": "The check that the fund suits the client: their knowledge, experience, situation, objectives and the losses they can bear. The adviser attests it before the signature."
+    },
+    "long": null,
+    "related": [],
+    "audiences": ["partner"],
+    "source": {
+      "title": "Règlement délégué (UE) 2017/565 de la Commission, article 54",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32017R0565",
+      "date": "2016-04-25"
+    },
+    "compliance": true
+  },
+  {
+    "slug": "convention-de-distribution",
+    "terms": {
+      "fr": "Convention de distribution",
+      "en": "Distribution agreement"
+    },
+    "aliases": {
+      "fr": [],
+      "en": []
+    },
+    "short": {
+      "fr": "Le contrat entre 1vest et le cabinet. Il fixe les fonds et les parts que le cabinet peut proposer, et ce qu’il perçoit pour chacun.",
+      "en": "The contract between 1vest and the firm. It sets the funds and classes the firm may offer, and what it receives for each."
+    },
+    "long": null,
+    "related": ["retrocession"],
+    "audiences": ["partner"],
+    "source": null,
+    "compliance": false
+  }
+]

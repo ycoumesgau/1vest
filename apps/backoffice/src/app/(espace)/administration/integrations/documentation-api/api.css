@@ -1,0 +1,21 @@
+/* BO-93 « Documentation de l'API » (D3 v152 `BO-93-api`): two filters of 320 px, four facts. */
+.bo-filters .iv-field.bo93a-filter {
+  flex-basis: 320px;
+}
+@media (min-width: 900px) {
+  .bo93a-facts {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+/* At 390 px (D3 v226 `BO-93-integrations-390` 2): the facts in a list, one route a line. */
+.bo93a-narrow {
+  display: none;
+}
+@media (max-width: 599px) {
+  .bo93a-wide {
+    display: none;
+  }
+  .bo93a-narrow {
+    display: block;
+  }
+}

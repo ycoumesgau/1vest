@@ -1,0 +1,28 @@
+{
+  "name": "@1vest/backoffice",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "cross-env NODE_ENV=production NODE_OPTIONS=--max-old-space-size=4096 next build",
+    "start": "next start",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@1vest/i18n": "workspace:*",
+    "@1vest/places": "workspace:*",
+    "@1vest/portal": "workspace:*",
+    "@1vest/ui": "workspace:*",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.4",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "cross-env": "10.1.0",
+    "typescript": "6.0.3"
+  }
+}

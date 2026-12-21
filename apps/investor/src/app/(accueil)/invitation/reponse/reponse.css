@@ -1,0 +1,9 @@
+/* INV-03 after the LP's answer (D1 v252 `InvitationEtats`): « contenu centré sur 560 px ». */
+.inv-invite-ended.inv-lp-answered {
+  flex-basis: 560px;
+}
+
+/* A name is held on one line, as the frames write it; a long one still wraps rather than overflow. */
+.inv-lp-answered :is(h1, p) {
+  overflow-wrap: anywhere;
+}

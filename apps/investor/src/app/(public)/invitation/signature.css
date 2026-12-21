@@ -1,0 +1,9 @@
+/* INV-03 for the legal representative invited with the tax form (D1 (suite) v51 4 a). */
+
+/* « Ce que vous allez faire »: three numbered steps. */
+.inv-sig-steps {
+  margin: 0;
+  padding-inline-start: 20px;
+  display: grid;
+  gap: 8px;
+}

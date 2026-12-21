@@ -1,0 +1,1 @@
+ALTER TABLE "app"."holder" ADD COLUMN "signature_rule_people" uuid[];

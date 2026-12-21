@@ -1,0 +1,3 @@
+ALTER TABLE "app"."holder" ADD COLUMN "signature_rule_document_id" uuid;--> statement-breakpoint
+ALTER TABLE "app"."holder" ADD COLUMN "signature_rule_reference" text;--> statement-breakpoint
+ALTER TABLE "app"."holder" ADD CONSTRAINT "holder_signature_rule_document_id_document_id_fk" FOREIGN KEY ("signature_rule_document_id") REFERENCES "app"."document"("id") ON DELETE set null ON UPDATE no action;

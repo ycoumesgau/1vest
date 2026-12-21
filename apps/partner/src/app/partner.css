@@ -1,0 +1,942 @@
+/* The partner screens' layout (issue #136), from the D2 canvas: the page's blocks 24 px apart,
+   the head's title and its switch on one line, two columns that fold under 900 px. */
+.par-page {
+  container-type: inline-size;
+  gap: 24px;
+}
+/* PAR-30 draws its blocks 20 px apart. */
+@media (min-width: 840px) {
+  .par-page--subs {
+    gap: 20px;
+  }
+}
+/* PAR-21 from 840 px: the tabs' first label on the content's edge, its underline 16 px before
+   it and ending on the content's end. Under 840 px the row keeps D0's, on the content. */
+@media (min-width: 840px) {
+  .par-page > .iv-apptabs--nav {
+    margin-inline-start: -16px;
+    width: calc(100% + 16px);
+  }
+}
+.par-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+}
+/* D2 v209 PAR-20: « 16 clients, en 14 foyers » and its InfoTip (D0 v157), on one line. */
+/* D2 v210 PAR-10: the (i) follows the card's title and takes its colour (D0 v158). */
+.par-titled {
+  display: flex;
+  align-items: center;
+}
+.par-titled .iv-infotip .iv-infotip__btn,
+.par-titled .iv-infotip .iv-infotip__btn:hover,
+.par-titled .iv-infotip .iv-infotip__btn[aria-expanded="true"] {
+  color: inherit;
+}
+/* On the ink card, the ring of the inverse surface: D0's blue ring is 1.84:1 on ink. */
+.iv-summary .par-titled .iv-infotip .iv-infotip__btn:focus-visible {
+  outline-color: var(--focus-ring-inverse);
+}
+.par-head__text {
+  gap: 4px;
+  width: auto;
+}
+/*
+ * The head under the shell's title from 840 px (issue #184), as D2 draws it. Where the title is
+ * the section's name (PAR-10, PAR-30), the page's first head climbs back the body's 24 px to sit
+ * 4 px under it, and its actions climb beside the title, at the bottom of the line: they give up
+ * 32 px, the title's 28 and the gap, and the head stays on one line. Where the title is data
+ * (PAR-21, PAR-33, `par-head--own`), D2 puts it in one wrapping row with the actions: the head
+ * draws the title itself (`par-head__title`, hidden from assistive technology) and the shell's
+ * `h1` stays for them, visually hidden, so a long name wraps instead of running under the
+ * actions. Under 840 px, D0's shell and spacing stay.
+ */
+.par-head__title {
+  display: none;
+}
+@media (min-width: 840px) {
+  /* Only where the head has the room: a narrow column, or text enlarged, wraps it unclimbed. */
+  @container (min-width: 45em) {
+    .iv-webshell--bar:not(.iv-webshell--drawer)
+      .iv-webshell__body
+      > .par-page
+      > .par-head:first-child:not(.par-head--own) {
+      flex-wrap: nowrap;
+      margin-top: -20px;
+    }
+    .iv-webshell--bar:not(.iv-webshell--drawer)
+      .iv-webshell__body
+      > .par-page
+      > .par-head:first-child:not(.par-head--own)
+      > :not(:first-child) {
+      flex: none;
+      margin-top: -32px;
+    }
+  }
+  .iv-webshell--bar:not(.iv-webshell--drawer) .par-page > .par-head--own:first-child {
+    align-items: flex-start;
+  }
+  .iv-webshell--bar:not(.iv-webshell--drawer)
+    .par-page
+    > .par-head--own:first-child
+    .par-head__title {
+    display: block;
+    margin: 0;
+  }
+  /* PAR-33 draws its title and lines 6 px apart. */
+  .iv-webshell--bar:not(.iv-webshell--drawer) .par-head--loose .par-head__text {
+    gap: 6px;
+  }
+  .iv-webshell--bar:not(.iv-webshell--drawer)
+    .iv-webshell__main:has(.iv-webshell__body > .par-page > .par-head--own:first-child)
+    .iv-webshell__titles
+    > h1 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+.par-grid2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+.par-assets {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: 32px;
+  align-items: start;
+}
+.par-assets .iv-summary {
+  margin: 0;
+}
+@media (max-width: 899.98px) {
+  .par-grid2,
+  .par-assets {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.par-assets .iv-chart {
+  box-shadow: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+.par-client__who {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.par-client__file,
+.par-client__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+/* D2 v197 PAR-avant-clic 13 (#897): after the signature, the cancellation goes through 1vest. */
+.par-track__cancel {
+  margin: 4px 0 0;
+}
+/* D2 v197 PAR-avant-clic 2 a (#897): why « Aider à mettre à jour » is not offered. */
+.par-client__note {
+  display: flex;
+  gap: 6px;
+  align-items: flex-start;
+  margin: 0;
+}
+.par-more {
+  position: relative;
+}
+.par-more__menu {
+  position: absolute;
+  inset-inline-end: 0;
+  top: calc(100% + 4px);
+  z-index: 20;
+  min-width: 220px;
+}
+/* Under the title on a narrow screen, « ⋮ » starts its own line at the left: the menu opens
+   from its left edge, inside the screen. */
+@media (max-width: 839.98px) {
+  .par-more__menu {
+    inset-inline-end: auto;
+    inset-inline-start: 0;
+  }
+}
+.par-cols {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  gap: 24px;
+  align-items: start;
+}
+.par-cols__main,
+.par-cols__side {
+  gap: 24px;
+}
+@media (max-width: 1099.98px) {
+  .par-cols {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.par-journey {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+}
+/* D2 `Parcours` (as INV-50 to INV-55): the step runs the page's width and fills its height, so
+   the card keeps one size from step to step and never sits small at the top (owner, 15/12). */
+.par-journey__main {
+  flex: 1;
+  width: 100%;
+  padding: 24px 32px 40px;
+  gap: 24px;
+}
+.par-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 32px;
+}
+.par-banner__who,
+.par-banner__name {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+/* At 320 px the client's name and its badge go to two lines rather than past the page (RGAA 10.11). */
+.par-banner__who,
+.par-banner__name {
+  flex-wrap: wrap;
+  min-width: 0;
+}
+.par-banner__facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 32px;
+  margin: 0;
+}
+.par-banner__facts dd {
+  margin: 0;
+}
+.par-journey__main > form:has(> .iv-journey),
+.par-journey__main > .iv-journey,
+.par-journey__main > form > .iv-journey {
+  flex-grow: 1;
+}
+.par-journey__main > form:has(> .iv-journey) {
+  display: flex;
+  flex-direction: column;
+}
+@media (max-width: 599.98px) {
+  .par-journey__main {
+    padding: 16px 16px 40px;
+  }
+}
+/* D2 v202 PAR-dossier-refuse 1 c (#1057): why a client asked for by URL is not chosen. */
+.par-start__refused {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.par-form {
+  gap: 20px;
+}
+.par-fieldgrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 24px;
+}
+.par-fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+.par-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 32px;
+}
+.par-sticky {
+  position: sticky;
+  top: 16px;
+}
+@media (max-width: 599.98px) {
+  .par-fieldgrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 1099.98px) {
+  .par-sticky {
+    position: static;
+  }
+}
+/* A StatusTimeline inside a section box (PAR-21 « Derniers événements », PAR-33 « Avancement »):
+   the canvas puts its list straight in the box, without the timeline's own card. */
+.par-bare > .iv-box {
+  border: 0;
+  padding: 0;
+  box-shadow: none;
+  background: none;
+}
+/* PAR-33: each request's thread under the list of requests, the reply under its thread. */
+/* PAR-62's list of the year's spot-check requests, under its banner's words (D2 v198 17). */
+.par-spot__list {
+  margin-top: 12px;
+}
+/* A spot-check request closed with no answer: the shorter day line at 390 px (D2 v198 16). */
+.par-spot__narrow {
+  display: none;
+}
+@media (max-width: 599.98px) {
+  .par-spot__wide {
+    display: none;
+  }
+  .par-spot__narrow {
+    display: inline;
+  }
+}
+.par-thread {
+  gap: 16px;
+  margin-top: 16px;
+  scroll-margin-top: 96px;
+}
+.par-answer {
+  gap: 12px;
+}
+/* A column with nothing of its own: its boxes join the grid around it. */
+.par-none {
+  display: contents;
+}
+/* PAR-30: the view and the scope on the left, the two switches on the right. */
+.par-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+}
+.par-tools__group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+}
+/* The board scrolls sideways; positioned, so that its screen-reader texts stay inside it
+   (D2 v115, note 9: unpositioned, they widened the page). */
+.par-board {
+  position: relative;
+  min-width: 0;
+}
+.par-board .iv-board {
+  position: relative;
+}
+.par-tools .iv-switch {
+  width: auto;
+  max-width: none;
+  gap: 12px;
+}
+
+/* PAR-20: the search and four filters on one grid, the active filters, the foot of the list. */
+.par-filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 16px;
+  align-items: end;
+}
+.par-filters .iv-field {
+  max-width: none;
+}
+.par-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.par-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+/* PAR-10 state 2: the title line 20 px above three rows 12 px apart. */
+.par-loading {
+  gap: 12px;
+}
+.par-loading > .iv-skeleton:first-child {
+  margin-bottom: 8px;
+}
+
+/* PAR-31 state 6: the illustrated head and the rows of what is left, 20 px apart. */
+.par-saved {
+  gap: 20px;
+}
+
+/* The change the client asked (INV-52, D2 v116 PAR-32 state 5, PAR-33 state 8): the thread
+   takes the column's width; its message as they wrote it. */
+.par-change {
+  gap: 8px;
+}
+/* At the head of the attestation, the thread stands apart from the step's lead (PAR-32 state 5). */
+.iv-journey .par-change {
+  margin-bottom: 16px;
+}
+.par-change .iv-thread {
+  max-width: none;
+}
+.par-change .iv-msg__body {
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.par-change__act {
+  gap: 8px;
+  align-items: flex-start;
+}
+
+/* PAR-20-relation (D2 v123): each help under its value; the message takes the box's width. */
+.par-relation .iv-kv dd small {
+  display: block;
+}
+.par-relation .iv-field,
+.par-relation .iv-input--dictate {
+  max-width: none;
+  width: 100%;
+}
+.par-relation textarea {
+  min-height: 214px;
+}
+
+/* PAR-24 step 1 (D2 v119): « Rencontre avec le client », its date narrow; the note full width. */
+.par-file__met {
+  gap: 12px;
+}
+.par-file__met-date {
+  max-width: 240px;
+}
+.par-file__note,
+.par-file__note .iv-input--dictate {
+  max-width: none;
+  width: 100%;
+}
+
+/* D2 PAR-33-remplir: « Ce que … remplit seul », a group per line, « Réservé au client » beside it. */
+.par-alone {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.par-alone li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 0;
+  border-top: 1px solid var(--border);
+}
+/* D2 PAR-33-remplir: the step's blocks, 24 px apart, no wider than the board draws them. */
+.par-fill {
+  gap: 24px;
+  max-width: 824px;
+}
+.par-fill .iv-textarea,
+.par-fill .iv-fieldset {
+  max-width: none;
+}
+/* The seven origins in two columns from 600 px, as D2 draws them. */
+@media (min-width: 600px) {
+  .par-fill .par-sources {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 24px;
+  }
+}
+/* A client's own subscriptions shown to the firm (D2 v133): the tab « Souscriptions » holds two
+   boxes; at 390 px a line's badge goes under its text. */
+.par-client__subs {
+  gap: 24px;
+}
+.iv-box .par-client__subs-note {
+  margin: 12px 0 0;
+}
+@media (max-width: 599.98px) {
+  .par-badgeline .iv-listitem {
+    flex-wrap: wrap;
+  }
+  .par-badgeline .iv-listitem__trail {
+    flex-basis: 100%;
+    padding-inline-start: 52px;
+  }
+}
+
+/* D2 PAR-33-papier (#243): « Déposer un bulletin signé sur papier ». */
+.par-paper__part {
+  gap: 12px;
+}
+.par-paper__head {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+}
+.par-paper__ok {
+  color: var(--status-success);
+}
+.par-paper__ko {
+  color: var(--status-error);
+}
+.par-compare {
+  grid-column: 2 / -1;
+}
+.par-compare .iv-compare {
+  margin: 4px 0 0;
+}
+.par-photos__count {
+  gap: 4px;
+}
+.par-photos__n {
+  font-weight: 600;
+  margin: 0;
+}
+.par-photos__list {
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.par-photos__actions {
+  gap: 8px;
+}
+
+/* D2 PAR-41 « Fiche fonds »: the head's lines no wider than 680 px, two blocks side by side
+   that stack under 1200 px, the key figures in four columns, the sales kit in two. */
+.par-fund__head {
+  max-width: 680px;
+  gap: 8px;
+}
+.par-fund__badges {
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.par-fund__two {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+.par-fund__side {
+  gap: 24px;
+}
+/* A row with one block (no curve, no client) gives it the full width; the risk indicator and
+   the documents then stand side by side. */
+.par-fund__two > :only-child {
+  grid-column: 1 / -1;
+}
+@media (min-width: 1200px) {
+  .par-fund__two > .par-fund__side:only-child {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+  }
+}
+/* D2 v138, a fund closed to subscription: the sentence, the firm's lines, the link; the clients'
+   table on the page's surface, its note under it. */
+.iv-box > p.par-fund__ended {
+  margin: 0 0 16px;
+}
+.par-fund__see {
+  display: inline-block;
+  margin-top: 16px;
+}
+.par-fund__clients {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border-radius: var(--radius-8);
+  box-shadow: var(--elevation-1);
+  scroll-margin-top: 24px;
+}
+.par-fund__clients > .iv-datatable-wrap {
+  box-shadow: none;
+  border-radius: 0;
+}
+.par-fund__clients-note {
+  margin: 0;
+  padding: 12px 16px 16px;
+}
+/* The video keeps its 16:9 at the top of its cell; the terms beside it may run taller. */
+/* D2 v52: the video and the terms share one height (they stack below 1200 px): the stage fills it. */
+.par-fund__video {
+  max-width: none;
+}
+@media (min-width: 1200px) {
+  .par-fund__video {
+    display: flex;
+  }
+  .par-fund__video .iv-videoblock__stage {
+    flex: 1;
+    min-height: 100%;
+  }
+}
+.par-fund__terms dd {
+  white-space: pre-line;
+}
+.par-fund__chart .iv-chart {
+  box-shadow: none;
+  border: 0;
+  padding: 0;
+}
+.par-fund__facts .iv-facts {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.par-fund__facts .iv-note {
+  margin-top: 16px;
+}
+.par-fund__kit {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.par-fund__tax {
+  margin: 12px 0 0;
+}
+.par-fund__risks {
+  gap: 8px;
+}
+@media (max-width: 1199.98px) {
+  .par-fund__two,
+  .par-fund__kit {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 899.98px) {
+  .par-fund__facts .iv-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 599.98px) {
+  .par-fund__facts .iv-facts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* D2 PAR-40 « Fonds » (v137): the view, the type and the search on one line, the cards in two
+   columns of 420 px at least, the closed funds' box. */
+.par-funds__tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px 16px;
+}
+.par-funds__gap {
+  flex: 1;
+}
+.par-funds__type {
+  width: 200px;
+}
+.par-funds__search {
+  width: 240px;
+}
+.par-funds__find {
+  gap: 8px;
+  align-items: flex-end;
+}
+.par-funds__list {
+  gap: 12px;
+}
+.par-funds__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(420px, 100%), 1fr));
+  gap: 16px;
+}
+.par-funds__grid .iv-fund {
+  max-width: none;
+}
+.par-funds__action {
+  margin-inline-start: auto;
+}
+.par-funds__risk {
+  max-width: 880px;
+}
+.par-funds__more {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+}
+.par-funds__more-text {
+  flex: 1 1 360px;
+}
+.par-funds__rest {
+  align-self: flex-start;
+}
+.par-funds__nohit {
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+@media (max-width: 599.98px) {
+  .par-funds__find,
+  .par-funds__tools .iv-segmented {
+    width: 100%;
+  }
+  .par-funds__tools .iv-segmented button {
+    flex: 1;
+  }
+  .par-funds__search {
+    flex: 1;
+    width: auto;
+  }
+  .par-funds__gap,
+  .par-funds__lead,
+  .par-funds__more--open {
+    display: none;
+  }
+  /* PAR-40 · États 4 and 5: the counter alone under the controls; the heading stays for readers. */
+  .par-funds__heading {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
+/* D2 v139, PAR-41 on a fund in liquidation: the unit's value leads the liquidation's lines on a
+   phone only (state 3), where the key figures leave and a sentence stands for the empty firm
+   block. */
+.par-liq__phone,
+.par-liq__none {
+  display: none;
+}
+.par-liq__note .iv-note {
+  margin-top: 16px;
+}
+@media (max-width: 599.98px) {
+  .par-liq__wide,
+  .par-liq__form,
+  .par-liq__facts,
+  .par-liq__docs,
+  .par-liq__firm {
+    display: none;
+  }
+  .par-liq__phone,
+  .par-liq__none {
+    display: grid;
+  }
+  .par-liq__none {
+    display: block;
+    margin: 0;
+  }
+}
+
+/* « Corriger l'attestation » (D2 v148 `PAR-62-suite` state 4): the sentence, the reason and its
+   help stack, 20 px above the actions. */
+.par-correct {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 8px 0 20px;
+}
+/* PAR-80-aide (D2): the lead under the shell's title, the lexicon's box, the phone's order. */
+.par-help {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.par-help__lead,
+.par-help__flush,
+.par-help__often {
+  margin: 0;
+}
+.par-help__often {
+  margin-top: 4px;
+}
+.par-help__lexicon,
+.par-help__wide {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.par-help__narrow {
+  display: none;
+}
+/* Buttons drawn as list rows: no face of the browser's own, which dark mode left light. */
+.par-help__wide .iv-listitem,
+.par-help__narrow .iv-listitem {
+  width: 100%;
+  border: 0;
+  background: none;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+@media (max-width: 599px) {
+  /* D2 PAR-80-aide-etats 9: the contact, the lexicon's row, then the form, with no attachment. */
+  .par-help .iv-pagecols__side {
+    order: -1;
+  }
+  .par-help__wide {
+    display: none;
+  }
+  .par-help__narrow {
+    display: block;
+  }
+  .par-help .iv-portal-contact__attach {
+    display: none;
+  }
+  .par-help .iv-radiocards--row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* D2 v214 `PAR-messages-client` state 1 (#1258): the client's messages, the one open, « Répondre à ». */
+.par-msgs {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+.par-msgs__list {
+  padding: 8px 0;
+}
+.par-msgs__line {
+  display: block;
+}
+.par-msgs__dot {
+  position: static;
+}
+.par-msgs__text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.par-msgs .iv-thread {
+  max-width: none;
+}
+.par-msgs .iv-msg {
+  max-width: none;
+}
+.par-msgs__foot {
+  display: flex;
+  gap: 8px;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.par-msgs__foot p {
+  margin: 0;
+  max-width: 46ch;
+}
+.par-msgs__details {
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: 2px;
+  margin: 0;
+}
+.par-msgs__details dd {
+  overflow-wrap: anywhere;
+}
+.par-msgs__details dt + dd + dt {
+  margin-top: 8px;
+}
+.par-msgs__buttons {
+  gap: 8px;
+  margin-top: 16px;
+  align-items: stretch;
+}
+.par-msgs__note {
+  margin: 12px 0 0;
+}
+.par-msgs__narrow,
+.par-msgs__reach {
+  display: none;
+}
+.par-msgs__mark {
+  display: inline;
+}
+@media (min-width: 1200px) {
+  .par-msgs {
+    grid-template-columns: 340px minmax(0, 1fr) 300px;
+  }
+}
+@media (min-width: 600px) and (max-width: 1199px) {
+  .par-msgs {
+    grid-template-columns: 300px minmax(0, 1fr);
+  }
+  .par-msgs__reply {
+    grid-column: 2;
+  }
+}
+@media (max-width: 599px) {
+  /* States 9 and 9 b: the list alone until a line is opened, then the message takes the screen,
+     « Appeler » and « E-mail » under its text. */
+  .par-msgs--open .par-msgs__list,
+  .par-msgs:not(.par-msgs--open) .par-msgs__open,
+  .par-msgs__reply,
+  .par-msgs__wide {
+    display: none;
+  }
+  .par-msgs__narrow {
+    display: inline;
+  }
+  .par-msgs__reach {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .par-msgs .par-msgs__back {
+    display: inline-block;
+    margin-bottom: 12px;
+  }
+}
+/* D2 v214 6 b: PAR-20's « non lu » dot beside the client's name. */
+.par-clients__dot {
+  position: static;
+  display: inline-block;
+  margin-inline-start: 8px;
+  vertical-align: middle;
+}
+
+/* D2 v217 `PAR-messages-entite` (#1307): « Messages de [société] », opened on the page that
+   holds the company's line in « Souscripteurs ». */
+.par-em {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.par-em__links {
+  margin: 0;
+}
+.par-em .iv-thread,
+.par-em .iv-msg {
+  max-width: none;
+}
+.par-em__keep {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+.par-em__reach {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.par-em__dot {
+  position: static;
+  display: inline-block;
+  vertical-align: middle;
+  margin-inline-start: 4px;
+}

@@ -1,0 +1,27 @@
+/* An access that ended (D1 v257 `GroupeSansEntite`): one column, 560 px, centred, its top 64 px
+   under the head and 32 px from the window's edges, with the journey's `main` (24 px, 32 px,
+   40 px); on a phone, where that `main` has none, 16 px from the screen's edges. */
+.inv-ended {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 40px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.inv-ended__actions {
+  gap: 8px 16px;
+  justify-content: center;
+}
+.inv-ended__kept {
+  margin: 0;
+  text-align: center;
+}
+@media (max-width: 599px) {
+  .inv-ended {
+    max-width: none;
+    padding: 32px 16px 40px;
+  }
+}

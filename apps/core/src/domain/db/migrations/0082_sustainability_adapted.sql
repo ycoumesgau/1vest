@@ -1,0 +1,1 @@
+ALTER TABLE "app"."suitability" ADD COLUMN "sustainability_adapted_at" timestamp with time zone;

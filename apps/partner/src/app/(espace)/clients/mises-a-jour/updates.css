@@ -1,0 +1,146 @@
+/* PAR-26 « Mises à jour à obtenir » (D2 v173 `PAR-26`, `PAR-26-suite` state 7): the table's
+   widths and its actions stacked in their column; each row on two lines, the actions under, when
+   the page is narrower than the frame's 1440 px with the menu (the frame's 1200 px is the window
+   without it); under 600 px one card per client and the filter as the kit Select. */
+.par-updates {
+  gap: 24px;
+}
+.par-updates__filter,
+.par-updates__scope {
+  align-self: flex-start;
+}
+.par-updates__select,
+.par-updates__cards,
+.par-updates__lead--short {
+  display: none;
+}
+.par-updates__client {
+  gap: 6px;
+  align-items: flex-start;
+}
+.par-updates__table th:nth-child(4) {
+  min-width: 160px;
+}
+.par-updates__table th:last-child {
+  width: 248px;
+}
+.par-updates__actions {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+}
+.par-updates__actions > .iv-button {
+  justify-content: center;
+  white-space: nowrap;
+}
+.par-updates__held,
+.par-updates__phone {
+  display: block;
+  margin-top: 4px;
+}
+.par-updates__call {
+  gap: 16px;
+}
+@media (max-width: 1439.98px) {
+  .par-updates__table .iv-age {
+    white-space: normal;
+  }
+  .par-updates__table,
+  .par-updates__table thead,
+  .par-updates__table tbody {
+    display: block;
+  }
+  .par-updates__table tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 0.6fr) minmax(0, 1fr);
+    border-bottom: 1px solid var(--border);
+  }
+  .par-updates__table thead tr {
+    border-bottom: 1px solid var(--border-strong);
+  }
+  .par-updates__table tbody tr:last-child {
+    border-bottom: 0;
+  }
+  .par-updates__table th,
+  .par-updates__table td {
+    border-bottom: 0;
+  }
+  .par-updates__table thead th:last-child {
+    display: none;
+  }
+  .par-updates__table td:last-child {
+    grid-column: 1 / -1;
+    padding-top: 0;
+  }
+  .par-updates__actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+}
+@media (max-width: 599.98px) {
+  .par-updates {
+    gap: 12px;
+  }
+  .par-updates .iv-datatable-wrap,
+  .par-updates__segmented,
+  .par-updates__lead {
+    display: none;
+  }
+  .par-updates__select,
+  .par-updates__lead--short {
+    display: block;
+  }
+  .par-updates__filter {
+    align-self: stretch;
+  }
+  .par-updates__cards {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .par-updates__card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 14px 16px;
+  }
+  .par-updates__client {
+    gap: 4px;
+  }
+  .par-updates__kv {
+    grid-template-columns: 112px minmax(0, 1fr);
+    row-gap: 4px;
+    margin: 0;
+  }
+  .par-updates__card .par-updates__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .par-updates__card .par-updates__actions > .iv-button {
+    white-space: normal;
+  }
+}
+
+/* « Erreurs signalées … » (D2 v219 7 b, v220 2): at 390 px the chip under the title, no button. */
+.par-cr-line__narrow {
+  display: none;
+}
+.par-cr-line__wide {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+@media (max-width: 600px) {
+  .par-cr-line__narrow {
+    display: block;
+    margin-bottom: 4px;
+  }
+  .par-cr-line__wide {
+    display: none;
+  }
+}

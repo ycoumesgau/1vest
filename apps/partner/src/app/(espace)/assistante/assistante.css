@@ -1,0 +1,58 @@
+/* PAR-70 (D2 v156 `PAR-70`, `PAR-70-conversations`): the intro, then the chat (420 px) and, beside
+   it, the generated view and « Vos conversations », the limits under them; under 840 px the chat
+   alone (D0 v103: the views in its thread, the list in a sheet). */
+.asst-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.asst-intro {
+  max-width: 720px;
+  margin: 0;
+}
+.asst-cols {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+@media (min-width: 840px) {
+  .asst-cols {
+    grid-template-columns: 420px minmax(0, 1fr);
+  }
+}
+.asst-chat,
+.asst-side {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.asst-side {
+  gap: 24px;
+}
+.asst-chat > .iv-chat {
+  height: 740px;
+}
+/* On a phone (the shell's drawer, under 840 px; #545): one scroller, the page, as INV-90's phone
+   (D1 `MAssistant`, #548). The conversation grows with its messages, its field after them; its log
+   scrolls nothing of its own (measured in Chromium at 390 px: a 419 px log scrolled inside the
+   scrolling page, the pattern the investor's history froze in on iOS, #483). A short one fills the
+   window under the shell's sticky bar (64 px) once scrolled to. `ChatFollow` keeps the end in view
+   while the person is there. */
+@media (max-width: 839.98px) {
+  .asst-chat > .iv-chat {
+    height: auto;
+    min-height: calc(100dvh - 64px);
+  }
+  .asst-chat .iv-chat__log {
+    flex: 1 0 auto;
+    overflow: visible;
+  }
+}
+.asst-limits {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin: 0;
+}

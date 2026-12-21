@@ -1,0 +1,46 @@
+/*
+ * DemoMailButton (D0 v164, `css-99-version164.css.txt`): the demonstration mailbox in the top
+ * bar, just before the bell; its name below it on hover and keyboard focus, never on a touch
+ * screen. Under 600 px the bar's end buttons touch, 44 px targets kept.
+ */
+.iv-mailbtn {
+  position: relative;
+  display: inline-flex;
+}
+.iv-mailbtn .iv-mailbtn__btn {
+  position: relative;
+}
+.iv-mailbtn .iv-mailbtn__tip {
+  position: absolute;
+  top: calc(100% + 6px);
+  inset-inline-end: 0;
+  z-index: 20;
+  padding: 4px 8px;
+  border-radius: var(--radius-4);
+  background: var(--surface-inverse);
+  color: var(--text-on-inverse);
+  font: 500 0.75rem / 1.333 var(--font-text);
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--duration-100) var(--easing-standard);
+}
+.iv-mailbtn:hover .iv-mailbtn__tip,
+.iv-mailbtn:focus-within .iv-mailbtn__tip,
+.iv-mailbtn.is-tip .iv-mailbtn__tip {
+  opacity: 1;
+}
+@media (hover: none) {
+  .iv-mailbtn .iv-mailbtn__tip {
+    display: none;
+  }
+}
+@media (max-width: 599px) {
+  .iv-webshell__bar .iv-webshell__end {
+    gap: 0;
+  }
+}
+.iv-compact .iv-webshell__bar .iv-webshell__end,
+.iv-m390 .iv-webshell__bar .iv-webshell__end {
+  gap: 0;
+}

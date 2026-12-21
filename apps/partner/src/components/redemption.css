@@ -1,0 +1,65 @@
+/* PAR-21 « Préparer un rachat » and the request on the « Synthèse » (D2 v153 `PAR-21-rachat`). */
+.par-rach-box {
+  gap: 20px;
+}
+.par-rach-side {
+  gap: 12px;
+}
+/* Two cards side by side, the fields of « Une partie » under both (the frame's own grid). */
+.par-rach-cards.iv-radiocards--row {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.par-rach-cards.iv-radiocards--row > .iv-radiocards__more {
+  grid-column: 1 / -1;
+}
+.par-rach-unit {
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.par-rach-field .iv-input {
+  max-width: 280px;
+}
+.par-rach-est {
+  gap: 4px;
+}
+.par-rach-row {
+  gap: 8px 12px;
+}
+.par-rach-after {
+  margin-top: 12px;
+}
+/* D2 v166 8: the draft's « Reprendre » and « Retirer le brouillon », and a refused withdrawal. */
+.par-rach-draft-actions {
+  gap: 8px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+.par-rach-refused {
+  margin: 8px 0 0;
+}
+@media (max-width: 599.98px) {
+  .par-rach-cards.iv-radiocards--row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+/* PAR-25: the column of « Préparer un rachat » has no visible header (D2 v153, `iv-sr`). */
+.par-pos-redeem thead th:last-child {
+  font-size: 0;
+}
+
+/* An ended request's panel (D2 v182 `PAR-21-rachat-fin`): its badge, the notice's figures, the
+   footnote, then « Voir l'avis d'opéré » and « Préparer un rachat » 8 px apart, 12 px below. */
+/* Two classes: the kit's reset of a paragraph (`.iv-app :is(p)`) weighs one class and a tag. */
+.par-rf .par-rf__badge {
+  margin: 0 0 12px;
+}
+.par-rf .par-rf__note,
+.par-rf .par-rf__actions {
+  margin: 12px 0 0;
+}
+.par-rf .par-rf__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}

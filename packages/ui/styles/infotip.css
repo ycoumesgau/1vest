@@ -1,0 +1,90 @@
+/* D0 v157 (15/12/2026): InfoTip, a small information button (i) beside a figure; copied as published, without its specimens' layout classes. */
+.iv-infotip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  margin-inline-start: 4px;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.iv-infotip .iv-infotip__btn {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+.iv-infotip .iv-infotip__btn .iv-i {
+  width: 16px;
+  height: 16px;
+}
+.iv-infotip .iv-infotip__btn::before {
+  content: "";
+  position: absolute;
+  inset: -10px;
+}
+.iv-infotip .iv-infotip__btn:hover,
+.iv-infotip.is-hover .iv-infotip__btn {
+  color: var(--text);
+}
+.iv-infotip .iv-infotip__btn[aria-expanded="true"] {
+  color: var(--text);
+  background: var(--state-selected);
+}
+.iv-infotip .iv-infotip__btn:focus-visible,
+.iv-infotip.is-focus .iv-infotip__btn {
+  outline: var(--focus-width) solid var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+.iv-infotip .iv-infotip__bubble {
+  position: absolute;
+  top: calc(100% + 8px);
+  inset-inline-start: calc(-8px - var(--iv-infotip-shift, 0px));
+  z-index: 30;
+  box-sizing: border-box;
+  width: max-content;
+  max-width: min(280px, calc(100vw - 32px));
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-8);
+  background: var(--surface-raised);
+  box-shadow: var(--elevation-2);
+  color: var(--text);
+  font: 400 0.875rem / 1.43 var(--font-text);
+  text-align: start;
+  white-space: normal;
+}
+.iv-infotip .iv-infotip__bubble[hidden] {
+  display: none;
+}
+.iv-infotip .iv-infotip__bubble::before {
+  content: "";
+  position: absolute;
+  top: -6px;
+  inset-inline-start: calc(15px + var(--iv-infotip-shift, 0px));
+  width: 10px;
+  height: 10px;
+  border-top: 1px solid var(--border);
+  border-left: 1px solid var(--border);
+  background: var(--surface-raised);
+  transform: rotate(45deg);
+}
+.iv-infotip.iv-infotip--end .iv-infotip__bubble {
+  inset-inline-start: auto;
+  inset-inline-end: -8px;
+}
+.iv-infotip.iv-infotip--end .iv-infotip__bubble::before {
+  inset-inline-start: auto;
+  inset-inline-end: 15px;
+}
+.iv-compact .iv-infotip .iv-infotip__bubble {
+  max-width: min(280px, calc(100vw - 32px));
+}

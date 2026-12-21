@@ -1,0 +1,118 @@
+/* BO-10 « Profil », « Sécurité et préférences », « Notifications » (D3 v238, #1244). */
+.bo-acc-cols {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 24px;
+  align-items: start;
+}
+.bo-acc-who {
+  gap: 16px;
+  margin-bottom: 16px;
+}
+.bo-acc-block {
+  display: block;
+}
+.bo-acc-can ul {
+  margin: 0;
+  padding-inline-start: 20px;
+}
+.bo-acc-can + .bo-acc-can {
+  margin-top: 12px;
+}
+.bo-acc-can h3 {
+  margin: 0 0 4px;
+}
+.bo-acc-server {
+  margin: 12px 0 0;
+}
+.bo-acc-lead {
+  margin: 0 0 12px;
+}
+.bo-acc-after {
+  margin: 12px 0 0;
+}
+.bo-acc-table td:not(:first-child),
+.bo-acc-table th:not(:first-child) {
+  width: 140px;
+  text-align: center;
+}
+.bo-acc-table .iv-check {
+  justify-content: center;
+}
+.bo-acc-stack {
+  display: none;
+}
+.bo-acc-set {
+  border: 0;
+  margin: 0;
+  padding: 12px 0;
+  border-top: 1px solid var(--border);
+}
+.bo-acc-set legend {
+  padding: 0;
+}
+.bo-acc-pair {
+  display: flex;
+  gap: 16px;
+  margin-top: 8px;
+}
+.bo-acc-banner {
+  margin-bottom: 12px;
+}
+/* « Notifications »: the controls, then the lines grouped by day. */
+.bo-notif {
+  padding: 0;
+}
+.bo-notif__bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  align-items: end;
+  justify-content: space-between;
+  padding: 16px;
+}
+.bo-notif__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  align-items: end;
+}
+.bo-notif__category {
+  min-width: 260px;
+}
+.bo-notif .iv-notifpanel__list {
+  max-height: none;
+  padding: 0 16px 8px;
+}
+.bo-notif .iv-notif {
+  max-width: none;
+}
+.bo-notif__older {
+  padding: 12px 16px;
+}
+.bo-notif__refused {
+  padding: 0 16px;
+}
+.bo-notif__state {
+  padding: 0 16px 16px;
+}
+.bo-notif__choose {
+  margin: 0 0 8px;
+}
+@media (max-width: 1199px) {
+  .bo-acc-cols {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 599px) {
+  .bo-acc-table {
+    display: none;
+  }
+  .bo-acc-stack {
+    display: block;
+  }
+  .bo-notif__category {
+    min-width: 0;
+    flex: 1 1 100%;
+  }
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Core_Reference__c</fullName>
+    <description>The platform reference (SOUS-…).</description>
+    <label>Référence de la souscription</label>
+    <length>40</length>
+    <required>false</required>
+    <type>Text</type>
+</CustomField>

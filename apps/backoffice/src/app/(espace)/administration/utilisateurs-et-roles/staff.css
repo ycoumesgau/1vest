@@ -1,0 +1,42 @@
+/* BO-90 « Utilisateurs et rôles » (D3 `BO-90-utilisateurs`): the frame's column widths, and an
+   account's roles one under the other (v167, state 5). */
+.bo90-person {
+  width: 190px;
+}
+.bo90-role {
+  width: 170px;
+}
+.bo90-last {
+  width: 190px;
+}
+.bo90-actions {
+  width: 120px;
+}
+.bo90-role-name {
+  display: block;
+}
+/* 390 px (D3 v168 `BO-90-utilisateurs-390`): one card per account, its cells one under the other. */
+@media (max-width: 599.98px) {
+  .bo90-table.iv-datatable--stack tr {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* « Modifier » (D3 v167 `BO-90-modifier`): the roles' fieldset as the frame draws it, the second
+   approval indented under « Middle office », a locked role's sentence under its box. */
+.bo90-roles {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+.bo90-roles > .iv-field__label {
+  padding: 0 0 8px;
+}
+.bo90-second {
+  margin: 0 0 8px 32px;
+}
+.bo90-lock {
+  display: block;
+  margin: -4px 0 8px 32px;
+}

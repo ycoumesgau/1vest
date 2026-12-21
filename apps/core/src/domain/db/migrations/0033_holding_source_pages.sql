@@ -1,0 +1,2 @@
+ALTER TABLE "app"."fund_holding" ADD COLUMN "source_page_last" integer;--> statement-breakpoint
+ALTER TABLE "app"."fund_holding" ADD CONSTRAINT "fund_holding_source_pages" CHECK ("app"."fund_holding"."source_page_last" IS NULL OR ("app"."fund_holding"."source_page" IS NOT NULL AND "app"."fund_holding"."source_page_last" > "app"."fund_holding"."source_page"));

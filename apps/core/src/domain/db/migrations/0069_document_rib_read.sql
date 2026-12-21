@@ -1,0 +1,1 @@
+ALTER TABLE "app"."document" ADD COLUMN "rib_read" jsonb;

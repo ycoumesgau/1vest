@@ -1,0 +1,52 @@
+/* INV-22 (D1 v236 `Transparence`): the frame's layout only; every block is the kit's. */
+.inv-lt {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.inv-lt-lead {
+  max-width: 760px;
+}
+.inv-lt-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: stretch;
+}
+.inv-lt-top > .iv-chart {
+  max-width: none;
+  display: flex;
+  flex-direction: column;
+}
+.inv-lt-top > .iv-chart > .iv-bars {
+  flex-grow: 1;
+  align-content: space-between;
+}
+.inv-lt-top > .iv-chart > .iv-chart__asof {
+  margin-top: auto;
+  padding-top: 12px;
+}
+.inv-lt-cover {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.inv-lt-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.inv-lt-filters {
+  gap: 12px 16px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+.inv-lt-field {
+  width: 280px;
+  max-width: 100%;
+}
+@media (max-width: 900px) {
+  .inv-lt-top {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

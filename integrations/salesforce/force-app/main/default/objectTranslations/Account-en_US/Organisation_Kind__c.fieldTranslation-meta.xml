@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Kind of organisation</label>
+    <name>Organisation_Kind__c</name>
+    <picklistValues>
+        <masterLabel>Groupe client</masterLabel>
+        <translation>Client group</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Entité</masterLabel>
+        <translation>Entity</translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cabinet de conseil</masterLabel>
+        <translation>Advisory firm</translation>
+    </picklistValues>
+</CustomFieldTranslation>

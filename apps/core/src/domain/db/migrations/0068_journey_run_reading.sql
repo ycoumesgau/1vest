@@ -1,0 +1,3 @@
+DROP INDEX "app"."journey_run_one_group_key";--> statement-breakpoint
+CREATE UNIQUE INDEX "journey_run_read_key" ON "app"."journey_run" USING btree ("journey","visitor_id") WHERE "app"."journey_run"."state" = 'started' AND "app"."journey_run"."entry" = 'read';--> statement-breakpoint
+CREATE UNIQUE INDEX "journey_run_one_group_key" ON "app"."journey_run" USING btree ("journey") WHERE "app"."journey_run"."state" = 'started' AND "app"."journey_run"."journey" IN ('J8', 'J9') AND "app"."journey_run"."entry" <> 'read';

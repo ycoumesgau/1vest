@@ -1,0 +1,215 @@
+{
+  "source": "demo/pieces.ts piecePdf, rendered for seed/pieces.ts (#920)",
+  "pieces": {
+    "client-1/identity": {
+      "sha256": "60b1eb509872098ad7b9b205e03c3cb311279dfc7bc3210014b19ecb775087c3",
+      "sizeBytes": 16505,
+      "pageCount": 1
+    },
+    "client-1/address": {
+      "sha256": "daeafaeef5c572a5f812973ce5b2217c4e885ddaa6b8b35a190b882dc1ddff8d",
+      "sizeBytes": 15502,
+      "pageCount": 1
+    },
+    "client-1/bank": {
+      "sha256": "2b6a39f4d90beeab078d73031ecd2b8b1bba1f9bc8a5352cbf472b9a710dbd69",
+      "sizeBytes": 16815,
+      "pageCount": 1
+    },
+    "client-barthes/identity": {
+      "sha256": "17a8b88222a5cbc32f824dd63beca1a68fd7df5175c697151faac15cd05d342f",
+      "sizeBytes": 16649,
+      "pageCount": 1
+    },
+    "client-barthes/address": {
+      "sha256": "0344fa66a3d7df1c7d063a261dc0087bcce273cd65276f201b05ae134a40bb05",
+      "sizeBytes": 15492,
+      "pageCount": 1
+    },
+    "client-barthes/bank": {
+      "sha256": "52da314c996b9d7300dece8d4f72268432a002de97e3fd5f797d118e774fca9b",
+      "sizeBytes": 16769,
+      "pageCount": 1
+    },
+    "client-vetelay/identity": {
+      "sha256": "db56437de499a5afdd28338ed4665d503a37364f7d0104570e7a37f7edcec037",
+      "sizeBytes": 16654,
+      "pageCount": 1
+    },
+    "client-vetelay/address": {
+      "sha256": "dc685a0a5afa8bfb0e0bc6f875a08eb00ca33a48e8954a2763a7e8f8ae947698",
+      "sizeBytes": 15356,
+      "pageCount": 1
+    },
+    "client-vetelay/bank": {
+      "sha256": "64d8ac0c365797e1f6e1914b1dfe9f966c3d77c19b7c975b06e7563fa8630bfe",
+      "sizeBytes": 16906,
+      "pageCount": 1
+    },
+    "client-ravier/identity": {
+      "sha256": "c39cfa48d90c9fdb2fff0daf71cc30ac2d8e76cdb0cb6d9ea9bb1f232fb64354",
+      "sizeBytes": 16475,
+      "pageCount": 1
+    },
+    "client-ravier/address": {
+      "sha256": "09e802ba36f87bf30d05a75570ae6d8ab6a1d68c0eab3ca7b62fc02741956bca",
+      "sizeBytes": 15268,
+      "pageCount": 1
+    },
+    "client-ravier/bank": {
+      "sha256": "1d831b7527878d043ec2193c64060a12eb2798adaf759f6223b107dc27b00d92",
+      "sizeBytes": 16639,
+      "pageCount": 1
+    },
+    "client-lescure/identity": {
+      "sha256": "7b7d1687cb37a8647a59e5bcc453e8bffb40501d50bcc14f64bd6ed452ba4392",
+      "sizeBytes": 16050,
+      "pageCount": 1
+    },
+    "client-lescure/address": {
+      "sha256": "a18d559f1343d8be90d37f09b80769d7376ed885b3c91ae79a7490e0de9ea67e",
+      "sizeBytes": 15610,
+      "pageCount": 1
+    },
+    "client-lescure/bank": {
+      "sha256": "0192e5790774387d09fa37cdd1c27fc7f069b7f4dd93edf9a1c4481ca772ca06",
+      "sizeBytes": 16929,
+      "pageCount": 1
+    },
+    "client-antoine-mercadier/identity": {
+      "sha256": "032a56ee5c4c4b5ee301a73437155f2125dfe089ddbc49ba33fd8aa4ec8ff689",
+      "sizeBytes": 16548,
+      "pageCount": 1
+    },
+    "client-antoine-mercadier/address": {
+      "sha256": "2e32afaf3d536be2db34a9de6e9e6407862261baf3fbd0cd982fcc6041bdb07a",
+      "sizeBytes": 15307,
+      "pageCount": 1
+    },
+    "client-antoine-mercadier/bank": {
+      "sha256": "32efd014461c0c9a3fd668d9fd0ede9fc92d332104cd71c24968386a7e76bd34",
+      "sizeBytes": 16649,
+      "pageCount": 1
+    },
+    "client-corentin-mercadier/identity": {
+      "sha256": "76c79ac2005be3fee30d7735543ec63c6b4f4268c35e6923e5e93f9778ece9fc",
+      "sizeBytes": 16542,
+      "pageCount": 1
+    },
+    "client-corentin-mercadier/address": {
+      "sha256": "bc9de9bd28bf18c3b1e5efa9e0c9c7b1483594b4ae74fb154ecbaa92d3480bba",
+      "sizeBytes": 15427,
+      "pageCount": 1
+    },
+    "client-corentin-mercadier/bank": {
+      "sha256": "8371f4290828f0b440b74331cc17c0aec33acdb7c7acba43d9ec30d7c5da54af",
+      "sizeBytes": 16694,
+      "pageCount": 1
+    },
+    "client-delorme/identity": {
+      "sha256": "dd861e9ffe310aed23673d2797743500bcd0a2b4d2225effb6d98dcae60cbcc6",
+      "sizeBytes": 16514,
+      "pageCount": 1
+    },
+    "client-delorme/address": {
+      "sha256": "9684a9851932f3a960329f67bac2fdc0809828e0fd1572a5ee336f4b36985776",
+      "sizeBytes": 15413,
+      "pageCount": 1
+    },
+    "client-delorme/bank": {
+      "sha256": "8637266c0a6b02eb6d4def419a1578e40ecdbcb4584567b70bef24b516b91db8",
+      "sizeBytes": 16722,
+      "pageCount": 1
+    },
+    "client-olivier-santerre/identity": {
+      "sha256": "f424e8aba8573385d34319f7b6f4d1222282df83d540ac46747026043696835b",
+      "sizeBytes": 16630,
+      "pageCount": 1
+    },
+    "client-olivier-santerre/address": {
+      "sha256": "03a43ea0ed23eca45f6a53a2954f84a01d97e763e79271147ee71960dec8f89d",
+      "sizeBytes": 15488,
+      "pageCount": 1
+    },
+    "client-olivier-santerre/bank": {
+      "sha256": "91c3e28045097a04d5042706eee51a55da43fb66e113c128aa37e08e6e326c91",
+      "sizeBytes": 16731,
+      "pageCount": 1
+    },
+    "client-quintrel/identity": {
+      "sha256": "646d8b46be0fe7ea5d882dd4bccd55031affebe14d66faa0421adb27e7dae8e4",
+      "sizeBytes": 16801,
+      "pageCount": 1
+    },
+    "client-quintrel/address": {
+      "sha256": "ef4030ace6e5dca3814971840db8d5541620d7c5da856c4d8b50a1556d36cf7f",
+      "sizeBytes": 15514,
+      "pageCount": 1
+    },
+    "client-quintrel/bank": {
+      "sha256": "f382208ed6b5de57f3c08a26c4aa5d7d22b83addf71998317fc2d9323209b4d7",
+      "sizeBytes": 16914,
+      "pageCount": 1
+    },
+    "client-lestrade/identity": {
+      "sha256": "e99956078e9d12021b91ff100fb4a6420e49db9da24d99fe5c9a0eb1ff84738f",
+      "sizeBytes": 16578,
+      "pageCount": 1
+    },
+    "client-lestrade/address": {
+      "sha256": "3b4b008712c7885506c21a83c7b1bc9cfed81ed2a05d9cff58a77a391b3e2599",
+      "sizeBytes": 15378,
+      "pageCount": 1
+    },
+    "client-lestrade/bank": {
+      "sha256": "b703daf5a4253627145044e9f7b5f9c905716c6df0a5133d9c6107e215947889",
+      "sizeBytes": 16704,
+      "pageCount": 1
+    },
+    "client-jaouen/identity": {
+      "sha256": "4fd1462e6a549f752ccfb35ba6e8e682d0149c517ce2a13bd4cb4e3d5b93109d",
+      "sizeBytes": 16626,
+      "pageCount": 1
+    },
+    "client-jaouen/address": {
+      "sha256": "d43ad08d792eaaf457456f835cfbda75bbcd88998d51cdec2d751b62b75836b4",
+      "sizeBytes": 15622,
+      "pageCount": 1
+    },
+    "client-jaouen/bank": {
+      "sha256": "db7e674cfecee71ce145342be4cea232a2d56e85f97bef4a2ec7addb107d2789",
+      "sizeBytes": 16841,
+      "pageCount": 1
+    },
+    "client-castagnet/identity": {
+      "sha256": "4b0fcf67031c96ef095dc0b41f2757c565168aa4e588cbf6c410ee2301cb9984",
+      "sizeBytes": 16731,
+      "pageCount": 1
+    },
+    "client-castagnet/address": {
+      "sha256": "340b449f96378af5646c7af0c3f1cf89015abbc7f9ed48135df42fbf83aa26ec",
+      "sizeBytes": 15656,
+      "pageCount": 1
+    },
+    "client-castagnet/bank": {
+      "sha256": "6a85041a2abdaa048fd1235f2db7a151ec82fbf192dc051cb7d9da044bb2e63e",
+      "sizeBytes": 16923,
+      "pageCount": 1
+    },
+    "client-marqueze/identity": {
+      "sha256": "36b1f649d89bfb7639313141927e511a1046e6e88d5ab493ea469d670c4d0093",
+      "sizeBytes": 16814,
+      "pageCount": 1
+    },
+    "client-marqueze/address": {
+      "sha256": "d1625042b3e06ff1e24f1ce40e3a6561275b8235f67b4f1fb44397226c4cb979",
+      "sizeBytes": 15733,
+      "pageCount": 1
+    },
+    "client-marqueze/bank": {
+      "sha256": "6901f541e6f90cdd6db117de0679c6e579dd52f324627b3637afccd30b72d763",
+      "sizeBytes": 17089,
+      "pageCount": 1
+    }
+  }
+}

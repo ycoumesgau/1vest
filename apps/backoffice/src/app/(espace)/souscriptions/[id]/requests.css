@@ -1,0 +1,33 @@
+/* BO-21 « Demandes » (D3 v120): the titles of the open and closed requests, a folded one's body. */
+.bo-qclosed__title {
+  margin: 0;
+  font: 600 1.125rem / 1.4 var(--font-display, var(--font-text));
+  color: var(--text);
+}
+.bo-qclosed__title small {
+  display: block;
+  margin-top: 2px;
+  font: 400 0.875rem / 1.43 var(--font-text);
+  color: var(--text-muted);
+}
+.bo-qclosed {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 8px;
+}
+.bo-qbody {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* A heading for screen readers only, where the canvas draws none. */
+.bo-qhidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

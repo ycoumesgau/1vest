@@ -1,0 +1,30 @@
+/* BO-42, a declared link reported by the team (D3 v238, #1239): the report under the card. */
+.bo-dr-report {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+.bo-dr-report .iv-proposal__head {
+  margin: 0 0 8px;
+}
+.bo-dr-actions {
+  flex-wrap: wrap;
+}
+.bo-dr-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+}
+.bo-dr-narrow {
+  display: none;
+}
+/* `BO-42-declare-signale-390`: one list of both, the four gestures stacked at the foot. */
+@media (max-width: 599.98px) {
+  .bo-dr-wide {
+    display: none;
+  }
+  .bo-dr-narrow {
+    display: flex;
+  }
+}

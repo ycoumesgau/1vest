@@ -1,0 +1,57 @@
+/* PAR-25 (D2 v153): « Prochaines échéances » beside « Dernières opérations », each its own height. */
+.par-grid2.par-portfolio__end {
+  align-items: start;
+}
+
+/* PAR-25 « Demandes de rachat » (D2 v180): a table at 1280, a list at 390. */
+/* The table sits flush in its box, as the kit lays a box's own table (D2 v180 state 1). */
+.par-rq__wide > .iv-datatable-wrap {
+  width: auto;
+  margin-inline: -16px;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.par-rq__wide > .iv-datatable-wrap th {
+  background: transparent;
+}
+.par-rq td {
+  vertical-align: top;
+}
+/* The fund and class on one line where the page is wide enough (D2 v180 state 1). */
+@media (min-width: 1100px) {
+  .par-rq td:first-child {
+    white-space: nowrap;
+  }
+}
+.par-rq thead th:last-child {
+  width: 40px;
+  font-size: 0;
+}
+.par-rq__badge {
+  display: block;
+  margin: 6px 0 4px;
+}
+a.par-rq__item {
+  text-decoration: none;
+  color: inherit;
+}
+.par-rq__narrow {
+  display: none;
+}
+@media (max-width: 599.98px) {
+  .par-rq__wide {
+    display: none;
+  }
+  .par-rq__narrow {
+    display: block;
+  }
+}
+/* Five lines until « Voir les N demandes » opens them all. */
+.par-more-rows:not([data-open]) .par-rq tbody tr:nth-child(n + 6),
+.par-more-rows:not([data-open]) .par-rq__narrow > li:nth-child(n + 6) {
+  display: none;
+}
+.par-more-rows__toggle {
+  margin-top: 8px;
+}

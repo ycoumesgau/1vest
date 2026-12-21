@@ -1,0 +1,65 @@
+/* « Ajouter à mon agenda » (D1 v236 `CalendrierAgenda*`, D2 v153 `PAR-27-etats` 7 to 10): the
+   frames' own inline styles, as classes. */
+.iv-agenda__part {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.iv-agenda__h {
+  font-weight: 600;
+}
+
+.iv-agenda__preview {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: none;
+  border: 1px solid var(--border);
+}
+
+.iv-agenda__qr {
+  display: flex;
+  justify-content: center;
+}
+
+/* « Sur votre téléphone », and Google Agenda on a phone: a row that acts here, drawn as the
+   list's links (D1 `CalendrierAgenda`). */
+.iv-agenda__part button.iv-listitem {
+  width: 100%;
+  border: 0;
+  background: none;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.iv-agenda__part button.iv-listitem:hover {
+  background: var(--state-hover);
+}
+
+/* The page form, on a phone (D1 `MCalendrierAgenda*`): the frame's `main`, inside the shell's. */
+.iv-agenda__page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* « Terminé », « Choisir un autre agenda » (D1 `MCalendrierAgendaLien`). */
+.iv-agenda__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* The QR code's address that no longer leads anywhere (D1 v246 `MAgendaCodeIntrouvable`). */
+.iv-agenda__gone {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+  padding: 16px 16px 32px;
+}
+.iv-agenda__gone .iv-empty {
+  justify-content: center;
+}

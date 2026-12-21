@@ -1,0 +1,19 @@
+/* PAR-26's « E-mail envoyé au client » (D2 v173 `PAR-26-etats` state 1): the frame's 64 px label
+   column for « De » and « Objet », then the e-mail under a rule, 12 px between its paragraphs. */
+.par-preview {
+  margin-block: 16px;
+}
+.par-preview .iv-kv {
+  grid-template-columns: 64px minmax(0, 1fr);
+}
+.par-preview__mail {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+.par-preview__mail p {
+  margin: 0;
+}

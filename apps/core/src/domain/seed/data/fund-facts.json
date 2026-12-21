@@ -1,0 +1,868 @@
+{
+  "observedOn": "2026-11-30",
+  "source": "Read by hand from the funds’ public pages, a fund’s rules and the management reports at 30/06/2026. A value no document gives is absent (issue 238).",
+  "funds": {
+    "onevest-capital-europe-3": {
+      "assetClass": "private_equity",
+      "riskIndicator": 3,
+      "valuationFrequency": "weekly",
+      "horizonYears": 8,
+      "liquidity": {
+        "redemption": "monthly",
+        "capBp": 500,
+        "from": null,
+        "cutOff": {
+          "day": "last_business_day",
+          "time": "17:00",
+          "timeZone": "Europe/Paris"
+        },
+        "notice": "previous_period",
+        "execution": "next_nav",
+        "paymentMonths": 1
+      },
+      "texts": {
+        "card": {
+          "fr": "Capital-investissement européen, accessible en continu.",
+          "en": "European private equity, open to subscription at all times."
+        },
+        "lead": {
+          "fr": "Un fonds ouvert en continu, qui finance la transmission d'entreprises européennes en combinant dette privée et transactions secondaires de capital-investissement.",
+          "en": "A fund open at all times, which finances the buyout of European companies by combining private debt with secondary private equity transactions."
+        },
+        "strategy": {
+          "fr": "1vest Capital Europe 3 (VCE 3) est un FCPR sans durée fixée à l'avance. Sa stratégie associe deux poches : la dette privée, pour 60 % de l'allocation visée, et le capital-investissement, pour 40 %, sous forme de co-investissements et de transactions secondaires. Il accompagne des entreprises européennes non cotées, de taille intermédiaire et déjà établies, lors d'un changement d'actionnaire ou d'une acquisition.",
+          "en": "1vest Capital Europe 3 (VCE 3) is an FCPR with no term set in advance. Its strategy combines two pockets: private debt, for 60% of the target allocation, and private equity, for 40%, as co-investments and secondary transactions. It backs established, mid-sized unlisted European companies when their ownership changes or when they make an acquisition."
+        }
+      },
+      "feeDocument": "onevest-capital-europe-3/reglement-du-fonds.pdf",
+      "fees": {
+        "A": [
+          {
+            "kind": "entry",
+            "rateBp": 400,
+            "basis": "amount_subscribed",
+            "hurdleBp": null,
+            "perYear": false,
+            "example": false
+          },
+          {
+            "kind": "management",
+            "rateBp": 180,
+            "basis": "net_assets",
+            "hurdleBp": null,
+            "perYear": true,
+            "example": false
+          },
+          {
+            "kind": "performance",
+            "rateBp": 1000,
+            "basis": "net_asset_increase",
+            "hurdleBp": null,
+            "perYear": true,
+            "example": false
+          }
+        ],
+        "C": [
+          {
+            "kind": "entry",
+            "rateBp": 400,
+            "basis": "amount_subscribed",
+            "hurdleBp": null,
+            "perYear": false,
+            "example": false
+          },
+          {
+            "kind": "management",
+            "rateBp": 180,
+            "basis": "net_assets",
+            "hurdleBp": null,
+            "perYear": true,
+            "example": false
+          },
+          {
+            "kind": "performance",
+            "rateBp": 1000,
+            "basis": "net_asset_increase",
+            "hurdleBp": null,
+            "perYear": true,
+            "example": false
+          }
+        ],
+        "D": [
+          {
+            "kind": "entry",
+            "rateBp": 400,
+            "basis": "amount_subscribed",
+            "hurdleBp": null,
+            "perYear": false,
+            "example": false
+          },
+          {
+            "kind": "management",
+            "rateBp": 90,
+            "basis": "net_assets",
+            "hurdleBp": null,
+            "perYear": true,
+            "example": false
+          },
+          {
+            "kind": "performance",
+            "rateBp": 1000,
+            "basis": "net_asset_increase",
+            "hurdleBp": null,
+            "perYear": true,
+            "example": false
+          }
+        ],
+        "E": [
+          {
+            "kind": "entry",
+            "rateBp": 400,
+            "basis": "amount_subscribed",
+            "hurdleBp": null,
+            "perYear": false,
+            "example": false
+          },
+          {
+            "kind": "management",
+            "rateBp": 140,
+            "basis": "net_assets",
+            "hurdleBp": null,
+            "perYear": true,
+            "example": false
+          },
+          {
+            "kind": "performance",
+            "rateBp": 1000,
+            "basis": "net_asset_increase",
+            "hurdleBp": null,
+            "perYear": true,
+            "example": false
+          }
+        ],
+        "L": [
+          {
+            "kind": "entry",
+            "rateBp": 400,
+            "basis": "amount_subscribed",
+            "hurdleBp": null,
+            "perYear": false,
+            "example": false
+          },
+          {
+            "kind": "management",
+            "rateBp": 180,
+            "basis": "net_assets",
+            "hurdleBp": null,
+            "perYear": true,
+            "example": false
+          },
+          {
+            "kind": "performance",
+            "rateBp": 1000,
+            "basis": "net_asset_increase",
+            "hurdleBp": null,
+            "perYear": true,
+            "example": false
+          }
+        ]
+      },
+      "source": "Fund page: asset class, SRI, valuation frequency, texts; regulation of 20/10/2026: articles 3 and 10.1 (8 years recommended, monthly redemptions), 20 and 22 (entry fee 0.5% a year over 8 years, taken once; management fee per class, excluding tax, not subject to VAT; performance fee 10% of the yearly increase of the net assets); the cap of redemptions, 5% of the net assets per calendar quarter, as foundations 6.6 reads it in the same regulation (articles 6, 10.1.2 and 10.3); and, as the same section reads them there, a month's requests centralised on the last business day of the following month at 5 pm Paris time, executed at the NAV that follows, paid within one month of that NAV",
+      "catalogueRank": 1
+    },
+    "onevest-flexible-opportunities-3": {
+      "assetClass": "secondaries",
+      "riskIndicator": 4,
+      "valuationFrequency": "fortnightly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "qorval-flexible-opportunities-2": {
+      "assetClass": "secondaries",
+      "riskIndicator": 7,
+      "valuationFrequency": "fortnightly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "onevest-direct-investments": {
+      "assetClass": "private_equity",
+      "riskIndicator": 6,
+      "valuationFrequency": "fortnightly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "qorval-founders-club": {
+      "assetClass": "private_equity",
+      "riskIndicator": 7,
+      "valuationFrequency": "quarterly",
+      "isEltif": true,
+      "eltifSince": "2020-06-02",
+      "source": "Fund page: asset class, SRI, valuation frequency; ELTIF: as the fund's rules and key information document state it"
+    },
+    "qorval-campus-venture-fund": {
+      "assetClass": "venture",
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "pacte-avenir-2": {
+      "assetClass": "private_equity",
+      "riskIndicator": 4,
+      "valuationFrequency": "fortnightly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "qorval-patrimoine-2017": {
+      "assetClass": "venture",
+      "riskIndicator": 7,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "qorval-patrimoine-2019": {
+      "assetClass": "venture",
+      "riskIndicator": 7,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "qorval-patrimoine-2020": {
+      "assetClass": "venture",
+      "riskIndicator": 7,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "qorval-patrimoine-2016": {
+      "assetClass": "venture",
+      "riskIndicator": 7,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "qorval-patrimoine-2015": {
+      "assetClass": "venture",
+      "riskIndicator": 7,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "qorval-patrimoine-n-3": {
+      "assetClass": "venture",
+      "riskIndicator": 7,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "qorval-patrimoine-n-4-ir": {
+      "assetClass": "venture",
+      "riskIndicator": 7,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "qorval-patrimoine-n-5": {
+      "assetClass": "venture",
+      "riskIndicator": 7,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "qorval-patrimoine-n-6": {
+      "assetClass": "venture",
+      "riskIndicator": 7,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "qorval-patrimoine-n-7": {
+      "assetClass": "venture",
+      "riskIndicator": 7,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "cap-innovation-2018": {
+      "assetClass": "venture",
+      "riskIndicator": 7,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "cap-innovation-2019": {
+      "assetClass": "venture",
+      "riskIndicator": 7,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "cap-innovation-2020": {
+      "assetClass": "venture",
+      "riskIndicator": 7,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "cap-innovation-patrimoine-n-6": {
+      "assetClass": "venture",
+      "riskIndicator": 7,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "cap-innovation-patrimoine-n-7": {
+      "assetClass": "venture",
+      "riskIndicator": 7,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "cap-innovation-patrimoine-n-8": {
+      "assetClass": "venture",
+      "riskIndicator": 7,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "cap-innovation-patrimoine-n-9": {
+      "assetClass": "venture",
+      "riskIndicator": 7,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "cap-innovation-patrimoine-n-10": {
+      "assetClass": "venture",
+      "riskIndicator": 7,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "territoires-et-industries": {
+      "assetClass": "venture",
+      "riskIndicator": 7,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "qorval-flexible-opportunities-1": {
+      "assetClass": "secondaries",
+      "riskIndicator": 7,
+      "valuationFrequency": "fortnightly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "onevest-founders-club-3": {
+      "assetClass": "private_equity",
+      "riskIndicator": 6,
+      "valuationFrequency": "monthly",
+      "horizonYears": 10,
+      "lockUpYears": 10,
+      "isEltif": true,
+      "eltifSince": "2025-04-10",
+      "liquidity": {
+        "redemption": null,
+        "capBp": null,
+        "from": null
+      },
+      "texts": {
+        "card": {
+          "fr": "Fonds de capital-investissement d'une durée de 10 ans.",
+          "en": "A private equity fund with a term of 10 years."
+        },
+        "lead": {
+          "fr": "Entrer au capital d'entreprises européennes du numérique déjà en tête de leur marché, pour financer une nouvelle étape de leur développement.",
+          "en": "Taking stakes in European digital companies that already lead their market, to finance the next stage of their development."
+        },
+        "strategy": {
+          "fr": "Founders Club 3 (VFC 3) investit en fonds propres dans des sociétés européennes du numérique en forte croissance, qui veulent changer d'échelle. Ce FCPR peut recevoir un réinvestissement au titre de l'article 150-0 B ter du CGI (apport-cession). Il investit aux côtés des autres fonds de capital croissance gérés par 1vest en Europe, un programme de plus de 1,5 Md€.",
+          "en": "Founders Club 3 (VFC 3) invests in the equity of fast-growing European digital companies that want to scale up. This FCPR can receive a reinvestment under article 150-0 B ter of the French tax code (contribution and sale). It invests alongside the other growth equity funds 1vest manages in Europe, a programme of more than €1.5bn."
+        }
+      },
+      "fees": {
+        "A": [
+          {
+            "kind": "entry",
+            "rateBp": 400,
+            "basis": "amount_subscribed",
+            "hurdleBp": null,
+            "perYear": false,
+            "example": false
+          }
+        ]
+      },
+      "source": "Fund page: asset class, SRI, valuation frequency, entry fee, texts; term of 10 years, no redemption during the fund's life (fund page); ELTIF: as the fund's rules and key information document state it",
+      "catalogueRank": 2
+    },
+    "onevest-momentum-europe-2026": {
+      "assetClass": "venture",
+      "riskIndicator": 6,
+      "valuationFrequency": "half_yearly",
+      "horizonYears": 10,
+      "lockUpYears": 10,
+      "liquidity": {
+        "redemption": null,
+        "capBp": null,
+        "from": null
+      },
+      "texts": {
+        "card": {
+          "fr": "Fonds commun de placement dans l'innovation, en période de souscription.",
+          "en": "An innovation fund (FCPI), in its subscription period."
+        },
+        "lead": {
+          "fr": "1vest Momentum Europe 2026 finance des entreprises innovantes européennes et ouvre droit, sous conditions, à une réduction d'impôt sur le revenu de 25 %.",
+          "en": "1vest Momentum Europe 2026 finances innovative European companies and gives, under conditions, a 25% income tax reduction."
+        },
+        "strategy": {
+          "fr": "Ce FCPI est conçu pour l'investisseur qui veut placer une part de son patrimoine, sur le long terme, dans des sociétés innovantes non cotées, situées en majorité en France, et qui peut prétendre, sous conditions, à une réduction d'impôt sur le revenu au titre de 2026. En contrepartie, le capital n'est pas garanti et les parts sont bloquées 10 ans au moins, soit jusqu'au 31 décembre 2036.",
+          "en": "This FCPI is designed for an investor who wants to place part of their wealth, for the long term, in unlisted innovative companies, mostly in France, and who may claim, under conditions, an income tax reduction for 2026. In return, the capital is not guaranteed and the units are locked up for at least 10 years, until 31 December 2036."
+        }
+      },
+      "fees": {
+        "A": [
+          {
+            "kind": "entry",
+            "rateBp": 500,
+            "basis": "amount_subscribed",
+            "hurdleBp": null,
+            "perYear": false,
+            "example": false
+          }
+        ]
+      },
+      "source": "Fund page: asset class, SRI, valuation frequency, entry fee, texts, lock-up of at least 10 years until 31/12/2036 with no redemption during the fund's life",
+      "catalogueRank": 3
+    },
+    "onevest-momentum-europe-2025": {
+      "assetClass": "venture",
+      "riskIndicator": 6,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "onevest-founders-club-2": {
+      "assetClass": "private_equity",
+      "riskIndicator": 5,
+      "valuationFrequency": "monthly",
+      "isEltif": true,
+      "source": "Fund page: asset class, SRI, valuation frequency; ELTIF: as the fund's rules and key information document state it"
+    },
+    "onevest-patrimoine-2021": {
+      "assetClass": "venture",
+      "riskIndicator": 7,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "onevest-patrimoine-2022": {
+      "assetClass": "venture",
+      "riskIndicator": 7,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "onevest-patrimoine-2023": {
+      "assetClass": "venture",
+      "riskIndicator": 6,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "onevest-patrimoine-2024": {
+      "assetClass": "venture",
+      "riskIndicator": 7,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "qorval-croissance": {
+      "assetClass": "venture",
+      "riskIndicator": 7,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "vyc-onevest-yield-credit": {
+      "assetClass": "private_debt",
+      "riskIndicator": 4,
+      "valuationFrequency": "monthly",
+      "isEltif": true,
+      "liquidity": {
+        "redemption": "quarterly",
+        "capBp": 500,
+        "from": "2027-10-01"
+      },
+      "texts": {
+        "card": {
+          "fr": "Fonds européen d'investissement à long terme, investi en dette privée.",
+          "en": "A European long-term investment fund (ELTIF), invested in private debt."
+        },
+        "lead": {
+          "fr": "1vest Yield Credit (« VYC ») ouvre aux particuliers la dette privée européenne. Le fonds prête surtout en dette senior et verse des revenus à intervalles réguliers.",
+          "en": "1vest Yield Credit (\"VYC\") opens European private debt to individual investors. The fund lends mostly as senior debt and pays income at regular intervals."
+        },
+        "strategy": {
+          "fr": "La dette senior est remboursée avant les autres dettes de l'entreprise et s'accompagne de sûretés de premier rang : c'est ce qui limite la perte si la conjoncture se retourne. Le fonds cherche d'abord à préserver le capital, à répartir ses prêts entre de nombreux emprunteurs et à produire un revenu régulier. VYC n'a pas de durée fixée à l'avance : une fenêtre de rachat s'ouvre chaque trimestre, dans la limite de 5 % de l'actif net par trimestre et de 20 % par an.",
+          "en": "Senior debt is repaid before a company's other debts and comes with first-ranking security: this is what limits the loss in a downturn. The fund first seeks to preserve capital, to spread its loans across many borrowers and to produce regular income. VYC has no term set in advance: a redemption window opens every quarter, within 5% of the net assets a quarter and 20% a year."
+        }
+      },
+      "fees": {
+        "A1": [
+          {
+            "kind": "entry",
+            "rateBp": 200,
+            "basis": "amount_subscribed",
+            "hurdleBp": null,
+            "perYear": false,
+            "example": false
+          }
+        ],
+        "A2": [
+          {
+            "kind": "entry",
+            "rateBp": 200,
+            "basis": "amount_subscribed",
+            "hurdleBp": null,
+            "perYear": false,
+            "example": false
+          }
+        ]
+      },
+      "source": "Fund page: « Labellisé ELTIF 2.0 », asset class, SRI, valuation frequency, entry fee, texts; quarterly redemption windows limited to 5% of the net assets, none in the 18 months after the launch of 01/04/2026",
+      "catalogueRank": 4,
+      "name": "1vest Yield Credit"
+    },
+    "vyo-onevest-yield-opportunities": {
+      "assetClass": "secondaries",
+      "riskIndicator": 4,
+      "valuationFrequency": "monthly",
+      "adviserOnly": true,
+      "liquidity": {
+        "redemption": "quarterly",
+        "capBp": 500,
+        "from": "2029-04-01"
+      },
+      "texts": {
+        "card": {
+          "fr": "Fonds investi en transactions secondaires, accessible en continu.",
+          "en": "A fund invested in secondary transactions, open to subscription at all times."
+        },
+        "lead": {
+          "fr": "1vest Yield Opportunities (« VYO ») investit sur le marché secondaire du capital-investissement : il rachète des parts de fonds déjà investis, et donne ainsi accès, dès la souscription, à un portefeuille varié de sociétés établies et rentables.",
+          "en": "1vest Yield Opportunities (\"VYO\") invests in the secondary market of private equity: it buys units of funds that are already invested, and so gives access, from the day of subscription, to a varied portfolio of established, profitable companies."
+        },
+        "strategy": {
+          "fr": "Sur le marché secondaire, un investisseur cède à un autre des parts de fonds ou des participations qu'il détient déjà. L'acheteur se trouve aussitôt exposé à plusieurs centaines de sociétés, de secteurs et de pays différents. VYO n'a pas de durée fixée à l'avance : une fenêtre de rachat s'ouvre chaque trimestre, dans la limite de 5 % de l'actif net par trimestre et de 20 % par an.",
+          "en": "On the secondary market, one investor sells to another units of funds or holdings it already owns. The buyer is at once exposed to several hundred companies, across sectors and countries. VYO has no term set in advance: a redemption window opens every quarter, within 5% of the net assets a quarter and 20% a year."
+        }
+      },
+      "fees": {
+        "A1": [
+          {
+            "kind": "entry",
+            "rateBp": 200,
+            "basis": "amount_subscribed",
+            "hurdleBp": null,
+            "perYear": false,
+            "example": false
+          }
+        ],
+        "A2": [
+          {
+            "kind": "entry",
+            "rateBp": 200,
+            "basis": "amount_subscribed",
+            "hurdleBp": null,
+            "perYear": false,
+            "example": false
+          }
+        ]
+      },
+      "source": "Fund page: asset class, SRI, valuation frequency, entry fee, texts; quarterly redemption windows limited to 5% of the net assets, none in the 3 years after the launch of 01/04/2026. Through an adviser only: a setting of this platform, as D1 draws it (INV-30, INV-31), not a fact of the fund",
+      "catalogueRank": 5,
+      "name": "1vest Yield Opportunities"
+    },
+    "onevest-midcap-feeder-fund-v": {
+      "assetClass": "private_equity",
+      "riskIndicator": 6,
+      "valuationFrequency": "quarterly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "onevest-secondaries-feeder-fund-v": {
+      "assetClass": "secondaries",
+      "valuationFrequency": "quarterly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "onevest-european-property-ii-eltif-private-fund": {
+      "assetClass": "real_estate",
+      "riskIndicator": 5,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "cap-innovation-2021": {
+      "assetClass": "venture",
+      "riskIndicator": 7,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "cap-innovation-2022": {
+      "assetClass": "venture",
+      "riskIndicator": 7,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "cap-innovation-2023": {
+      "assetClass": "venture",
+      "riskIndicator": 7,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "cap-innovation-2024": {
+      "assetClass": "venture",
+      "riskIndicator": 7,
+      "valuationFrequency": "half_yearly",
+      "source": "Fund page: asset class, SRI, valuation frequency"
+    },
+    "onevest-scale-up-fund-iv": {
+      "assetClass": "growth",
+      "examples": ["assetClass"],
+      "source": "simulated: asset class (growth equity) as D1 draws it"
+    },
+    "onevest-direct-lending-viii": {
+      "assetClass": "private_debt",
+      "examples": ["assetClass"],
+      "source": "simulated: asset class from the fund's name"
+    },
+    "onevest-climate-transition-fund": {
+      "assetClass": "growth",
+      "examples": ["assetClass"],
+      "source": "simulated: asset class (growth equity) as D1 draws it"
+    }
+  },
+  "sectors": [
+    {
+      "code": "onevest-capital-europe-3",
+      "report": "onevest-capital-europe-3/rapport-de-gestion-au-30-06-2026-parts-l.pdf",
+      "asOf": "2026-06-30",
+      "page": 12,
+      "basis": "nav",
+      "items": [
+        {
+          "fr": "Industrie",
+          "en": "Industrials",
+          "weightBp": 2600
+        },
+        {
+          "fr": "Technologies de l'information",
+          "en": "Information technology",
+          "weightBp": 2500
+        },
+        {
+          "fr": "Soins de santé",
+          "en": "Health care",
+          "weightBp": 1800
+        },
+        {
+          "fr": "Finance",
+          "en": "Financials",
+          "weightBp": 900
+        },
+        {
+          "fr": "Consommation discrétionnaire",
+          "en": "Consumer discretionary",
+          "weightBp": 900
+        },
+        {
+          "fr": "Services de communication",
+          "en": "Communication services",
+          "weightBp": 800
+        },
+        {
+          "fr": "Biens de consommation de base",
+          "en": "Consumer staples",
+          "weightBp": 400
+        },
+        {
+          "fr": "Autres",
+          "en": "Other",
+          "weightBp": 200
+        }
+      ]
+    },
+    {
+      "code": "onevest-flexible-opportunities-3",
+      "report": "onevest-flexible-opportunities-3/rapport-semestriel-au-30-06-2026-parts-a.pdf",
+      "asOf": "2026-06-30",
+      "page": 11,
+      "basis": "portfolio_cost",
+      "items": [
+        {
+          "fr": "Industrie",
+          "en": "Industrials",
+          "weightBp": 3400
+        },
+        {
+          "fr": "Technologies de l'information",
+          "en": "Information technology",
+          "weightBp": 1700
+        },
+        {
+          "fr": "Santé",
+          "en": "Health care",
+          "weightBp": 1500
+        },
+        {
+          "fr": "Consommation discrétionnaire",
+          "en": "Consumer discretionary",
+          "weightBp": 1100
+        },
+        {
+          "fr": "Biens de consommation de base",
+          "en": "Consumer staples",
+          "weightBp": 700
+        },
+        {
+          "fr": "Autres",
+          "en": "Other",
+          "weightBp": 1600
+        }
+      ]
+    },
+    {
+      "code": "qorval-flexible-opportunities-2",
+      "report": "qorval-flexible-opportunities-2/rapport-semestriel-au-30-06-2026-parts-a.pdf",
+      "asOf": "2026-06-30",
+      "page": 11,
+      "basis": "portfolio_cost",
+      "items": [
+        {
+          "fr": "Soins de santé",
+          "en": "Health care",
+          "weightBp": 2500
+        },
+        {
+          "fr": "Produits industriels",
+          "en": "Industrial products",
+          "weightBp": 1900
+        },
+        {
+          "fr": "Consommation discrétionnaire",
+          "en": "Consumer discretionary",
+          "weightBp": 1800
+        },
+        {
+          "fr": "Technologies de l'information",
+          "en": "Information technology",
+          "weightBp": 1300
+        },
+        {
+          "fr": "Biens de consommation de base",
+          "en": "Consumer staples",
+          "weightBp": 900
+        },
+        {
+          "fr": "Autres",
+          "en": "Other",
+          "weightBp": 1600
+        }
+      ]
+    },
+    {
+      "code": "qorval-founders-club",
+      "report": "qorval-founders-club/rapport-semestriel-au-30-06-2026-parts-a.pdf",
+      "asOf": "2026-06-30",
+      "page": 10,
+      "basis": "portfolio_cost",
+      "items": [
+        {
+          "fr": "Logiciel",
+          "en": "Software",
+          "weightBp": 2900
+        },
+        {
+          "fr": "Market Place",
+          "en": "Marketplace",
+          "weightBp": 2400
+        },
+        {
+          "fr": "Fintech",
+          "en": "Fintech",
+          "weightBp": 2100
+        },
+        {
+          "fr": "Santé",
+          "en": "Health care",
+          "weightBp": 1000
+        },
+        {
+          "fr": "Internet",
+          "en": "Internet",
+          "weightBp": 600
+        },
+        {
+          "fr": "Intelligence artificielle",
+          "en": "Artificial intelligence",
+          "weightBp": 400
+        },
+        {
+          "fr": "Télécommunication",
+          "en": "Telecommunications",
+          "weightBp": 300
+        },
+        {
+          "fr": "Assurtech",
+          "en": "Insurtech",
+          "weightBp": 200
+        }
+      ]
+    },
+    {
+      "code": "pacte-avenir-2",
+      "report": "pacte-avenir-2/rapport-semestriel-au-30-06-2026.pdf",
+      "asOf": "2026-06-30",
+      "page": 11,
+      "basis": "portfolio_cost",
+      "items": [
+        {
+          "fr": "Industrie",
+          "en": "Industrials",
+          "weightBp": 2600
+        },
+        {
+          "fr": "Technologies de l'information",
+          "en": "Information technology",
+          "weightBp": 2500
+        },
+        {
+          "fr": "Soins de santé",
+          "en": "Health care",
+          "weightBp": 1600
+        },
+        {
+          "fr": "Consommation discrétionnaire",
+          "en": "Consumer discretionary",
+          "weightBp": 1200
+        },
+        {
+          "fr": "Produits financiers",
+          "en": "Financial products",
+          "weightBp": 1000
+        },
+        {
+          "fr": "Autres",
+          "en": "Other",
+          "weightBp": 1100
+        }
+      ]
+    },
+    {
+      "code": "qorval-flexible-opportunities-1",
+      "report": "qorval-flexible-opportunities-1/rapport-semestriel-au-30-06-2026.pdf",
+      "asOf": "2026-06-30",
+      "page": 11,
+      "basis": "portfolio_cost",
+      "items": [
+        {
+          "fr": "Produits Industriels",
+          "en": "Industrial products",
+          "weightBp": 2500
+        },
+        {
+          "fr": "Consommation discrétionnaire",
+          "en": "Consumer discretionary",
+          "weightBp": 1800
+        },
+        {
+          "fr": "Technologies de l'information",
+          "en": "Information technology",
+          "weightBp": 1800
+        },
+        {
+          "fr": "Soins de Santé",
+          "en": "Health care",
+          "weightBp": 1200
+        },
+        {
+          "fr": "Biens de consommation de base",
+          "en": "Consumer staples",
+          "weightBp": 1200
+        },
+        {
+          "fr": "Autres",
+          "en": "Other",
+          "weightBp": 1500
+        }
+      ]
+    }
+  ]
+}

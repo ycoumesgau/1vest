@@ -1,0 +1,37 @@
+/*
+ * BO-94 « Paramètres » (issue #213), from `bo.css` of the D3 generator (v98): placements only,
+ * in a file of its own so that the back office's shared sheet is not edited by every branch.
+ */
+.iv-input.bo-w-rate {
+  max-width: 96px;
+}
+
+/* BO-94 « Conformité » (D3 v189): at phone width the grid's rows are one column, the countries'
+ * table two (« Pays, code et section », then « Retirer »); a field in a panel takes its width. */
+.iv-sidepanel .bo-fill {
+  max-width: none;
+}
+.bo94c-narrow {
+  display: none;
+}
+@media (max-width: 599.98px) {
+  .bo94c-stack1.iv-datatable--stack tr {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .iv-datatable .bo94c-wide {
+    display: none;
+  }
+  .bo94c-narrow {
+    display: block;
+  }
+  th > .bo94c-narrow {
+    display: inline;
+  }
+}
+
+/* BO-94 « Échéance d'une demande » (D3 v209): the field and its unit on one line. */
+.bo-days {
+  display: flex;
+  align-items: center;
+  gap: var(--iv-space-2, 8px);
+}

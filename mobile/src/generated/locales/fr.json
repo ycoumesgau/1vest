@@ -1,0 +1,9 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "1vest Démo",
+    "NSFaceIDUsageDescription": "Face ID déverrouille l’application et confirme vos signatures. Votre visage reste dans votre téléphone.",
+    "NSCameraUsageDescription": "L’appareil photo sert à scanner les pièces que votre dossier demande.",
+    "NSMicrophoneUsageDescription": "Le micro sert seulement pendant un appel vidéo avec Claire ou une dictée."
+  },
+  "android": { "app_name": "1vest Démo" }
+}

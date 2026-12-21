@@ -1,0 +1,76 @@
+/* BO-51 « Historique » (D3 v201 `BO-51-historique`, its `bo.css`): the tab's local rules. */
+.bo-lede {
+  flex: 1;
+  min-width: 0;
+  max-width: 72ch;
+  margin: 0;
+  color: var(--text-muted);
+  font: 400 0.9375rem / 1.4 var(--font-text);
+}
+.bo-head .bo-headsearch {
+  flex: 0 1 320px;
+  margin-inline-start: auto;
+}
+.bo-actions--nowrap {
+  flex: none;
+  flex-wrap: nowrap;
+}
+.bo-actions--nowrap > .bo-headsearch {
+  flex: 0 0 320px;
+  margin-inline-start: 0;
+}
+.bo-actions--nowrap > .iv-button,
+.bo51h-exportform > .iv-button {
+  flex: none;
+}
+/* The export's form holds its button alone: the button sits in the row as the frame's. */
+.bo51h-exportform {
+  display: contents;
+}
+.bo-histtable td {
+  vertical-align: top;
+}
+.bo-histtable .bo51h-at {
+  width: 112px;
+}
+.bo-histtable .bo51h-by-col {
+  width: 248px;
+}
+.bo-histtable .bo51h-source {
+  width: 200px;
+}
+.bo-filters .bo51h-kind {
+  flex-basis: 240px;
+}
+.bo-filters .bo51h-by,
+.bo-filters .bo51h-period {
+  flex-basis: 200px;
+}
+/* The export's banner and note, above the filters (as BO-91's); empty, it takes no room. */
+#bo51h-export-slot:empty {
+  display: none;
+}
+/* At 390 (D3 v201 `BO-51-historique-390`): the lede on its row, then the search and « Exporter »
+   side by side, « Rechercher »; the note on the lines' numbering gives way. */
+@media (max-width: 599.98px) {
+  /* The phone's head is a column: the lede, then the row of the search and « Exporter ». */
+  .bo-head.bo51h-head {
+    align-items: stretch;
+  }
+  .bo51h-head > .bo-actions--nowrap {
+    flex: none;
+    align-self: stretch;
+    width: auto;
+    margin-inline-start: 0;
+  }
+  /* The search's form holds its field alone (`display: contents`): the field is the item. */
+  .bo-actions--nowrap > .bo-headsearch,
+  .bo-actions--nowrap > .bo-headsearch > .iv-input {
+    flex: 1 1 0;
+    width: auto;
+    min-width: 0;
+  }
+  .bo51h-note-lines {
+    display: none;
+  }
+}

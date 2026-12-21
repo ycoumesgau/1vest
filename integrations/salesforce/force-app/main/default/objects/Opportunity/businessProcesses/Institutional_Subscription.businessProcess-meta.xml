@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BusinessProcess xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Institutional_Subscription</fullName>
+    <description>The stages of foundations 7.2, one per status of an institutional subscription; rejected and cancelled close it lost.</description>
+    <isActive>true</isActive>
+    <values>
+        <fullName>Opportunity created</fullName>
+    </values>
+    <values>
+        <fullName>Invitation sent</fullName>
+    </values>
+    <values>
+        <fullName>Vehicle known</fullName>
+    </values>
+    <values>
+        <fullName>KYB in progress</fullName>
+    </values>
+    <values>
+        <fullName>Compliance approved</fullName>
+    </values>
+    <values>
+        <fullName>Signed</fullName>
+    </values>
+    <values>
+        <fullName>Closed Won</fullName>
+    </values>
+    <values>
+        <fullName>Closed Lost</fullName>
+    </values>
+</BusinessProcess>

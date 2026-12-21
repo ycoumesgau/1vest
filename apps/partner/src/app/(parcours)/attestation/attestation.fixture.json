@@ -1,0 +1,590 @@
+{
+  "view": {
+    "firm": {
+      "id": "509d4152-890b-59d9-a946-94a1f184f03e",
+      "name": "Hélianthe Patrimoine"
+    },
+    "year": 2026,
+    "signatory": {
+      "name": "Nadia Ferrand",
+      "email": "demo.mailbox+cgp-admin@example.test"
+    },
+    "draft": {
+      "id": "44a69e05-659d-5fa3-a149-7aa89af53fd1",
+      "startedOn": "2026-11-28",
+      "savedAt": "2026-11-28T08:40:00.000Z",
+      "step": 1,
+      "services": {
+        "other": null,
+        "range": false,
+        "statement": false
+      },
+      "version": 1,
+      "correctionReason": null,
+      "replaces": null
+    },
+    "versions": [],
+    "households": [
+      {
+        "id": "d259fa07-3b0f-5619-83b2-994b806ff056",
+        "name": "Margaux Delorme",
+        "grouped": false,
+        "holderId": "0c50737d-9089-5d60-9adc-bf01cf3a28c7",
+        "clients": [
+          {
+            "personId": "b7d3cdc8-51ee-56e4-92bb-fbcc14c805ae",
+            "firstNames": "Margaux",
+            "lastName": "Delorme",
+            "review": null
+          }
+        ],
+        "subscribers": {
+          "own": 1,
+          "companies": []
+        },
+        "holders": [
+          {
+            "id": "0c50737d-9089-5d60-9adc-bf01cf3a28c7",
+            "name": "Margaux Delorme",
+            "company": false,
+            "personId": "b7d3cdc8-51ee-56e4-92bb-fbcc14c805ae"
+          }
+        ],
+        "referent": {
+          "id": "1db2fef9-538e-5215-9cbd-7afa79adf616",
+          "name": "Julien Abadie"
+        },
+        "review": null
+      },
+      {
+        "id": "1e374e42-2b04-5776-89de-b00e2ee53883",
+        "name": "Rémi Castagnet",
+        "grouped": false,
+        "holderId": "46cee24c-d0cd-5225-b3ec-debcee687047",
+        "clients": [
+          {
+            "personId": "d01ac78f-4bbc-5e0a-8189-ac688a3ba2d2",
+            "firstNames": "Rémi",
+            "lastName": "Castagnet",
+            "review": null
+          }
+        ],
+        "subscribers": {
+          "own": 1,
+          "companies": []
+        },
+        "holders": [
+          {
+            "id": "46cee24c-d0cd-5225-b3ec-debcee687047",
+            "name": "Rémi Castagnet",
+            "company": false,
+            "personId": "d01ac78f-4bbc-5e0a-8189-ac688a3ba2d2"
+          }
+        ],
+        "referent": {
+          "id": "648aa4b0-3e4f-5dc6-9e1c-8504415f7d27",
+          "name": "Nadia Ferrand"
+        },
+        "review": null
+      },
+      {
+        "id": "ec7b60bc-6e28-5317-9e29-3f4c5b056327",
+        "name": "Thibault Lescure",
+        "grouped": false,
+        "holderId": "b30a4a0b-85a3-57be-b6de-fc5be46d7178",
+        "clients": [
+          {
+            "personId": "12c9d561-ea32-5cdc-88bc-857c0bdcda18",
+            "firstNames": "Thibault",
+            "lastName": "Lescure",
+            "review": {
+              "outcome": "offered_no_answer",
+              "reviewedOn": "2026-10-02",
+              "channel": "mail",
+              "report": false
+            }
+          }
+        ],
+        "subscribers": {
+          "own": 1,
+          "companies": []
+        },
+        "holders": [
+          {
+            "id": "b30a4a0b-85a3-57be-b6de-fc5be46d7178",
+            "name": "Thibault Lescure",
+            "company": false,
+            "personId": "12c9d561-ea32-5cdc-88bc-857c0bdcda18"
+          }
+        ],
+        "referent": {
+          "id": "1db2fef9-538e-5215-9cbd-7afa79adf616",
+          "name": "Julien Abadie"
+        },
+        "review": {
+          "outcome": "offered_no_answer",
+          "reviewedOn": "2026-10-02",
+          "channel": "mail",
+          "report": false,
+          "clients": ["Thibault"]
+        }
+      },
+      {
+        "id": "05e1e93f-7be1-5752-b9c5-b0f60cb0c414",
+        "name": "Albane Ravier",
+        "grouped": false,
+        "holderId": "096860ef-2add-5546-9a72-a56de444b2ff",
+        "clients": [
+          {
+            "personId": "2c3c32ca-3871-508d-839c-2d16772c1fd6",
+            "firstNames": "Albane",
+            "lastName": "Ravier",
+            "review": {
+              "outcome": "offered_declined",
+              "reviewedOn": "2026-09-05",
+              "channel": "phone",
+              "report": false
+            }
+          }
+        ],
+        "subscribers": {
+          "own": 1,
+          "companies": []
+        },
+        "holders": [
+          {
+            "id": "096860ef-2add-5546-9a72-a56de444b2ff",
+            "name": "Albane Ravier",
+            "company": false,
+            "personId": "2c3c32ca-3871-508d-839c-2d16772c1fd6"
+          }
+        ],
+        "referent": {
+          "id": "1db2fef9-538e-5215-9cbd-7afa79adf616",
+          "name": "Julien Abadie"
+        },
+        "review": {
+          "outcome": "offered_declined",
+          "reviewedOn": "2026-09-05",
+          "channel": "phone",
+          "report": false,
+          "clients": ["Albane"]
+        }
+      },
+      {
+        "id": "4faf0186-d858-5354-b7b2-5b08175fa761",
+        "name": "Léonie Barthès",
+        "grouped": false,
+        "holderId": "9ceb169c-66e0-5761-8414-89e685801320",
+        "clients": [
+          {
+            "personId": "c2ee0c30-d21d-5ce3-8720-89686701e783",
+            "firstNames": "Léonie",
+            "lastName": "Barthès",
+            "review": {
+              "outcome": "done",
+              "reviewedOn": "2026-11-24",
+              "channel": "meeting",
+              "report": false
+            }
+          }
+        ],
+        "subscribers": {
+          "own": 1,
+          "companies": []
+        },
+        "holders": [
+          {
+            "id": "9ceb169c-66e0-5761-8414-89e685801320",
+            "name": "Léonie Barthès",
+            "company": false,
+            "personId": "c2ee0c30-d21d-5ce3-8720-89686701e783"
+          }
+        ],
+        "referent": {
+          "id": "1db2fef9-538e-5215-9cbd-7afa79adf616",
+          "name": "Julien Abadie"
+        },
+        "review": {
+          "outcome": "done",
+          "reviewedOn": "2026-11-24",
+          "channel": "meeting",
+          "report": false,
+          "clients": ["Léonie"]
+        }
+      },
+      {
+        "id": "dac8dd46-28ae-5305-a915-a1c8d98c5eb3",
+        "name": "Camille Vasseur",
+        "grouped": false,
+        "holderId": "399f1abb-bedd-505b-945c-34c6b6477136",
+        "clients": [
+          {
+            "personId": "ec47997f-f19a-56e0-a863-5c3dcd5b749d",
+            "firstNames": "Camille",
+            "lastName": "Vasseur",
+            "review": {
+              "outcome": "done",
+              "reviewedOn": "2026-11-09",
+              "channel": "meeting",
+              "report": false
+            }
+          }
+        ],
+        "subscribers": {
+          "own": 1,
+          "companies": []
+        },
+        "holders": [
+          {
+            "id": "399f1abb-bedd-505b-945c-34c6b6477136",
+            "name": "Camille Vasseur",
+            "company": false,
+            "personId": "ec47997f-f19a-56e0-a863-5c3dcd5b749d"
+          }
+        ],
+        "referent": {
+          "id": "1db2fef9-538e-5215-9cbd-7afa79adf616",
+          "name": "Julien Abadie"
+        },
+        "review": {
+          "outcome": "done",
+          "reviewedOn": "2026-11-09",
+          "channel": "meeting",
+          "report": true,
+          "clients": ["Camille"]
+        }
+      },
+      {
+        "id": "0f36e6bc-14b0-51c9-9d15-1626ed6389dc",
+        "name": "Foyer Mercadier",
+        "grouped": true,
+        "holderId": "04d37969-69b3-5ce6-bfcf-2426d867770f",
+        "clients": [
+          {
+            "personId": "6366a91d-828e-5d21-af2e-996249c5a456",
+            "firstNames": "Antoine",
+            "lastName": "Mercadier",
+            "review": {
+              "outcome": "done",
+              "reviewedOn": "2026-09-18",
+              "channel": "meeting",
+              "report": false
+            }
+          },
+          {
+            "personId": "b8e33b87-7140-5a06-91ae-6a6aaa6d0d91",
+            "firstNames": "Corentin",
+            "lastName": "Mercadier",
+            "review": {
+              "outcome": "done",
+              "reviewedOn": "2026-09-18",
+              "channel": "meeting",
+              "report": false
+            }
+          }
+        ],
+        "subscribers": {
+          "own": 2,
+          "companies": []
+        },
+        "holders": [
+          {
+            "id": "72a4dccc-d4b3-5135-be36-36db643fd24f",
+            "name": "Antoine Mercadier",
+            "company": false,
+            "personId": "6366a91d-828e-5d21-af2e-996249c5a456"
+          },
+          {
+            "id": "04d37969-69b3-5ce6-bfcf-2426d867770f",
+            "name": "Corentin Mercadier",
+            "company": false,
+            "personId": "b8e33b87-7140-5a06-91ae-6a6aaa6d0d91"
+          }
+        ],
+        "referent": {
+          "id": "1db2fef9-538e-5215-9cbd-7afa79adf616",
+          "name": "Julien Abadie"
+        },
+        "review": {
+          "outcome": "done",
+          "reviewedOn": "2026-09-18",
+          "channel": "meeting",
+          "report": false,
+          "clients": ["Antoine", "Corentin"]
+        }
+      },
+      {
+        "id": "ff9d3dcd-5929-5814-88b0-79072dff153b",
+        "name": "Florent Vételay",
+        "grouped": false,
+        "holderId": "28c3a19d-c13d-5ef4-86c5-55c01c9b7a62",
+        "clients": [
+          {
+            "personId": "90c80bc2-1f7d-5621-9ae6-a7f3a1f063da",
+            "firstNames": "Florent",
+            "lastName": "Vételay",
+            "review": {
+              "outcome": "done",
+              "reviewedOn": "2026-06-30",
+              "channel": "video",
+              "report": false
+            }
+          }
+        ],
+        "subscribers": {
+          "own": 1,
+          "companies": []
+        },
+        "holders": [
+          {
+            "id": "28c3a19d-c13d-5ef4-86c5-55c01c9b7a62",
+            "name": "Florent Vételay",
+            "company": false,
+            "personId": "90c80bc2-1f7d-5621-9ae6-a7f3a1f063da"
+          }
+        ],
+        "referent": {
+          "id": "1db2fef9-538e-5215-9cbd-7afa79adf616",
+          "name": "Julien Abadie"
+        },
+        "review": {
+          "outcome": "done",
+          "reviewedOn": "2026-06-30",
+          "channel": "video",
+          "report": false,
+          "clients": ["Florent"]
+        }
+      },
+      {
+        "id": "71309ec0-8955-5d6a-9360-245e0b4796c6",
+        "name": "Foyer Santerre",
+        "grouped": true,
+        "holderId": "7f1ba399-9940-5738-aa69-d3be0dbe359c",
+        "clients": [
+          {
+            "personId": "36eca8b6-77f9-54b8-b890-b045f5cb3003",
+            "firstNames": "Olivier",
+            "lastName": "Santerre",
+            "review": {
+              "outcome": "done",
+              "reviewedOn": "2026-06-23",
+              "channel": "video",
+              "report": false
+            }
+          },
+          {
+            "personId": "9cb6cdb6-f653-58d4-a2c0-9b185c04f16d",
+            "firstNames": "Anne",
+            "lastName": "Santerre",
+            "review": {
+              "outcome": "done",
+              "reviewedOn": "2026-06-23",
+              "channel": "video",
+              "report": false
+            }
+          }
+        ],
+        "subscribers": {
+          "own": 1,
+          "companies": ["Santerre Participations SAS", "Alcyon Invest SAS"]
+        },
+        "holders": [
+          {
+            "id": "7f1ba399-9940-5738-aa69-d3be0dbe359c",
+            "name": "Olivier Santerre",
+            "company": false,
+            "personId": "36eca8b6-77f9-54b8-b890-b045f5cb3003"
+          },
+          {
+            "id": "9376d1ff-cee2-5bbf-a9b5-44b5a41806da",
+            "name": "Santerre Participations SAS",
+            "company": true,
+            "personId": null
+          },
+          {
+            "id": "5a4a74f4-b452-561a-ac85-477c063c7f93",
+            "name": "Alcyon Invest SAS",
+            "company": true,
+            "personId": null
+          }
+        ],
+        "referent": {
+          "id": "648aa4b0-3e4f-5dc6-9e1c-8504415f7d27",
+          "name": "Nadia Ferrand"
+        },
+        "review": {
+          "outcome": "done",
+          "reviewedOn": "2026-06-23",
+          "channel": "video",
+          "report": true,
+          "clients": ["Olivier", "Anne"]
+        }
+      },
+      {
+        "id": "7e8c39c2-e25a-5716-82ac-4953be88c01d",
+        "name": "Maëlle Quintrel",
+        "grouped": false,
+        "holderId": "5de81199-001a-547c-b134-5fbf99bfe4af",
+        "clients": [
+          {
+            "personId": "8aa8fb1c-a4d7-5aee-8044-7c538b327c53",
+            "firstNames": "Maëlle",
+            "lastName": "Quintrel",
+            "review": {
+              "outcome": "done",
+              "reviewedOn": "2026-05-19",
+              "channel": "phone",
+              "report": false
+            }
+          }
+        ],
+        "subscribers": {
+          "own": 1,
+          "companies": []
+        },
+        "holders": [
+          {
+            "id": "5de81199-001a-547c-b134-5fbf99bfe4af",
+            "name": "Maëlle Quintrel",
+            "company": false,
+            "personId": "8aa8fb1c-a4d7-5aee-8044-7c538b327c53"
+          }
+        ],
+        "referent": {
+          "id": "648aa4b0-3e4f-5dc6-9e1c-8504415f7d27",
+          "name": "Nadia Ferrand"
+        },
+        "review": {
+          "outcome": "done",
+          "reviewedOn": "2026-05-19",
+          "channel": "phone",
+          "report": false,
+          "clients": ["Maëlle"]
+        }
+      },
+      {
+        "id": "71b03a80-dd7f-5c9d-871d-69fef15617b7",
+        "name": "Capucine Lestrade",
+        "grouped": false,
+        "holderId": "0e4eaa26-5cbc-519a-83e6-a55fe50ac305",
+        "clients": [
+          {
+            "personId": "f3362029-dcee-5acb-9c82-c1ba57d4d6b4",
+            "firstNames": "Capucine",
+            "lastName": "Lestrade",
+            "review": {
+              "outcome": "done",
+              "reviewedOn": "2026-04-14",
+              "channel": "meeting",
+              "report": false
+            }
+          }
+        ],
+        "subscribers": {
+          "own": 1,
+          "companies": []
+        },
+        "holders": [
+          {
+            "id": "0e4eaa26-5cbc-519a-83e6-a55fe50ac305",
+            "name": "Capucine Lestrade",
+            "company": false,
+            "personId": "f3362029-dcee-5acb-9c82-c1ba57d4d6b4"
+          }
+        ],
+        "referent": {
+          "id": "648aa4b0-3e4f-5dc6-9e1c-8504415f7d27",
+          "name": "Nadia Ferrand"
+        },
+        "review": {
+          "outcome": "done",
+          "reviewedOn": "2026-04-14",
+          "channel": "meeting",
+          "report": false,
+          "clients": ["Capucine"]
+        }
+      },
+      {
+        "id": "9a46b7d3-d7ae-593c-a855-fe17b00102cb",
+        "name": "Bertille Jaouen",
+        "grouped": false,
+        "holderId": "7ab3d40d-6a44-577a-8539-d6eb88e30ca4",
+        "clients": [
+          {
+            "personId": "ec2663ac-9eac-5f33-99cf-6984c354b3fa",
+            "firstNames": "Bertille",
+            "lastName": "Jaouen",
+            "review": {
+              "outcome": "done",
+              "reviewedOn": "2026-01-14",
+              "channel": "video",
+              "report": false
+            }
+          }
+        ],
+        "subscribers": {
+          "own": 1,
+          "companies": []
+        },
+        "holders": [
+          {
+            "id": "7ab3d40d-6a44-577a-8539-d6eb88e30ca4",
+            "name": "Bertille Jaouen",
+            "company": false,
+            "personId": "ec2663ac-9eac-5f33-99cf-6984c354b3fa"
+          }
+        ],
+        "referent": {
+          "id": "648aa4b0-3e4f-5dc6-9e1c-8504415f7d27",
+          "name": "Nadia Ferrand"
+        },
+        "review": {
+          "outcome": "done",
+          "reviewedOn": "2026-01-14",
+          "channel": "video",
+          "report": false,
+          "clients": ["Bertille"]
+        }
+      }
+    ],
+    "counts": {
+      "households": 12,
+      "clients": 14,
+      "subscribers": 15,
+      "done": 8,
+      "declined": 1,
+      "noAnswer": 1,
+      "none": 2
+    },
+    "pending": [],
+    "computedOn": "2026-12-01",
+    "advisers": [
+      {
+        "id": "648aa4b0-3e4f-5dc6-9e1c-8504415f7d27",
+        "name": "Nadia Ferrand"
+      },
+      {
+        "id": "1db2fef9-538e-5215-9cbd-7afa79adf616",
+        "name": "Julien Abadie"
+      }
+    ]
+  },
+  "list": {
+    "toSend": 2026,
+    "years": [
+      {
+        "year": 2026,
+        "draft": {
+          "startedOn": "2026-11-28",
+          "households": 12,
+          "none": 2,
+          "version": 1,
+          "correctionReason": null
+        },
+        "toStart": null,
+        "versions": []
+      }
+    ]
+  }
+}

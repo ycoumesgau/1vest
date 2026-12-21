@@ -1,0 +1,192 @@
+/* The guided journeys on a page (PRD 50, DL-01 to DL-16). `journeys.css` holds D0's rules as
+   published (v120 to v126); its specimens place the card, the pill, the frame and the relays
+   inside a drawn frame (`iv-guidestage`). Here, the same pieces on a real page: fixed to the
+   viewport, in the layers the kit already uses (a modal's scrim at 20, the toasts at 30).
+   Tokens only. */
+
+/* DL-04: the frame around the whole page while a journey runs. Decoration: it takes no click. */
+.iv-journeyframe.iv-journeyframe--page {
+  position: fixed;
+  inset: 0;
+  z-index: 26;
+}
+
+/* DL-06: the card at the bottom right, under a modal's scrim (the card folds into the pill
+   when a modal opens, D0 v120); the pill stays above it. */
+.iv-guidedock {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 15;
+  max-width: calc(100vw - 48px);
+  max-height: calc(100dvh - 48px);
+  overflow-y: auto;
+}
+.iv-guidedock.iv-guidedock--pill {
+  z-index: 21;
+}
+.iv-guidedock > .iv-guidecard {
+  max-width: none;
+}
+/* At phone width, the card is the bottom sheet (`iv-guidecard--sheet`) or the bar pill: full width,
+   flush with the bottom of the viewport (D0 v120, « Feuille du bas, ouverte · 390 px »). */
+.iv-compact .iv-guidedock,
+.iv-guidedock:has(> .iv-guidecard--sheet),
+.iv-guidedock:has(.iv-guidepill--bar) {
+  right: 0;
+  left: 0;
+  bottom: 0;
+  max-width: none;
+}
+.iv-compact .iv-guidedock.iv-guidedock--pill:not(:has(.iv-guidepill--bar)) {
+  right: 12px;
+  left: auto;
+  bottom: 16px;
+}
+.iv-guidepill.iv-guidepill--hidden {
+  box-shadow: var(--elevation-2);
+}
+
+/* DL-07: the bubble's target, drawn over the page at the target's box (the bubble is placed
+   from it by `journeys.css`'s modifiers). The target keeps its clicks. */
+.iv-guidetarget.iv-guidetarget--over {
+  position: absolute;
+  z-index: 14;
+  pointer-events: none;
+}
+.iv-guidetarget--over > .iv-guidebubble {
+  pointer-events: auto;
+}
+
+/* DL-09: the relays take the whole screen, over everything but the toasts. */
+.iv-guiderelay.iv-guiderelay--screen,
+.iv-guiderelay--screen {
+  position: fixed;
+  inset: 0;
+  z-index: 28;
+  height: auto;
+  border-radius: 0;
+  box-shadow: none;
+}
+.iv-guiderelay--app.iv-guiderelay--still {
+  height: auto;
+}
+.iv-guiderelay--role {
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: var(--scrim);
+}
+.iv-guiderelay--role > .iv-guiderole {
+  width: min(560px, 100%);
+  padding: 16px;
+  border-radius: var(--radius-12);
+  background: var(--surface-raised);
+  box-shadow: var(--elevation-3);
+}
+
+/* Hooks D0 v125 writes on the diagram (its title group, the core's host), drawn by the rules
+   of their children and of `.iv-ecosys__host`. */
+.iv-ecosys__title,
+.iv-ecosys__host.iv-ecosys__host--core {
+  text-anchor: middle;
+}
+
+/* DL-16: classes D0 writes as hooks and draws with the base rule: a journey to play, and the
+   state of one that cannot start now (another visitor plays it, or it was played). */
+.iv-journeycard__state.iv-journeycard__state--off {
+  color: var(--text-muted);
+}
+.iv-journeycard.iv-journeycard--play {
+  position: relative;
+}
+
+/* DL-05: the banner in a journey, its guide menu under the button. */
+.iv-demobanner__guidewrap {
+  position: relative;
+  display: inline-flex;
+}
+.iv-demobanner__guidewrap > .iv-guidemenu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 6;
+  width: 380px;
+  max-width: calc(100vw - 24px);
+  min-width: 0;
+  color: var(--text);
+  text-align: start;
+}
+.iv-demobanner__jwho {
+  font-weight: 400;
+}
+.iv-demobanner__quit {
+  min-height: var(--target-touch);
+}
+
+/* The guide menu stays inside the window at every width: under 900 px it is a sheet the width of
+   the banner (the button sits anywhere in the wrapped banner, so the menu hangs from the banner,
+   not from the button). */
+@media (max-width: 899.98px) {
+  .iv-demobanner {
+    position: relative;
+  }
+  /* `.iv-demobanner__guidewrap` is set `position: relative` again by identity.css (D0 v147,
+     loaded after this file): the doubled class wins, or the sheet shrinks to the button's width. */
+  .iv-demobanner.iv-demobanner .iv-demobanner__guidewrap {
+    position: static;
+  }
+  .iv-demobanner.iv-demobanner .iv-demobanner__guidewrap > .iv-guidemenu {
+    top: 100%;
+    right: 8px;
+    left: 8px;
+    width: auto;
+    box-sizing: border-box;
+    max-width: calc(100vw - 16px);
+    max-height: calc(100dvh - 96px);
+    overflow-y: auto;
+  }
+}
+
+/* D0 v137: the guide in the corner the visitor chose. The drop zones are drawn over the page
+   (fixed, under the card); the dock lets the card out while it moves or settles, as it scrolls a
+   tall card otherwise. At phone width, the bar and the sheet at the top of the viewport. */
+.iv-guidedrop {
+  position: fixed;
+}
+/* The pill is above a modal's scrim (the DIC viewer, 8 December): its corners and itself too,
+   the pill over them while it moves. */
+.iv-guidedrop.iv-guidedrop--pill {
+  z-index: 21;
+}
+.iv-guidedock.iv-guidedock--pill:has(.is-dragging) {
+  z-index: 22;
+}
+.iv-guidedock:has(.is-dragging, .is-settling) {
+  overflow: visible;
+}
+.iv-guidedock.iv-guidedock[data-corner="top"] {
+  top: 0;
+  bottom: auto;
+}
+/* The card's head and the pill follow a finger too, rather than scroll the page, and a drag
+   selects no text on its way. */
+.iv-guidecard:not(.iv-guidecard--sheet) > .iv-guidecard__head,
+.iv-guidepill:not(.iv-guidepill--hidden) {
+  touch-action: none;
+  user-select: none;
+}
+.iv-guidepill.iv-guidepill--bar[data-corner="top"] {
+  border-radius: 0 0 var(--radius-12) var(--radius-12);
+  box-shadow: 0 4px 12px rgba(0, 20, 38, 0.18);
+}
+
+/* DL-06's sample piece: « Exemple de démonstration » is wider than a short name, so the name's
+   column keeps the chip's width and « Déposer l'exemple » goes under it when the card is too
+   narrow, never over the chip (owner's test of 16/12/2026). */
+.iv-guidecard__piece {
+  flex-wrap: wrap;
+}
+.iv-guidecard__piece > span {
+  min-width: fit-content;
+}

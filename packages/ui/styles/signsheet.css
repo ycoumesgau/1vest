@@ -1,0 +1,31 @@
+/* D0 v103 (01/12/2026, #458): the phone's signing sheet, its note, its waiting state and its busy button.
+   Copied from `docs/design/frames/kit-d0-v103/css-added-v103.css.txt` until a D0 copy carries them. */
+.iv-signsheet__note {
+  margin: 0;
+  color: var(--text-muted);
+  font: 400 0.8125rem / 1.385 var(--font-text);
+  text-align: center;
+}
+.iv-signsheet__status {
+  margin: 0;
+  color: var(--text-muted);
+  font: 400 0.875rem / 1.43 var(--font-text);
+}
+.iv-signsheet .iv-button[aria-busy="true"] {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.iv-signsheet .iv-button--primary[aria-busy="true"] {
+  border-color: var(--action-primary);
+  background: var(--action-primary);
+  color: transparent;
+  cursor: progress;
+}
+.iv-signsheet .iv-button--tertiary[aria-disabled="true"] {
+  border-color: transparent;
+  background: transparent;
+  color: var(--text-disabled);
+  box-shadow: none;
+}

@@ -1,0 +1,522 @@
+1 met advised fr {"amount":"2000000","minimum":"2000000","class":"A"}
+  source: Ordre : 20 000 €. Minimum de la part A : 20 000 €.
+1 met advised en {"amount":"2000000","minimum":"2000000","class":"A"}
+  source: Order: €20,000. Minimum of class A: €20,000.
+1 met advised fr {"amount":"2000000","class":"A"}
+  source: Ordre : 20 000 €. La part A n’a pas de minimum.
+1 met advised en {"amount":"2000000","class":"A"}
+  source: Order: €20,000. Class A has no minimum.
+1 below advised fr {"amount":"1999950","minimum":"2000000","class":"A"}
+  source: Ordre : 19 999,50 €. Minimum de la part A : 20 000 €.
+  block: Le montant est sous le minimum de la part. Cette ligne ne se coche pas : elle se corrige, ou une demande est ouverte.
+1 below advised en {"amount":"1999950","minimum":"2000000","class":"A"}
+  source: Order: €19,999.50. Minimum of class A: €20,000.
+  block: The amount is below the class’s minimum. This line cannot be ticked: it is corrected, or a request is opened.
+1 minimum_unknown advised fr {"amount":"2000000","units":"658","class":"A"}
+  source: Ordre : 20 000 €. Minimum de la part A : 658 parts, sans valeur liquidative publiée.
+  block: Le minimum de la part est en parts et la part n’a pas encore de valeur liquidative : le montant ne peut pas être vérifié. Cette ligne ne se coche pas : elle se vérifie d’elle-même dès qu’une valeur liquidative est publiée ou saisie.
+1 minimum_unknown advised en {"amount":"2000000","units":"658","class":"A"}
+  source: Order: €20,000. Minimum of class A: 658 units, with no NAV published.
+  block: The class’s minimum is in units and the class has no NAV yet: the amount cannot be checked. This line cannot be ticked: it checks itself as soon as a NAV is published or entered.
+1 minimum_unknown advised fr {"amount":"2000000","units":"1","class":"D"}
+  source: Ordre : 20 000 €. Minimum de la part D : 1 part, sans valeur liquidative publiée.
+  block: Le minimum de la part est en parts et la part n’a pas encore de valeur liquidative : le montant ne peut pas être vérifié. Cette ligne ne se coche pas : elle se vérifie d’elle-même dès qu’une valeur liquidative est publiée ou saisie.
+1 minimum_unknown advised en {"amount":"2000000","units":"1","class":"D"}
+  source: Order: €20,000. Minimum of class D: 1 unit, with no NAV published.
+  block: The class’s minimum is in units and the class has no NAV yet: the amount cannot be checked. This line cannot be ticked: it checks itself as soon as a NAV is published or entered.
+1 met advised fr {"amount":"30000000","minimum":"25000000","units":"1","nav":"250000.000000","navDate":"2026-11-13","class":"D"}
+  source: Ordre : 300 000 €. Minimum de la part D : 1 part, soit 250 000,00 € à la dernière valeur liquidative, 250 000,00 € au 13/11/2026.
+1 met advised en {"amount":"30000000","minimum":"25000000","units":"1","nav":"250000.000000","navDate":"2026-11-13","class":"D"}
+  source: Order: €300,000. Minimum of class D: 1 unit, that is €250,000.00 at the last NAV, €250,000.00 on 13/11/2026.
+1 met advised fr {"amount":"10000000","minimum":"9870000","units":"658","nav":"150.000000","navDate":"2026-11-13","class":"A"}
+  source: Ordre : 100 000 €. Minimum de la part A : 658 parts, soit 98 700,00 € à la dernière valeur liquidative, 150,00 € au 13/11/2026.
+1 met advised en {"amount":"10000000","minimum":"9870000","units":"658","nav":"150.000000","navDate":"2026-11-13","class":"A"}
+  source: Order: €100,000. Minimum of class A: 658 units, that is €98,700.00 at the last NAV, €150.00 on 13/11/2026.
+1 below advised fr {"amount":"5000000","minimum":"9870000","units":"658","nav":"150.000000","navDate":"2026-11-13","class":"A"}
+  source: Ordre : 50 000 €. Minimum de la part A : 658 parts, soit 98 700,00 € à la dernière valeur liquidative, 150,00 € au 13/11/2026.
+  block: Le montant est sous le minimum de la part. Cette ligne ne se coche pas : l’ordre se corrige, ou une demande est ouverte.
+1 below advised en {"amount":"5000000","minimum":"9870000","units":"658","nav":"150.000000","navDate":"2026-11-13","class":"A"}
+  source: Order: €50,000. Minimum of class A: 658 units, that is €98,700.00 at the last NAV, €150.00 on 13/11/2026.
+  block: The amount is below the class’s minimum. This line cannot be ticked: the order is corrected, or a request is opened.
+1 met advised fr {"amount":"5000000","minimum":"9870000","units":"658","nav":"150.000000","navDate":"2026-11-13","basis":"cumulated","heldUnits":"400.5","class":"A"}
+  source: Ordre : 50 000 €. Minimum de la part A : 658 parts, soit 98 700,00 € à la dernière valeur liquidative, 150,00 € au 13/11/2026. Déjà souscrit : 400,5 parts.
+1 met advised en {"amount":"5000000","minimum":"9870000","units":"658","nav":"150.000000","navDate":"2026-11-13","basis":"cumulated","heldUnits":"400.5","class":"A"}
+  source: Order: €50,000. Minimum of class A: 658 units, that is €98,700.00 at the last NAV, €150.00 on 13/11/2026. Already subscribed: 400.5 units.
+1 below advised fr {"amount":"1000000","minimum":"9870000","units":"658","nav":"150.000000","navDate":"2026-11-13","basis":"cumulated","heldUnits":"0","class":"A"}
+  source: Ordre : 10 000 €. Minimum de la part A : 658 parts, soit 98 700,00 € à la dernière valeur liquidative, 150,00 € au 13/11/2026. Déjà souscrit : 0 part.
+  block: Le montant est sous le minimum de la part. Cette ligne ne se coche pas : l’ordre se corrige, ou une demande est ouverte.
+1 below advised en {"amount":"1000000","minimum":"9870000","units":"658","nav":"150.000000","navDate":"2026-11-13","basis":"cumulated","heldUnits":"0","class":"A"}
+  source: Order: €10,000. Minimum of class A: 658 units, that is €98,700.00 at the last NAV, €150.00 on 13/11/2026. Already subscribed: 0 units.
+  block: The amount is below the class’s minimum. This line cannot be ticked: the order is corrected, or a request is opened.
+1 met advised fr {"amount":"500000","minimum":"9870000","units":"658","nav":"150.123456","navDate":"2026-11-13","basis":"initial","class":"A"}
+  source: Ordre : 5 000 €. Minimum de la part A : 658 parts, soit 98 700,00 € à la dernière valeur liquidative, 150,123456 € au 13/11/2026, pour la première souscription ; le client détient déjà la part.
+1 met advised en {"amount":"500000","minimum":"9870000","units":"658","nav":"150.123456","navDate":"2026-11-13","basis":"initial","class":"A"}
+  source: Order: €5,000. Minimum of class A: 658 units, that is €98,700.00 at the last NAV, €150.123456 on 13/11/2026, for the first subscription; the client already holds the class.
+2 not_on_the_platform advised fr {"class":"A","channel":"advised","holder":"person","routes":"securities_account,pea_pme"}
+  source: Données du fonds : part A, particulier, canal conseillé. Modes de détention : compte-titres et PEA-PME, sans nominatif pur.
+  block: La plateforme n’enregistre des parts qu’au nominatif pur, et la part A ne le prévoit plus. Cette ligne ne se coche pas : elle se vérifie de nouveau quand « Nominatif pur » est recoché sur la part.
+2 not_on_the_platform advised en {"class":"A","channel":"advised","holder":"person","routes":"securities_account,pea_pme"}
+  source: Fund data: class A, retail, advised channel. Holding routes: securities account and PEA-PME, without pure registered form.
+  block: The platform records units only in pure registered form, and class A no longer provides it. This line cannot be ticked: it checks again once « Pure registered » is ticked on the class again.
+2 not_on_the_platform advised fr {"class":"A","channel":"advised","holder":"legal_entity","routes":"securities_account"}
+  source: Données du fonds : part A, personne morale, canal conseillé. Modes de détention : compte-titres, sans nominatif pur.
+  block: La plateforme n’enregistre des parts qu’au nominatif pur, et la part A ne le prévoit plus. Cette ligne ne se coche pas : elle se vérifie de nouveau quand « Nominatif pur » est recoché sur la part.
+2 not_on_the_platform advised en {"class":"A","channel":"advised","holder":"legal_entity","routes":"securities_account"}
+  source: Fund data: class A, legal person, advised channel. Holding routes: securities account, without pure registered form.
+  block: The platform records units only in pure registered form, and class A no longer provides it. This line cannot be ticked: it checks again once « Pure registered » is ticked on the class again.
+2 not_on_the_platform advised fr {"class":"B","channel":"advised","holder":"person","subscribers":"management_team"}
+  source: Données du fonds.
+  block: La part B ne se souscrit pas sur la plateforme. Cette ligne ne se coche pas : elle se corrige, ou une demande est ouverte.
+2 not_on_the_platform advised en {"class":"B","channel":"advised","holder":"person","subscribers":"management_team"}
+  source: Fund data.
+  block: Class B is not subscribed on the platform. This line cannot be ticked: it is corrected, or a request is opened.
+1 missing advised fr {"minimum":"2000000","class":"A"}
+  source: Ordre, données du fonds.
+  block: L’ordre n’a pas de montant. Cette ligne ne se coche pas : elle se corrige, ou une demande est ouverte.
+1 missing advised en {"minimum":"2000000","class":"A"}
+  source: Order, fund data.
+  block: The order has no amount. This line cannot be ticked: it is corrected, or a request is opened.
+1 met advised fr {"amount":"500000","minimum":"2000000","basis":"initial","class":"A"}
+  source: Ordre : 5 000 €. Minimum de la part A : 20 000 €, pour la première souscription ; le client détient déjà la part.
+1 met advised en {"amount":"500000","minimum":"2000000","basis":"initial","class":"A"}
+  source: Order: €5,000. Minimum of class A: €20,000, for the first subscription; the client already holds the class.
+1 met advised fr {"amount":"500000","minimum":"2000000","basis":"cumulated","class":"A"}
+  source: Ordre : 5 000 €. Minimum de la part A : 20 000 € souscrits au total dans le fonds, atteint avec cet ordre.
+1 met advised en {"amount":"500000","minimum":"2000000","basis":"cumulated","class":"A"}
+  source: Order: €5,000. Minimum of class A: €20,000 subscribed in total in the fund, reached with this order.
+1 below_access_floor advised fr {"amount":"5000000","minimum":"10000000","class":"I"}
+  source: Ordre : 50 000 €. Minimum du fonds pour une première souscription d’un client non professionnel : 100 000 €.
+  block: Le montant est sous le minimum du fonds pour un client non professionnel. Cette ligne ne se coche pas : elle se corrige, ou une demande est ouverte.
+1 below_access_floor advised en {"amount":"5000000","minimum":"10000000","class":"I"}
+  source: Order: €50,000. Fund minimum for a first subscription by a non-professional client: €100,000.
+  block: The amount is below the fund’s minimum for a non-professional client. This line cannot be ticked: it is corrected, or a request is opened.
+2 met advised fr {"class":"A","channel":"advised","eligibility":"retail"}
+  source: Données du fonds : part A, particulier, canal conseillé.
+2 met advised en {"class":"A","channel":"advised","eligibility":"retail"}
+  source: Fund data: class A, retail, advised channel.
+2 not_eligible advised fr {"class":"I","channel":"advised","eligibility":"pro"}
+  source: Données du fonds.
+  block: La part I n’est pas ouverte aux particuliers. Cette ligne ne se coche pas : elle se corrige, ou une demande est ouverte.
+2 not_eligible advised en {"class":"I","channel":"advised","eligibility":"pro"}
+  source: Fund data.
+  block: Class I is not open to retail investors. This line cannot be ticked: it is corrected, or a request is opened.
+2 met advised fr {"class":"A","channel":"advised","holder":"legal_entity","subscribers":"natural_person,legal_person"}
+  source: Données du fonds : part A, personne morale, canal conseillé.
+2 met advised en {"class":"A","channel":"advised","holder":"legal_entity","subscribers":"natural_person,legal_person"}
+  source: Fund data: class A, legal person, advised channel.
+2 holder_kind advised fr {"class":"E","channel":"advised","holder":"person","subscribers":"insurer"}
+  source: Données du fonds.
+  block: La part E n’est pas ouverte à ce souscripteur. Cette ligne ne se coche pas : elle se corrige, ou une demande est ouverte.
+2 holder_kind advised en {"class":"E","channel":"advised","holder":"person","subscribers":"insurer"}
+  source: Fund data.
+  block: Class E is not open to this subscriber. This line cannot be ticked: it is corrected, or a request is opened.
+2 not_eligible institutional fr {"class":"R","channel":"institutional","subscribers":"natural_person"}
+  source: Données du fonds.
+  block: La part R n’est pas ouverte aux personnes morales. Cette ligne ne se coche pas : elle se corrige, ou une demande est ouverte.
+2 not_eligible institutional en {"class":"R","channel":"institutional","subscribers":"natural_person"}
+  source: Fund data.
+  block: Class R is not open to legal persons. This line cannot be ticked: it is corrected, or a request is opened.
+2 professional_only advised fr {"class":"A","channel":"advised","subscribers":"natural_person,legal_person"}
+  source: Données du fonds.
+  block: La part A est réservée aux clients professionnels. Cette ligne ne se coche pas : elle se corrige, ou une demande est ouverte.
+2 professional_only advised en {"class":"A","channel":"advised","subscribers":"natural_person,legal_person"}
+  source: Fund data.
+  block: Class A is reserved to professional clients. This line cannot be ticked: it is corrected, or a request is opened.
+2 not_on_the_platform advised fr {"class":"C","channel":"advised","subscribers":"insurer"}
+  source: Données du fonds.
+  block: La part C ne se souscrit pas sur la plateforme. Cette ligne ne se coche pas : elle se corrige, ou une demande est ouverte.
+2 not_on_the_platform advised en {"class":"C","channel":"advised","subscribers":"insurer"}
+  source: Fund data.
+  block: Class C is not subscribed on the platform. This line cannot be ticked: it is corrected, or a request is opened.
+3 open advised fr {"status":"open","nextDealing":"2026-11-10T14:41:00.000Z","dealingDate":"2026-12-03"}
+  source: Fonds ouvert. Prochaine centralisation : 03/12/2026.
+3 open advised en {"status":"open","nextDealing":"2026-11-10T14:41:00.000Z","dealingDate":"2026-12-03"}
+  source: Fund open. Next dealing date: 03/12/2026.
+3 open_no_rule advised fr {"status":"open"}
+  source: Fonds ouvert. Ses documents ne fixent pas de date de centralisation.
+3 open_no_rule advised en {"status":"open"}
+  source: Fund open. Its documents set no dealing date.
+3 closed advised fr {"status":"closed"}
+  source: Données du fonds.
+  block: Le fonds n’est pas ouvert aux souscriptions. Cette ligne ne se coche pas : elle se corrige, ou une demande est ouverte.
+3 closed advised en {"status":"closed"}
+  source: Fund data.
+  block: The fund is not open to subscriptions. This line cannot be ticked: it is corrected, or a request is opened.
+4 paper advised fr {"signedAt":"2026-11-10T14:41:00.000Z"}
+  source: Bulletin papier signé le 10/11/2026 : la lecture n’est pas enregistrée.
+4 paper advised en {"signedAt":"2026-11-10T14:41:00.000Z"}
+  source: Paper form signed on 10/11/2026: the reading is not recorded.
+4 not_signed advised fr {"kidOpenedAt":"2026-11-10T14:41:00.000Z"}
+  source: Version et heure enregistrées sur la souscription.
+  block: Aucune signature ne porte sur l’ordre tel qu’il est : les lectures se jugent à la signature. Cette ligne ne se coche pas : elle se corrige, ou une demande est ouverte.
+4 not_signed advised en {"kidOpenedAt":"2026-11-10T14:41:00.000Z"}
+  source: Version and time stored on the subscription.
+  block: No signature covers the order as it stands: the readings are judged at the signature. This line cannot be ticked: it is corrected, or a request is opened.
+4 not_signed advised fr {}
+  source: Version et heure enregistrées sur la souscription.
+  block: Aucune signature ne porte sur l’ordre tel qu’il est : les lectures se jugent à la signature. Cette ligne ne se coche pas : elle se corrige, ou une demande est ouverte.
+4 not_signed advised en {}
+  source: Version and time stored on the subscription.
+  block: No signature covers the order as it stands: the readings are judged at the signature. This line cannot be ticked: it is corrected, or a request is opened.
+4 read advised fr {"orderAt":"2026-11-10T14:41:00.000Z","kidOpenedAt":"2026-11-10T14:41:00.000Z","kidVersion":"2026-02","regulationVersion":"2d17212d-0af2-5f19-907a-099ba93f3c85","regulationReadAt":"2026-11-10T14:41:00.000Z","formReadAt":"2026-11-10T14:41:00.000Z","signedAt":"2026-11-10T14:41:00.000Z"}
+  source: Document d’informations clés, version de 02/2026 : ouvert le 10/11/2026 à 15:41, avant l’ordre saisi à 15:41. Règlement : lu à 15:41. Bulletin de souscription : lu à 15:41. Signature à 15:41.
+4 read advised en {"orderAt":"2026-11-10T14:41:00.000Z","kidOpenedAt":"2026-11-10T14:41:00.000Z","kidVersion":"2026-02","regulationVersion":"2d17212d-0af2-5f19-907a-099ba93f3c85","regulationReadAt":"2026-11-10T14:41:00.000Z","formReadAt":"2026-11-10T14:41:00.000Z","signedAt":"2026-11-10T14:41:00.000Z"}
+  source: Key information document, version of 02/2026: opened on 10/11/2026 at 15:41, before the order entered at 15:41. Fund regulations: read at 15:41. Subscription form: read at 15:41. Signature at 15:41.
+4 read advised fr {"orderAt":"2026-11-10T14:41:00.000Z","given":"kid,regulation","kidOpenedAt":"2026-11-10T14:41:00.000Z","kidReadAt":"2026-11-10T14:41:00.000Z","kidVersion":"2026-02","regulationVersion":"2d17212d-0af2-5f19-907a-099ba93f3c85","regulationEdition":"2026-10","regulationReadAt":"2026-11-10T14:41:00.000Z","formReadAt":"2026-11-10T14:41:00.000Z","signedAt":"2026-11-10T14:41:00.000Z"}
+  source: Document d’informations clés, version de 02/2026 : lu le 10/11/2026 à 15:41, avant l’ordre saisi à 15:41. Règlement, version de 10/2026 : lu à 15:41. Bulletin de souscription : lu à 15:41. Signature à 15:41.
+4 read advised en {"orderAt":"2026-11-10T14:41:00.000Z","given":"kid,regulation","kidOpenedAt":"2026-11-10T14:41:00.000Z","kidReadAt":"2026-11-10T14:41:00.000Z","kidVersion":"2026-02","regulationVersion":"2d17212d-0af2-5f19-907a-099ba93f3c85","regulationEdition":"2026-10","regulationReadAt":"2026-11-10T14:41:00.000Z","formReadAt":"2026-11-10T14:41:00.000Z","signedAt":"2026-11-10T14:41:00.000Z"}
+  source: Key information document, version of 02/2026: read on 10/11/2026 at 15:41, before the order entered at 15:41. Fund regulations, version of 10/2026: read at 15:41. Subscription form: read at 15:41. Signature at 15:41.
+4 not_read advised fr {"orderAt":"2026-11-10T14:41:00.000Z","kidOpenedAt":"2026-11-10T14:41:00.000Z","signedAt":"2026-11-10T14:41:00.000Z"}
+  source: Document d’informations clés : ouvert le 10/11/2026 à 15:41, avant l’ordre saisi à 15:41. Bulletin de souscription : pas lu avant la signature. Signature à 15:41.
+  block: Un document n’est pas lu avant la signature. Cette ligne ne se coche pas : le porteur lit et signe à nouveau, ou une demande est ouverte.
+4 not_read advised en {"orderAt":"2026-11-10T14:41:00.000Z","kidOpenedAt":"2026-11-10T14:41:00.000Z","signedAt":"2026-11-10T14:41:00.000Z"}
+  source: Key information document: opened on 10/11/2026 at 15:41, before the order entered at 15:41. Subscription form: not read before the signature. Signature at 15:41.
+  block: A document was not read before the signature. This line is not ticked: the holder reads and signs again, or a request is opened.
+4 not_read advised fr {"orderAt":"2026-11-10T14:41:00.000Z","given":"kid,regulation","kidOpenedAt":"2026-11-10T14:41:00.000Z","kidVersion":"2026-02","formReadAt":"2026-11-10T14:41:00.000Z","signedAt":"2026-11-10T14:41:00.000Z"}
+  source: Document d’informations clés, version de 02/2026 : ouvert le 10/11/2026 à 15:41, avant l’ordre saisi à 15:41. Pas lu jusqu’au bout avant la signature. Règlement : pas lu avant la signature. Bulletin de souscription : lu à 15:41. Signature à 15:41.
+  block: Un document n’est pas lu avant la signature. Cette ligne ne se coche pas : le porteur lit et signe à nouveau, ou une demande est ouverte.
+4 not_read advised en {"orderAt":"2026-11-10T14:41:00.000Z","given":"kid,regulation","kidOpenedAt":"2026-11-10T14:41:00.000Z","kidVersion":"2026-02","formReadAt":"2026-11-10T14:41:00.000Z","signedAt":"2026-11-10T14:41:00.000Z"}
+  source: Key information document, version of 02/2026: opened on 10/11/2026 at 15:41, before the order entered at 15:41. Not read to its end before the signature. Fund regulations: not read before the signature. Subscription form: read at 15:41. Signature at 15:41.
+  block: A document was not read before the signature. This line is not ticked: the holder reads and signs again, or a request is opened.
+5 paper advised fr {"signedAt":"2026-11-10T14:41:00.000Z"}
+  source: Bulletin papier signé le 10/11/2026 : il porte les déclarations.
+5 paper advised en {"signedAt":"2026-11-10T14:41:00.000Z"}
+  source: Paper form signed on 10/11/2026: it carries the declarations.
+5 accepted advised fr {"count":"6","from":"2026-11-10T14:41:00.000Z","to":"2026-11-10T14:41:00.000Z"}
+  source: Déclarations : 6 sur 6, acceptées le 10/11/2026 à 15:41.
+5 accepted advised en {"count":"6","from":"2026-11-10T14:41:00.000Z","to":"2026-11-10T14:41:00.000Z"}
+  source: Declarations: 6 of 6, accepted on 10/11/2026 at 15:41.
+5 missing advised fr {"count":"4","missing":"risks,costs"}
+  source: Déclarations : 4 sur 6 acceptées.
+  block: 2 groupes de déclarations ne sont pas acceptés par le porteur. Cette ligne ne se coche pas : elle se corrige, ou une demande est ouverte.
+5 missing advised en {"count":"4","missing":"risks,costs"}
+  source: Declarations: 4 of 6 accepted.
+  block: 2 groups of declarations are not accepted by the holder. This line cannot be ticked: it is corrected, or a request is opened.
+5 missing advised fr {"count":"5","missing":"risks"}
+  source: Déclarations : 5 sur 6 acceptées.
+  block: Un groupe de déclarations n’est pas accepté par le porteur. Cette ligne ne se coche pas : elle se corrige, ou une demande est ouverte.
+5 missing advised en {"count":"5","missing":"risks"}
+  source: Declarations: 5 of 6 accepted.
+  block: One group of declarations is not accepted by the holder. This line cannot be ticked: it is corrected, or a request is opened.
+6 electronic advised fr {"method":"email_code","signedAt":"2026-11-10T14:41:00.000Z","signatory":"C. V"}
+  source: Signature électronique de C. V, le 10/11/2026 à 15:41.
+6 electronic advised en {"method":"email_code","signedAt":"2026-11-10T14:41:00.000Z","signatory":"C. V"}
+  source: Electronic signature of C. V, on 10/11/2026 at 15:41.
+6 electronic advised fr {"method":"email_code","signedAt":"2026-11-10T14:41:00.000Z"}
+  source: Signature électronique le 10/11/2026 à 15:41.
+6 electronic advised en {"method":"email_code","signedAt":"2026-11-10T14:41:00.000Z"}
+  source: Electronic signature on 10/11/2026 at 15:41.
+6 paper advised fr {"method":"offline_paper","signedAt":"2026-11-10T14:41:00.000Z"}
+  source: Bulletin papier signé à la main le 10/11/2026.
+6 paper advised en {"method":"offline_paper","signedAt":"2026-11-10T14:41:00.000Z"}
+  source: Paper form signed by hand on 10/11/2026.
+6 missing advised fr {}
+  source: Signature : mode et heure, ou le bulletin papier.
+  block: Le bulletin n’est pas signé. Cette ligne ne se coche pas : elle se corrige, ou une demande est ouverte.
+6 missing advised en {}
+  source: Signature: method and time, or the paper form.
+  block: No signature covers the order as it stands: the readings are judged at the signature. This line cannot be ticked: it is corrected, or a request is opened.
+6 stale advised fr {}
+  source: Signature : mode et heure, ou le bulletin papier.
+  block: La signature ne porte plus sur l’ordre tel qu’il est. Cette ligne ne se coche pas : elle se corrige, ou une demande est ouverte.
+6 stale advised en {}
+  source: Signature: method and time, or the paper form.
+  block: The signature no longer covers the order as it stands. This line cannot be ticked: it is corrected, or a request is opened.
+7 attested advised fr {"at":"2026-11-10T14:41:00.000Z","by":"Julien Abadie"}
+  source: Canal conseillé : attestation et rapport d’adéquation déposés par Julien Abadie le 10/11/2026.
+7 attested advised en {"at":"2026-11-10T14:41:00.000Z","by":"Julien Abadie"}
+  source: Advised channel: suitability attestation and report filed by Julien Abadie on 10/11/2026.
+7 attested advised fr {"at":"2026-11-10T14:41:00.000Z"}
+  source: Canal conseillé : attestation et rapport d’adéquation déposés le 10/11/2026.
+7 attested advised en {"at":"2026-11-10T14:41:00.000Z"}
+  source: Advised channel: suitability attestation and report filed on 10/11/2026.
+7 not_attested advised fr {}
+  source: Adéquation : attestation et rapport (conseillé), résultat du test (direct).
+  block: L’attestation et le rapport d’adéquation du conseiller ne sont pas déposés. Cette ligne ne se coche pas : elle se corrige, ou une demande est ouverte.
+7 not_attested advised en {}
+  source: Suitability: attestation and report (advised), test result (direct).
+  block: The adviser’s suitability attestation and report are not filed. This line cannot be ticked: it is corrected, or a request is opened.
+7 test direct fr {"result":"appropriate","at":"2026-11-10T14:41:00.000Z"}
+  source: Canal direct : test du caractère approprié passé le 10/11/2026.
+7 test direct en {"result":"appropriate","at":"2026-11-10T14:41:00.000Z"}
+  source: Direct channel: appropriateness test passed on 10/11/2026.
+7 test direct fr {"result":"warning","at":"2026-11-10T14:41:00.000Z","acknowledgedAt":"2026-11-10T14:41:00.000Z"}
+  source: Canal direct : test du caractère approprié le 10/11/2026, avertissement lu et accepté le 10/11/2026.
+7 test direct en {"result":"warning","at":"2026-11-10T14:41:00.000Z","acknowledgedAt":"2026-11-10T14:41:00.000Z"}
+  source: Direct channel: appropriateness test on 10/11/2026, warning read and accepted on 10/11/2026.
+7 eltif direct fr {"result":"appropriate","at":"2026-11-10T14:41:00.000Z","statement":"d1"}
+  source: ELTIF : déclaration d’adéquation déposée et consentement exprès, le 10/11/2026.
+7 eltif direct en {"result":"appropriate","at":"2026-11-10T14:41:00.000Z","statement":"d1"}
+  source: ELTIF: suitability statement filed and express consent, on 10/11/2026.
+7 test_missing direct fr {"result":"inappropriate"}
+  source: Adéquation : attestation et rapport (conseillé), résultat du test (direct).
+  block: Le test du caractère approprié n’est pas passé, ou son avertissement n’est pas accepté. Cette ligne ne se coche pas : elle se corrige, ou une demande est ouverte.
+7 test_missing direct en {"result":"inappropriate"}
+  source: Suitability: attestation and report (advised), test result (direct).
+  block: The appropriateness test is not passed, or its warning is not accepted. This line cannot be ticked: it is corrected, or a request is opened.
+7 test_missing direct fr {}
+  source: Adéquation : attestation et rapport (conseillé), résultat du test (direct).
+  block: Le test du caractère approprié n’est pas passé, ou son avertissement n’est pas accepté. Cette ligne ne se coche pas : elle se corrige, ou une demande est ouverte.
+7 test_missing direct en {}
+  source: Suitability: attestation and report (advised), test result (direct).
+  block: The appropriateness test is not passed, or its warning is not accepted. This line cannot be ticked: it is corrected, or a request is opened.
+7 eltif_missing direct fr {"result":"appropriate"}
+  source: Adéquation : attestation et rapport (conseillé), résultat du test (direct).
+  block: La déclaration d’adéquation ou le consentement exprès de l’ELTIF manque. Cette ligne ne se coche pas : elle se corrige, ou une demande est ouverte.
+7 eltif_missing direct en {"result":"appropriate"}
+  source: Suitability: attestation and report (advised), test result (direct).
+  block: The ELTIF’s suitability statement or express consent is missing. This line cannot be ticked: it is corrected, or a request is opened.
+8 within advised fr {"entryFeeBp":"200","capBp":"400"}
+  source: Ordre : 2 %. Plafond de la part A : 4 %.
+8 within advised en {"entryFeeBp":"200","capBp":"400"}
+  source: Order: 2%. Cap of class A: 4%.
+8 within advised fr {"entryFeeBp":"200"}
+  source: Ordre : 2 %. La part A n’a pas de plafond.
+8 within advised en {"entryFeeBp":"200"}
+  source: Order: 2%. Class A has no cap.
+8 above_cap advised fr {"entryFeeBp":"500","capBp":"400"}
+  source: Ordre : 5 %. Plafond de la part A : 4 %.
+  block: Les droits d’entrée dépassent le plafond de la part. Cette ligne ne se coche pas : elle se corrige, ou une demande est ouverte.
+8 above_cap advised en {"entryFeeBp":"500","capBp":"400"}
+  source: Order: 5%. Cap of class A: 4%.
+  block: The entry fee is above the class’s cap. This line is not ticked: it is corrected, or a request is opened.
+8 within direct fr {"entryFeeBp":"0"}
+  source: Ordre : 0 %. Droits du canal direct : 0 %.
+8 within direct en {"entryFeeBp":"0"}
+  source: Order: 0%. Fee of the direct channel: 0%.
+8 above_cap direct fr {"entryFeeBp":"100"}
+  source: Ordre : 1 %. Droits du canal direct : 0 %.
+  block: Les droits d’entrée ne sont pas ceux du canal direct. Cette ligne ne se coche pas : elle se corrige, ou une demande est ouverte.
+8 above_cap direct en {"entryFeeBp":"100"}
+  source: Order: 1%. Fee of the direct channel: 0%.
+  block: The entry fee is not the direct channel’s. This line cannot be ticked: it is corrected, or a request is opened.
+8 within direct fr {"entryFeeBp":"100","capBp":"100"}
+  source: Ordre : 1 %. Droits du canal direct : 1 %.
+8 within direct en {"entryFeeBp":"100","capBp":"100"}
+  source: Order: 1%. Fee of the direct channel: 1%.
+9 transfer advised fr {"holderName":"Camille Vasseur","accountHolder":"Camille Vasseur","ibanEnd":"0512","paymentMethod":"transfer"}
+  source: Dossier investisseur, ordre. Règlement par virement : pas de mandat.
+  see: Le relevé d’identité bancaire du dossier est au nom de Camille Vasseur. Le premier virement doit venir de ce compte : un virement d’un autre compte passera « À vérifier ».
+  facts: IBAN du dossier investisseur: IBAN finissant par 0512
+9 transfer advised en {"holderName":"Camille Vasseur","accountHolder":"Camille Vasseur","ibanEnd":"0512","paymentMethod":"transfer"}
+  source: Investor file, order. Payment by transfer: no mandate.
+  see: The file’s bank details (RIB) are in the name of Camille Vasseur. The first transfer must come from this account: a transfer from another account will go to “To check”.
+  facts: IBAN of the investor file: IBAN ending 0512
+9 mandate advised fr {"holderName":"Camille Vasseur","accountHolder":"Camille Vasseur","ibanEnd":"0512","paymentMethod":"direct_debit","mandate":"RUM-1"}
+  source: Dossier investisseur, ordre. Règlement par prélèvement : mandat RUM-1.
+  see: Le relevé d’identité bancaire du dossier est au nom de Camille Vasseur. Le prélèvement est tiré sur ce compte, sous le mandat RUM-1.
+  facts: IBAN du dossier investisseur: IBAN finissant par 0512 | Mandat: RUM-1
+9 mandate advised en {"holderName":"Camille Vasseur","accountHolder":"Camille Vasseur","ibanEnd":"0512","paymentMethod":"direct_debit","mandate":"RUM-1"}
+  source: Investor file, order. Payment by direct debit: mandate RUM-1.
+  see: The file’s bank details (RIB) are in the name of Camille Vasseur. The direct debit is drawn on this account, under mandate RUM-1.
+  facts: IBAN of the investor file: IBAN ending 0512 | Mandate: RUM-1
+9 no_mandate advised fr {"holderName":"Camille Vasseur","accountHolder":"Camille Vasseur","ibanEnd":"0512","paymentMethod":"direct_debit"}
+  source: Dossier investisseur, ordre. Règlement par prélèvement : pas de mandat en vigueur.
+  see: Le relevé d’identité bancaire du dossier est au nom de Camille Vasseur. Le prélèvement n’a pas de mandat en vigueur : il ne peut pas être tiré.
+  facts: IBAN du dossier investisseur: IBAN finissant par 0512
+9 no_mandate advised en {"holderName":"Camille Vasseur","accountHolder":"Camille Vasseur","ibanEnd":"0512","paymentMethod":"direct_debit"}
+  source: Investor file, order. Payment by direct debit: no mandate in force.
+  see: The file’s bank details (RIB) are in the name of Camille Vasseur. The direct debit has no mandate in force: it cannot be drawn.
+  facts: IBAN of the investor file: IBAN ending 0512
+9 no_account advised fr {"holderName":"C. V","paymentMethod":"transfer"}
+  source: Le dossier investisseur n’a pas de compte bancaire.
+  see: Le dossier investisseur n’a pas de compte bancaire : le règlement ne peut pas être rapproché d’un compte au nom du porteur.
+9 no_account advised en {"holderName":"C. V","paymentMethod":"transfer"}
+  source: The investor file holds no bank account.
+  see: The investor file holds no bank account: the payment cannot be matched with an account in the holder’s name.
+9 transfer advised fr {"holderName":"Camille Vasseur","accountHolder":"Camille Vasseur","ibanEnd":"0512","iban":"FR7600000000000000000000512","documentId":"d9","paymentMethod":"transfer"}
+  source: Dossier investisseur, ordre. Règlement par virement : pas de mandat.
+  see: Le relevé d’identité bancaire du dossier est au nom de Camille Vasseur. Le premier virement doit venir de ce compte : un virement d’un autre compte passera « À vérifier ».
+  facts: IBAN du dossier investisseur: FR76 0000 0000 0000 0000 0000 512
+9 transfer advised en {"holderName":"Camille Vasseur","accountHolder":"Camille Vasseur","ibanEnd":"0512","iban":"FR7600000000000000000000512","documentId":"d9","paymentMethod":"transfer"}
+  source: Investor file, order. Payment by transfer: no mandate.
+  see: The file’s bank details (RIB) are in the name of Camille Vasseur. The first transfer must come from this account: a transfer from another account will go to “To check”.
+  facts: IBAN of the investor file: FR76 0000 0000 0000 0000 0000 512
+9 transfer advised fr {"holderName":"Camille Vasseur","accountHolder":"Camille Vasseur","ibanEnd":"0512","iban":"FR7600000000000000000000512","documentId":"d9","ribHolder":"Camille Vasseur","ribIban":"FR7600000000000000000000512","paymentMethod":"transfer"}
+  source: Dossier investisseur, ordre. Règlement par virement : pas de mandat.
+  see: Le relevé d’identité bancaire du dossier est au nom de Camille Vasseur. Le premier virement doit venir de ce compte : un virement d’un autre compte passera « À vérifier ».
+  facts: IBAN du dossier investisseur: FR76 0000 0000 0000 0000 0000 512 | IBAN lu sur le RIB: FR76 0000 0000 0000 0000 0000 512
+9 transfer advised en {"holderName":"Camille Vasseur","accountHolder":"Camille Vasseur","ibanEnd":"0512","iban":"FR7600000000000000000000512","documentId":"d9","ribHolder":"Camille Vasseur","ribIban":"FR7600000000000000000000512","paymentMethod":"transfer"}
+  source: Investor file, order. Payment by transfer: no mandate.
+  see: The file’s bank details (RIB) are in the name of Camille Vasseur. The first transfer must come from this account: a transfer from another account will go to “To check”.
+  facts: IBAN of the investor file: FR76 0000 0000 0000 0000 0000 512 | IBAN read on the bank details: FR76 0000 0000 0000 0000 0000 512
+10 under advised fr {"amount":"2000000","threshold":"10","base":"30000000","band":"50k_to_100k"}
+  source: Ordre, situation déclarée. 20 000 €, au plus 10 % du haut de la tranche déclarée (300 000 €) : pas d’alerte.
+  facts: Montant de l’ordre: 20 000 € | Haut de la tranche déclarée: 300 000 € | Seuil: 10 %
+10 under advised en {"amount":"2000000","threshold":"10","base":"30000000","band":"50k_to_100k"}
+  source: Order, declared situation. €20,000, at most 10% of the top of the declared band (€300,000): no alert.
+  facts: Amount of the order: €20,000 | Top of the declared band: €300,000 | Threshold: 10%
+10 accepted advised fr {"amount":"2000000","threshold":"10","acceptedAt":"2026-11-10T14:41:00.000Z","base":"10000000","band":"50k_to_100k"}
+  source: Ordre, situation déclarée. Alerte affichée et acceptée le 10/11/2026 à 15:41.
+  see: L’ordre de 20 000 € dépasse 10 % du haut de la tranche déclarée (100 000 €). L’investisseur a vu l’alerte et l’a acceptée le 10/11/2026 à 15:41, pour ce montant.
+  facts: Montant de l’ordre: 20 000 € | Haut de la tranche déclarée: 100 000 € | Seuil: 10 % | Alerte acceptée le: 10/11/2026
+10 accepted advised en {"amount":"2000000","threshold":"10","acceptedAt":"2026-11-10T14:41:00.000Z","base":"10000000","band":"50k_to_100k"}
+  source: Order, declared situation. Alert shown and accepted on 10/11/2026 at 15:41.
+  see: The order of €20,000 is above 10% of the top of the declared band (€100,000). The investor saw the alert and accepted it on 10/11/2026 at 15:41, for this amount.
+  facts: Amount of the order: €20,000 | Top of the declared band: €100,000 | Threshold: 10% | Alert accepted on: 10/11/2026
+10 paper advised fr {"amount":"2000000","threshold":"10","base":"10000000","band":"50k_to_100k"}
+  source: Ordre, situation déclarée. Au-dessus de l’alerte : le bulletin papier porte l’avertissement.
+  see: L’ordre de 20 000 € dépasse 10 % du haut de la tranche déclarée (100 000 €). Le bulletin papier porte l’avertissement que le porteur a signé.
+  facts: Montant de l’ordre: 20 000 € | Haut de la tranche déclarée: 100 000 € | Seuil: 10 %
+10 paper advised en {"amount":"2000000","threshold":"10","base":"10000000","band":"50k_to_100k"}
+  source: Order, declared situation. Above the alert: the paper form carries the warning.
+  see: The order of €20,000 is above 10% of the top of the declared band (€100,000). The paper form carries the warning the holder signed.
+  facts: Amount of the order: €20,000 | Top of the declared band: €100,000 | Threshold: 10%
+10 not_accepted advised fr {"amount":"2000000","threshold":"10","base":"10000000","band":"50k_to_100k"}
+  source: Ordre, situation déclarée. Au-dessus de l’alerte, sans acceptation du montant signé.
+  see: L’ordre de 20 000 € dépasse 10 % du haut de la tranche déclarée (100 000 €), et l’investisseur n’a pas accepté l’alerte pour ce montant : un ordre signé ne s’accepte plus.
+  facts: Montant de l’ordre: 20 000 € | Haut de la tranche déclarée: 100 000 € | Seuil: 10 %
+10 not_accepted advised en {"amount":"2000000","threshold":"10","base":"10000000","band":"50k_to_100k"}
+  source: Order, declared situation. Above the alert, with no acceptance of the amount signed.
+  see: The order of €20,000 is above 10% of the top of the declared band (€100,000), and the investor did not accept the alert for this amount: a signed order can no longer be accepted.
+  facts: Amount of the order: €20,000 | Top of the declared band: €100,000 | Threshold: 10%
+11 under advised fr {"amount":"2000000","threshold":"10","base":"30000000","band":"50k_to_100k"}
+  source: L’ordre représente 7 % du patrimoine financier déclaré.
+  facts: Montant de l’ordre: 20 000 € | Bas de la tranche déclarée: 300 000 € | Part de l’ordre: 7 % | Seuil: 10 %
+11 under advised en {"amount":"2000000","threshold":"10","base":"30000000","band":"50k_to_100k"}
+  source: The order is 7% of the declared financial wealth.
+  facts: Amount of the order: €20,000 | Bottom of the declared band: €300,000 | Share of the order: 7% | Threshold: 10%
+11 over advised fr {"amount":"2000000","threshold":"10","base":"11000000","band":"50k_to_100k"}
+  source: L’ordre représente 18 % du patrimoine financier déclaré.
+  see: L’ordre de 20 000 € représente 18 % du patrimoine financier déclaré, pris au bas de sa tranche (110 000 €), au-dessus de 10 %. À rapprocher de la situation et du rapport d’adéquation.
+  facts: Montant de l’ordre: 20 000 € | Bas de la tranche déclarée: 110 000 € | Part de l’ordre: 18 % | Seuil: 10 %
+11 over advised en {"amount":"2000000","threshold":"10","base":"11000000","band":"50k_to_100k"}
+  source: The order is 18% of the declared financial wealth.
+  see: The order of €20,000 is 18% of the declared financial wealth, taken at the bottom of its band (€110,000), above 10%. To compare with the situation and the suitability report.
+  facts: Amount of the order: €20,000 | Bottom of the declared band: €110,000 | Share of the order: 18% | Threshold: 10%
+11 over advised fr {"amount":"2000000","threshold":"10","base":"0","band":"50k_to_100k"}
+  source: La tranche déclarée commence à 0 : la part de l’ordre dans le patrimoine financier ne se calcule pas.
+  see: La tranche déclarée commence à 0 : l’ordre de 20 000 € se rapproche de la situation et du rapport d’adéquation.
+  facts: Montant de l’ordre: 20 000 € | Bas de la tranche déclarée: 0 € | Seuil: 10 %
+11 over advised en {"amount":"2000000","threshold":"10","base":"0","band":"50k_to_100k"}
+  source: The declared band starts at 0: the order’s share of the financial wealth cannot be computed.
+  see: The declared band starts at 0: the order of €20,000 is compared with the situation and the suitability report.
+  facts: Amount of the order: €20,000 | Bottom of the declared band: €0 | Threshold: 10%
+10 under advised fr {"amount":"2000000","threshold":"10"}
+  source: Ordre, situation déclarée. Pas d’alerte.
+  facts: Montant de l’ordre: 20 000 € | Seuil: 10 %
+10 under advised en {"amount":"2000000","threshold":"10"}
+  source: Order, declared situation. No alert.
+  facts: Amount of the order: €20,000 | Threshold: 10%
+10 accepted advised fr {"amount":"2000000","threshold":"10","acceptedAt":"2026-11-10T14:41:00.000Z"}
+  source: Ordre, situation déclarée. Alerte affichée et acceptée le 10/11/2026 à 15:41.
+  facts: Montant de l’ordre: 20 000 € | Seuil: 10 % | Alerte acceptée le: 10/11/2026
+10 accepted advised en {"amount":"2000000","threshold":"10","acceptedAt":"2026-11-10T14:41:00.000Z"}
+  source: Order, declared situation. Alert shown and accepted on 10/11/2026 at 15:41.
+  facts: Amount of the order: €20,000 | Threshold: 10% | Alert accepted on: 10/11/2026
+10 paper advised fr {"amount":"2000000","threshold":"10"}
+  source: Ordre, situation déclarée. Au-dessus de l’alerte : le bulletin papier porte l’avertissement.
+  facts: Montant de l’ordre: 20 000 € | Seuil: 10 %
+10 paper advised en {"amount":"2000000","threshold":"10"}
+  source: Order, declared situation. Above the alert: the paper form carries the warning.
+  facts: Amount of the order: €20,000 | Threshold: 10%
+10 not_accepted advised fr {"amount":"2000000","threshold":"10"}
+  source: Ordre, situation déclarée. Au-dessus de l’alerte, sans acceptation du montant signé.
+  facts: Montant de l’ordre: 20 000 € | Seuil: 10 %
+10 not_accepted advised en {"amount":"2000000","threshold":"10"}
+  source: Order, declared situation. Above the alert, with no acceptance of the amount signed.
+  facts: Amount of the order: €20,000 | Threshold: 10%
+11 under advised fr {"amount":"2000000","threshold":"10"}
+  source: L’ordre reste sous 10 % du patrimoine financier déclaré.
+  facts: Montant de l’ordre: 20 000 € | Seuil: 10 %
+11 under advised en {"amount":"2000000","threshold":"10"}
+  source: The order stays below 10% of the declared financial wealth.
+  facts: Amount of the order: €20,000 | Threshold: 10%
+11 over advised fr {"amount":"2000000","threshold":"10"}
+  source: L’ordre est à rapprocher du patrimoine financier déclaré (repère : 10 %).
+  facts: Montant de l’ordre: 20 000 € | Seuil: 10 %
+11 over advised en {"amount":"2000000","threshold":"10"}
+  source: The order is to be compared with the declared financial wealth (guide: 10%).
+  facts: Amount of the order: €20,000 | Threshold: 10%
+11 over advised fr {"amount":"2000000","threshold":"10"}
+  source: L’ordre est à rapprocher du patrimoine financier déclaré (repère : 10 %).
+  facts: Montant de l’ordre: 20 000 € | Seuil: 10 %
+11 over advised en {"amount":"2000000","threshold":"10"}
+  source: The order is to be compared with the declared financial wealth (guide: 10%).
+  facts: Amount of the order: €20,000 | Threshold: 10%
+10 no_top advised fr {"amount":"2000000","threshold":"10","band":"over_1m"}
+  source: Ordre, situation déclarée. La tranche déclarée n’a pas de plafond : pas d’alerte.
+  facts: Montant de l’ordre: 20 000 € | Seuil: 10 %
+10 no_top advised en {"amount":"2000000","threshold":"10","band":"over_1m"}
+  source: Order, declared situation. The declared band has no top: no alert.
+  facts: Amount of the order: €20,000 | Threshold: 10%
+10 no_top advised fr {"amount":"2000000","threshold":"10"}
+  source: Ordre, situation déclarée. La tranche déclarée n’a pas de plafond : pas d’alerte.
+  facts: Montant de l’ordre: 20 000 € | Seuil: 10 %
+10 no_top advised en {"amount":"2000000","threshold":"10"}
+  source: Order, declared situation. The declared band has no top: no alert.
+  facts: Amount of the order: €20,000 | Threshold: 10%
+10 not_declared advised fr {"amount":"2000000","threshold":"10"}
+  source: Ordre, situation déclarée. Les placements financiers ne sont pas déclarés.
+  see: Le porteur n’a pas déclaré ses placements financiers : l’alerte de concentration ne se calcule pas.
+  facts: Montant de l’ordre: 20 000 € | Seuil: 10 %
+10 not_declared advised en {"amount":"2000000","threshold":"10"}
+  source: Order, declared situation. The financial investments are not declared.
+  see: The holder did not declare their financial investments: the concentration alert cannot be computed.
+  facts: Amount of the order: €20,000 | Threshold: 10%
+11 not_declared advised fr {"threshold":"10"}
+  source: Le patrimoine financier n’est pas déclaré.
+  see: Le porteur n’a pas déclaré son patrimoine financier : l’ordre se rapproche de la situation et du rapport d’adéquation.
+  facts: Seuil: 10 %
+11 not_declared advised en {"threshold":"10"}
+  source: The financial wealth is not declared.
+  see: The holder did not declare their financial wealth: the order is compared with the situation and the suitability report.
+  facts: Threshold: 10%
+12 none advised fr {}
+  source: Origine des champs : rien n’est saisi pour le compte du porteur.
+12 none advised en {}
+  source: Sources of the fields: nothing is entered on the holder’s behalf.
+12 confirmed advised fr {"count":"6","confirmedAt":"2026-11-10T14:41:00.000Z"}
+  source: Origine des champs : 6 rubriques saisies pour le compte du porteur, toutes confirmées le 10/11/2026.
+12 confirmed advised en {"count":"6","confirmedAt":"2026-11-10T14:41:00.000Z"}
+  source: Sources of the fields: 6 sections entered on the holder’s behalf, all confirmed on 10/11/2026.
+12 confirmed advised fr {"count":"1","confirmedAt":"2026-11-10T14:41:00.000Z"}
+  source: Origine des champs : une rubrique saisie pour le compte du porteur, confirmée le 10/11/2026.
+12 confirmed advised en {"count":"1","confirmedAt":"2026-11-10T14:41:00.000Z"}
+  source: Sources of the fields: one section entered on the holder’s behalf, confirmed on 10/11/2026.
+12 unconfirmed advised fr {"count":"3","unconfirmed":"2","kinds":"a,b"}
+  source: Origine des champs.
+  block: 2 rubriques saisies pour le compte du porteur ne sont pas confirmées par lui. Cette ligne ne se coche pas : elle se corrige, ou une demande est ouverte.
+12 unconfirmed advised en {"count":"3","unconfirmed":"2","kinds":"a,b"}
+  source: Sources of the fields.
+  block: 2 sections entered on the holder’s behalf are not confirmed by them. This line cannot be ticked: it is corrected, or a request is opened.
+12 unconfirmed advised fr {"count":"3","unconfirmed":"1","kinds":"a"}
+  source: Origine des champs.
+  block: Une rubrique saisie pour le compte du porteur n’est pas confirmée par lui. Cette ligne ne se coche pas : elle se corrige, ou une demande est ouverte.
+12 unconfirmed advised en {"count":"3","unconfirmed":"1","kinds":"a"}
+  source: Sources of the fields.
+  block: One section entered on the holder’s behalf is not confirmed by them. This line cannot be ticked: it is corrected, or a request is opened.
+13 unchanged advised fr {"days":"30"}
+  source: Historique du dossier : aucune modification récente.
+  facts: Délai observé avant l’ordre: 30 jours
+13 unchanged advised en {"days":"30"}
+  source: File history: no recent change.
+  facts: Period looked at before the order: 30 days
+13 changed advised fr {"changedAt":"2026-11-10T14:41:00.000Z","days":"30"}
+  source: Historique du dossier : adéquation modifiée le 10/11/2026.
+  see: Le bloc d’adéquation du dossier a été modifié le 10/11/2026, moins de 30 jours avant l’ordre ou depuis. À rapprocher de l’ordre et du rapport d’adéquation.
+  facts: Adéquation modifiée le: 10/11/2026 | Délai observé avant l’ordre: 30 jours
+13 changed advised en {"changedAt":"2026-11-10T14:41:00.000Z","days":"30"}
+  source: File history: suitability changed on 10/11/2026.
+  see: The file’s suitability block was changed on 10/11/2026, less than 30 days before the order or since. To compare with the order and the suitability report.
+  facts: Suitability changed on: 10/11/2026 | Period looked at before the order: 30 days
+13 changed advised fr {"changedAt":"2026-11-10T14:41:00.000Z","days":"1"}
+  source: Historique du dossier : adéquation modifiée le 10/11/2026.
+  see: Le bloc d’adéquation du dossier a été modifié le 10/11/2026, moins de 1 jour avant l’ordre ou depuis. À rapprocher de l’ordre et du rapport d’adéquation.
+  facts: Adéquation modifiée le: 10/11/2026 | Délai observé avant l’ordre: 1 jour
+13 changed advised en {"changedAt":"2026-11-10T14:41:00.000Z","days":"1"}
+  source: File history: suitability changed on 10/11/2026.
+  see: The file’s suitability block was changed on 10/11/2026, less than 1 day before the order or since. To compare with the order and the suitability report.
+  facts: Suitability changed on: 10/11/2026 | Period looked at before the order: 1 day
+14 not_eltif advised fr {}
+  source: Sans objet : ce fonds n’est pas un ELTIF.
+14 not_eltif advised en {}
+  source: Not applicable: this fund is not an ELTIF.
+14 eltif advised fr {"until":"2026-11-10T14:41:00.000Z","days":"14"}
+  source: ELTIF : le porteur peut se rétracter jusqu’au 10/11/2026 (14 jours).
+14 eltif advised en {"until":"2026-11-10T14:41:00.000Z","days":"14"}
+  source: ELTIF: the holder may cancel until 10/11/2026 (14 days).
+14 eltif_not_signed advised fr {"days":"14"}
+  source: ELTIF : un délai de 14 jours court à partir de la signature.
+14 eltif_not_signed advised en {"days":"14"}
+  source: ELTIF: a period of 14 days runs from the signature.

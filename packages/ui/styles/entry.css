@@ -1,0 +1,673 @@
+/* D0 v138 (08/12/2026, validated by the owner at 11:48): the demonstration's entry. EntryHome (the
+   home at 1vest.app: « Entrer librement » and « Suivre un parcours guidé »), PeopleBySpace (the
+   sign-in pages INV-01, PAR-01, BO-01 and « Changer de profil »: tabs by space that fold into one
+   list under 600 px) and JourneyDetail (the guided journeys, list then detail, one start). Copied
+   from the sheet `99-version138.css`, rules and values unchanged but the specimen stage, laid out by
+   the formatter. Frames: `docs/design/frames/kit-d0-v138/`. */
+.iv-entry {
+  container: entry / inline-size;
+  background: var(--bg);
+  color: var(--text);
+}
+.iv-entry-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  width: 100%;
+  max-width: 1168px;
+  margin: 0 auto;
+  padding: 48px 24px 64px;
+}
+.iv-entry-wrap.iv-entry-wrap--narrow {
+  max-width: 768px;
+}
+.iv-entry-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 720px;
+}
+.iv-entry-intro h1 {
+  margin: 0;
+  font: 500 2rem / 1.2 var(--font-display);
+  text-wrap: balance;
+}
+.iv-entry-intro p {
+  margin: 0;
+  color: var(--text-muted);
+  font: 400 1.0625rem / 1.53 var(--font-text);
+}
+.iv-entry-sec {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+.iv-entry-sec__lead {
+  margin: 0;
+  color: var(--text-muted);
+  font: 400 0.9375rem / 1.47 var(--font-text);
+}
+/* Lists: the kit's iv-list, thin border, rows set by the list's own width */
+.iv-list.iv-entry-list {
+  container-type: inline-size;
+  border: 1px solid var(--border);
+  box-shadow: none;
+}
+.iv-entry-list .iv-listitem {
+  flex-wrap: wrap;
+  min-height: 64px;
+}
+.iv-entry-list .iv-listitem__text {
+  flex: 1 1 0;
+  min-width: 12rem;
+}
+.iv-entry-list .iv-listitem__trail {
+  flex: none;
+  flex-basis: auto;
+  padding-inline-start: 0;
+}
+.iv-entry-list .iv-listitem__title .iv-badge {
+  font-weight: 600;
+}
+.iv-entry-list .iv-listitem__trail > .iv-i {
+  color: var(--text-muted);
+}
+.iv-entry-list .iv-listitem[aria-current="true"] {
+  cursor: default;
+}
+.iv-entry-list__group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 16px;
+  border-top: 1px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--text-muted);
+  font: 600 0.8125rem / 1.4 var(--font-text);
+}
+.iv-entry-list__group:first-child {
+  border-top: 0;
+}
+.iv-entry-list__group > .iv-i,
+.iv-entry-list__group > .iv-entry-kind {
+  flex: none;
+}
+.iv-entry-list__group .iv-i {
+  color: var(--text);
+}
+.iv-entry-list__group > b {
+  color: var(--text);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.iv-entry-list__group .iv-entry-sub {
+  flex: 1 1 0;
+  min-width: 0;
+  overflow: hidden;
+  font-weight: 400;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.iv-entry-spacelink {
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.iv-entry-spacelink:hover {
+  text-decoration: underline;
+}
+.iv-entry-list__group a.iv-entry-host {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-inline-start: auto;
+  color: var(--text-link);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  white-space: nowrap;
+}
+.iv-entry-person .iv-avatar {
+  width: 40px;
+  height: 40px;
+}
+.iv-entry-person .iv-listitem__title small {
+  color: var(--text-muted);
+  font: 400 0.875rem / 1.4 var(--font-text);
+}
+.iv-entry-jrow .iv-listitem__title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.iv-entry-jrow .iv-listitem__trail {
+  gap: 12px;
+}
+@container (max-width: 520px) {
+  .iv-entry-jrow .iv-listitem__text {
+    flex-basis: 100%;
+  }
+  .iv-entry-jrow .iv-listitem__trail {
+    flex-basis: 100%;
+    justify-content: flex-start;
+    margin-top: -4px;
+  }
+  .iv-entry-jrow .iv-listitem__trail > .iv-i:last-child {
+    margin-inline-start: auto;
+  }
+  .iv-entry-list__group .iv-entry-sub {
+    display: none;
+  }
+  .iv-entry-person .iv-listitem__title small {
+    display: block;
+  }
+  .iv-entry-person .iv-entry-dot {
+    display: none;
+  }
+}
+/* Home: two entry tiles (under 1040 px), two doors side by side */
+.iv-entry-tiles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.iv-entry-tiles.iv-entry-tiles--narrow {
+  display: none;
+}
+.iv-entry-tile {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 4px 16px;
+  padding: 20px 24px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-12);
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+}
+.iv-entry-tile:hover {
+  background: var(--state-hover);
+}
+.iv-entry-tile__icon {
+  display: grid;
+  grid-row: 1 / 3;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--state-selected);
+}
+.iv-entry-tile--guide .iv-entry-tile__icon {
+  background: var(--bronze);
+  color: var(--ink);
+}
+.iv-entry-tile__title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font: 600 1.25rem / 1.3 var(--font-display);
+}
+.iv-entry-tile__text {
+  color: var(--text-muted);
+  font: 400 0.9375rem / 1.45 var(--font-text);
+}
+.iv-entry-tile__go {
+  grid-row: 1 / 3;
+  grid-column: 3;
+  color: var(--text-muted);
+}
+.iv-entry-doors {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+.iv-entry-door {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+  scroll-margin-top: 16px;
+}
+.iv-entry-door__head {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  min-height: 96px;
+}
+.iv-entry-door__icon {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--state-selected);
+}
+.iv-entry-door--guide .iv-entry-door__icon {
+  background: var(--bronze);
+  color: var(--ink);
+}
+.iv-entry-door__head h2 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 4px;
+  font: 600 1.375rem / 1.27 var(--font-display);
+}
+.iv-entry-door__head p {
+  margin: 0;
+  color: var(--text-muted);
+  font: 400 0.9375rem / 1.47 var(--font-text);
+}
+.iv-entry-door > .iv-entry-list {
+  flex: 1;
+}
+.iv-entry-door__foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  min-height: 40px;
+  color: var(--text-muted);
+  font: 400 0.875rem / 1.43 var(--font-text);
+}
+.iv-entry-door__foot .iv-link {
+  font-weight: 600;
+}
+/* Journey labels, detail and steps */
+.iv-entry-kind {
+  flex: none;
+}
+.iv-entry-meta {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-muted);
+  font: 400 0.8125rem / 1.4 var(--font-text);
+}
+.iv-entry-state {
+  color: var(--text);
+  font: 600 0.8125rem / 1.4 var(--font-text);
+}
+.iv-entry-detail {
+  container: jdetail / inline-size;
+}
+.iv-entry-detail__purpose {
+  margin: 0 0 16px;
+  font: 400 1rem / 1.5 var(--font-text);
+}
+.iv-entry-detail__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  margin: 16px 0 24px;
+}
+.iv-entry-detail h3 {
+  margin: 0 0 4px;
+  font: 600 1rem / 1.4 var(--font-text);
+}
+.iv-entry-detail h3 + p {
+  margin: 0 0 10px;
+  color: var(--text-muted);
+  font: 400 0.875rem / 1.43 var(--font-text);
+}
+.iv-entry-detail section + section,
+.iv-entry-detail .iv-entry-view + section {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+.iv-entry-detail > .iv-entry-runstate {
+  margin: 12px 0 0;
+  color: var(--text-muted);
+  font: 400 0.875rem / 1.45 var(--font-text);
+}
+.iv-entry-steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.iv-entry-steps li {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 0 12px;
+  padding: 8px 0;
+  border-top: 1px solid var(--border);
+  break-inside: avoid;
+}
+.iv-entry-steps li:first-child {
+  border-top: 0;
+}
+.iv-entry-steps__n {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--border-strong);
+  border-radius: 50%;
+  font: 600 0.8125rem / 1 var(--font-text);
+}
+.iv-entry-steps__text {
+  padding-top: 3px;
+  font: 400 0.9375rem / 1.45 var(--font-text);
+}
+.iv-entry-steps__text b {
+  font-weight: 600;
+}
+.iv-entry-steps__app {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding-top: 4px;
+  color: var(--text-muted);
+  font: 400 0.8125rem / 1.4 var(--font-text);
+  white-space: nowrap;
+}
+.iv-entry-steps li.is-current .iv-entry-steps__n {
+  border-color: var(--surface-inverse);
+  background: var(--surface-inverse);
+  color: var(--text-on-inverse);
+}
+.iv-entry-steps li.is-done .iv-entry-steps__n {
+  border-color: var(--bronze-ink);
+  color: var(--bronze-ink);
+}
+.iv-entry-steps li.is-done .iv-entry-steps__text {
+  color: var(--text-muted);
+}
+@container jdetail (max-width: 440px) {
+  .iv-entry-steps li {
+    grid-template-columns: 28px minmax(0, 1fr);
+  }
+  .iv-entry-steps__app {
+    grid-column: 2;
+    padding-top: 2px;
+  }
+}
+.iv-entry-view {
+  margin: 0 0 4px;
+}
+.iv-entry-view .iv-segmented {
+  max-width: 100%;
+  margin-top: 2px;
+}
+.iv-entry-view > .iv-entry-view__who {
+  margin: 10px 0 0;
+  color: var(--text-muted);
+  font: 400 0.875rem / 1.4 var(--font-text);
+}
+.iv-entry-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 12px;
+  color: var(--text-link);
+  font: 600 0.875rem / 1.4 var(--font-text);
+  text-decoration: none;
+}
+/* Sign-in: guide line, account block, tabs by space that fold into one list under 600 px */
+.iv-entry-guideline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  padding: 12px 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-8);
+  background: var(--surface);
+  font: 400 0.9375rem / 1.45 var(--font-text);
+}
+.iv-entry-guideline .iv-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-inline-start: auto;
+  font-weight: 600;
+}
+.iv-entry-account {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-8);
+  background: var(--surface);
+}
+.iv-entry-account h2 {
+  margin: 0;
+  font: 600 1.0625rem / 1.4 var(--font-text);
+}
+.iv-entry-account p {
+  margin: 0;
+  color: var(--text-muted);
+  font: 400 0.875rem / 1.43 var(--font-text);
+}
+.iv-entry-account__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 8px;
+}
+.iv-entry-account__row .iv-field {
+  flex: 1;
+  min-width: 220px;
+  margin: 0;
+}
+.iv-entry-account__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  font-size: 0.875rem;
+}
+.iv-entry-tabpanels {
+  container: spacetabs / inline-size;
+}
+.iv-tabs.iv-entry-tabs {
+  margin: 0 0 16px;
+  border-bottom: 1px solid var(--border);
+}
+.iv-entry-tabs .iv-tab {
+  padding: 14px 0 12px;
+  color: var(--text-muted);
+}
+.iv-entry-tabs .iv-tab.is-active,
+.iv-entry-tabs .iv-tab:hover {
+  color: var(--text);
+}
+.iv-entry-tabs .iv-tab:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+  border-radius: var(--radius-4);
+}
+.iv-entry-tabpanels .iv-entry-only-narrow {
+  display: none;
+}
+@container spacetabs (max-width: 599.98px) {
+  .iv-entry-tabpanels .iv-entry-only-wide {
+    display: none;
+  }
+  .iv-entry-tabpanels .iv-entry-only-narrow {
+    display: block;
+  }
+  .iv-entry-tabpanels .iv-entry-tabpanel[hidden] {
+    display: block;
+  }
+  .iv-entry-tabpanel + .iv-entry-tabpanel {
+    margin-top: -1px;
+  }
+}
+/* « Changer de profil » and the « Parcours guidés » panel */
+.iv-scrim > .iv-dialog.iv-entry-dialog {
+  width: 100%;
+  max-width: 760px;
+}
+.iv-entry-dialog .iv-dialog__body {
+  gap: 16px;
+}
+.iv-scrim > .iv-sidepanel.iv-entry-panel {
+  width: 100%;
+  max-width: 560px;
+}
+.iv-entry-panel .iv-sidepanel__foot {
+  flex-wrap: wrap;
+}
+.iv-entry-progress {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 16px;
+  color: var(--text-muted);
+  font: 400 0.875rem / 1.4 var(--font-text);
+}
+.iv-entry-progress__bar {
+  flex: 1;
+  height: 6px;
+  overflow: hidden;
+  border-radius: var(--radius-full);
+  background: var(--grey-100);
+}
+.iv-entry-progress__bar i {
+  display: block;
+  width: 15%;
+  height: 100%;
+  background: var(--bronze-ink);
+}
+/* Page width: tablet and phone */
+@container entry (max-width: 1039.98px) {
+  .iv-entry-doors {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .iv-entry-door__head {
+    min-height: 0;
+  }
+  .iv-entry-tiles.iv-entry-tiles--narrow {
+    display: grid;
+  }
+}
+@container entry (max-width: 599.98px) {
+  .iv-entry-wrap {
+    gap: 28px;
+    padding: 24px 16px 48px;
+  }
+  .iv-entry-intro h1 {
+    font-size: 1.625rem;
+  }
+  .iv-entry-intro p {
+    font-size: 1rem;
+  }
+  .iv-entry-tiles.iv-entry-tiles--narrow {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .iv-entry-tile {
+    grid-template-columns: 40px minmax(0, 1fr) auto;
+    gap: 2px 12px;
+    padding: 16px;
+  }
+  .iv-entry-tile__icon {
+    width: 40px;
+    height: 40px;
+  }
+  .iv-entry-tile__title {
+    font-size: 1.0625rem;
+  }
+  .iv-entry-tile__text {
+    font-size: 0.875rem;
+  }
+  .iv-entry-door__head h2 {
+    font-size: 1.1875rem;
+  }
+  .iv-entry-list__group a.iv-entry-host {
+    display: none;
+  }
+}
+/* Overlays: full screen on the phone */
+@media (max-width: 599.98px) {
+  .iv-scrim.iv-entry-scrim-full {
+    padding: 0;
+  }
+  .iv-entry-scrim-full > .iv-sidepanel.iv-entry-panel,
+  .iv-entry-scrim-full > .iv-dialog.iv-entry-dialog {
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    max-height: none;
+    border-radius: 0;
+  }
+  .iv-entry-scrim-full > .iv-dialog.iv-entry-dialog {
+    padding: 16px;
+  }
+}
+.iv-compact .iv-scrim.iv-entry-scrim-full {
+  padding: 0;
+}
+.iv-compact .iv-entry-scrim-full > .iv-sidepanel.iv-entry-panel,
+.iv-compact .iv-entry-scrim-full > .iv-dialog.iv-entry-dialog {
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  border-radius: 0;
+}
+.iv-compact .iv-entry-scrim-full > .iv-dialog.iv-entry-dialog {
+  padding: 16px;
+}
+
+/* The kit's own, for the pieces D0 v138 draws with an inline style or a plain element: the
+   detail's title under « Tous les parcours », the list's lead in the panel, the sentence before
+   the other spaces under 600 px, « Choisir un parcours » as a button, the dialog's foot (« Suivre
+   un parcours guidé » on the left, « Se déconnecter » on the right). */
+.iv-entry-panel__title {
+  margin: 0 0 8px;
+  font: 600 1.25rem / 1.35 var(--font-display);
+}
+.iv-entry-panel__title:focus {
+  outline: none;
+}
+.iv-entry-panel__lead {
+  margin: 0 0 12px;
+}
+.iv-entry .iv-entry-sec__lead.iv-entry-others,
+.iv-entry-sec__lead.iv-entry-others {
+  margin: 16px 0 8px;
+}
+.iv-entry-guideline button.iv-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.iv-entry-dialog__actions {
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.iv-entry-dialog__actions > button.iv-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.iv-entry-account__form {
+  margin: 0;
+}
+/* The tabs are buttons here (D0 v138 draws links): no background of the browser's own, which
+   the dark theme paints grey under the label. */
+button.iv-tab {
+  border: 0;
+  background: none;
+  cursor: pointer;
+}

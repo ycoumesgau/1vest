@@ -1,0 +1,183 @@
+/* BO-70 « Documents » (D3 v160 `BO-70-documents`, `-documents-etats`, `-documents-390`), the
+   canvas's local rules (its `bo.css`): placements only. */
+.bo70-lede {
+  flex: 1;
+  min-width: 0;
+  max-width: 72ch;
+  margin: 0;
+  color: var(--text-muted);
+  font: 400 0.9375rem / 1.4 var(--font-text);
+}
+.bo70-filters .iv-field {
+  flex-basis: 156px;
+}
+.bo70-filters .bo70-category {
+  flex-basis: 200px;
+}
+/* « Publié » and « État » (D3 v202 `BO-70-documents`). */
+.bo70-filters .bo70-published {
+  flex-basis: 190px;
+}
+.bo70-filters .bo70-state {
+  flex-basis: 150px;
+}
+.bo70-filters .bo70-holder {
+  flex-basis: 220px;
+}
+.bo70-c-category {
+  width: 200px;
+}
+.bo70-c-attached {
+  width: 230px;
+}
+.bo70-c-period {
+  width: 150px;
+}
+.bo70-c-published {
+  width: 170px;
+}
+.bo70-c-visible {
+  width: 190px;
+}
+/* « Actions » and « Retrait » (D3 v202 #865). */
+.bo70-c-actions {
+  width: 56px;
+}
+td.bo70-c-actions {
+  text-align: end;
+}
+.bo70-c-withdrawal {
+  width: 220px;
+}
+.bo70-table td .iv-badge + small {
+  display: block;
+}
+.bo70-actions-cell {
+  position: relative;
+  display: inline-block;
+}
+.bo70-menu {
+  position: fixed;
+  z-index: 30;
+  width: 260px;
+}
+.bo70-phone-line {
+  position: relative;
+  padding-inline-end: 56px;
+}
+.bo70-phone-actions {
+  position: absolute;
+  top: 8px;
+  inset-inline-end: 4px;
+}
+.bo70-table tr.is-new > td {
+  background: var(--state-hover);
+}
+
+/* The phone's list (D3 v160 `BO-70-documents-390`). */
+.bo70-phone {
+  display: none;
+}
+.bo-flist {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-radius: var(--radius-12);
+  background: var(--surface-raised);
+  box-shadow: var(--elevation-1);
+}
+.bo-flist > li {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border);
+}
+.bo-flist > li:last-child {
+  border-bottom: 0;
+}
+.bo-flist__kv {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 4px 12px;
+  margin: 0;
+  font: 400 0.875rem / 1.4 var(--font-text);
+}
+.bo-flist__kv dt {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+.bo-flist__kv dd {
+  margin: 0;
+}
+.bo-flist__kv small,
+.bo-flist small {
+  display: block;
+  color: var(--text-muted);
+  font-size: 0.8125rem;
+}
+
+.bo70-actions .bo70-narrow {
+  display: none;
+}
+
+@media (max-width: 599.98px) {
+  .bo70-lede {
+    display: none;
+  }
+  /* At 390 px « Dépôt en masse » comes after « Déposer un document », both small (D3 v202). */
+  .bo70-actions .bo70-wide {
+    display: none;
+  }
+  .bo70-actions .bo70-narrow {
+    display: inline-flex;
+  }
+  .bo70-table {
+    display: none;
+  }
+  .bo70-phone {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+/* « État : Retirés » (D3 v202 #865, state 6): « Document » keeps the free width. */
+.bo70-table--withdrawn .bo70-c-category {
+  width: 150px;
+}
+.bo70-table--withdrawn .bo70-c-attached {
+  width: 170px;
+}
+.bo70-table--withdrawn .bo70-c-withdrawal {
+  width: 200px;
+}
+
+/* « Déposer un document », D3 v203 `BO-70-depot-etats` (#876). The upload's line: its buttons
+   under the name and the bar (states 2 and 3), its failure in red. */
+.bo70d-upload-actions {
+  grid-column: 2 / -1;
+  justify-self: start;
+  flex-wrap: wrap;
+}
+.bo70d-upload-failed {
+  color: var(--status-error);
+}
+/* « Publier » refused (state 7): the banner at the top of the body, which takes the focus. */
+.bo70d-refusal {
+  margin: 0 0 16px;
+}
+.bo70d-refusal:focus {
+  outline: none;
+}
+/* « Qui verra », the count running (states 8 and « 8 bis »): the skeleton’s lines. */
+.bo70d-skeleton {
+  display: inline-block;
+  height: 14px;
+  max-width: 100%;
+}
+/* The list unavailable (state 11): the filters inactive, as drawn. */
+.bo70-filters[data-off] {
+  opacity: 0.55;
+}

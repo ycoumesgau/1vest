@@ -1,0 +1,4 @@
+ALTER TABLE "app"."adviser_introduction" ALTER COLUMN "fund_id" DROP NOT NULL;--> statement-breakpoint
+ALTER TABLE "app"."adviser_introduction" ALTER COLUMN "share_class_id" DROP NOT NULL;--> statement-breakpoint
+CREATE UNIQUE INDEX "adviser_introduction_open_no_fund_key" ON "app"."adviser_introduction" USING btree ("holder_id") WHERE "app"."adviser_introduction"."fund_id" IS NULL AND "app"."adviser_introduction"."status" NOT IN ('accepted', 'closed');--> statement-breakpoint
+ALTER TABLE "app"."adviser_introduction" ADD CONSTRAINT "adviser_introduction_fund_whole" CHECK (("app"."adviser_introduction"."fund_id" IS NULL) = ("app"."adviser_introduction"."share_class_id" IS NULL));

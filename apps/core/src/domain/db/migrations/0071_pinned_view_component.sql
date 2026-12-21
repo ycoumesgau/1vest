@@ -1,0 +1,1 @@
+ALTER TABLE "app"."pinned_view" ADD COLUMN "component" smallint;

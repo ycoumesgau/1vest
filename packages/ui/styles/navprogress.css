@@ -1,0 +1,109 @@
+/* D0 v148 (14/12/2026): NavPending, the feedback between a click on a navigation link and the
+   next page (the clicked link pressed, a 3 px bar at the top of the window, level 21). Copied
+   from `css-navpending-v148.css.txt`, rules and values unchanged but the specimens' stage. */
+.iv-navprogress {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 21;
+  height: 3px;
+  overflow: hidden;
+  pointer-events: none;
+  opacity: 0;
+}
+.iv-navprogress__bar {
+  display: block;
+  height: 100%;
+  background: var(--text-accent);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.7);
+  transform: scaleX(0.08);
+  transform-origin: 0 50%;
+}
+[dir="rtl"] .iv-navprogress__bar {
+  transform-origin: 100% 50%;
+}
+.iv-navprogress.is-active {
+  opacity: 1;
+  transition: opacity 0s linear 150ms;
+}
+.iv-navprogress.is-active .iv-navprogress__bar {
+  animation: iv-navtrickle 8s cubic-bezier(0.1, 0.7, 0.2, 1) 150ms both;
+}
+.iv-navprogress.is-done {
+  opacity: 0;
+  transition: opacity var(--duration-200) linear var(--duration-200);
+}
+.iv-navprogress.is-done .iv-navprogress__bar {
+  animation: none;
+  transform: scaleX(1);
+  transition: transform var(--duration-200) var(--easing-standard);
+}
+@keyframes iv-navtrickle {
+  from {
+    transform: scaleX(0.08);
+  }
+  to {
+    transform: scaleX(0.9);
+  }
+}
+.iv-sidenav a[aria-busy="true"] {
+  background: var(--state-pressed);
+  cursor: progress;
+}
+.iv-sidenav a[aria-busy="true"]::after {
+  content: "";
+  flex: none;
+  width: 16px;
+  height: 16px;
+  box-sizing: border-box;
+  border: 2px solid color-mix(in srgb, var(--text) 18%, transparent);
+  border-top-color: var(--text-accent);
+  border-radius: 50%;
+  opacity: 0;
+  animation:
+    iv-spin 0.8s linear infinite,
+    iv-navshow 0s linear 400ms forwards;
+}
+.iv-sidenav--collapsed a[aria-busy="true"]::after {
+  display: none;
+}
+.iv-tabbar a[aria-busy="true"] {
+  color: var(--text);
+  cursor: progress;
+}
+.iv-tabbar a[aria-busy="true"] .iv-tabbar__icon {
+  background: var(--state-pressed);
+  color: var(--text);
+}
+.iv-apptab[aria-busy="true"],
+.iv-appcrumb a[aria-busy="true"],
+.iv-crumb a[aria-busy="true"] {
+  background: var(--state-pressed);
+  border-radius: var(--radius-4);
+  cursor: progress;
+}
+@keyframes iv-navshow {
+  to {
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .iv-navprogress.is-active .iv-navprogress__bar,
+  .iv-navprogress.is-done .iv-navprogress__bar {
+    animation: none;
+    transform: scaleX(1);
+    transition: none;
+  }
+  .iv-navprogress.is-done {
+    transition: none;
+  }
+  .iv-sidenav a[aria-busy="true"]::after {
+    content: "…";
+    width: auto;
+    height: auto;
+    border: 0;
+    border-radius: 0;
+    color: var(--text-muted);
+    font: 700 1rem / 1 var(--font-text);
+    animation: iv-navshow 0s linear 400ms forwards;
+  }
+}

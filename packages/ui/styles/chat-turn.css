@@ -1,0 +1,36 @@
+/* D0 v124's rules for ChatPanel during a turn (#870), in a file of their own: copied verbatim from
+   `docs/design/frames/kit-d0-v124/css-chatpanel-turn-v124.css.txt`, until the sheet of that
+   version is copied. */
+/* Version 124 (07/12/2026): ChatPanel during a turn, step line and the line under the field (#870). */
+.iv-bubble.iv-bubble--turn .iv-bubble__step {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  color: var(--text-muted);
+  font: 400 0.875rem / 1.4 var(--font-text);
+}
+.iv-bubble.iv-bubble--turn .iv-bubble__step .iv-typing {
+  flex: none;
+}
+.iv-bubble.iv-bubble--turn .iv-bubble__late {
+  margin: 6px 0 0;
+  padding-inline-start: 38px;
+  color: var(--text-muted);
+  font: 400 0.8125rem / 1.4 var(--font-text);
+}
+.iv-chat .iv-chat__wait {
+  margin: -2px 0 0;
+  padding: 0 16px 8px;
+  color: var(--text-muted);
+  font: 400 0.75rem / 1.4 var(--font-text);
+}
+.iv-chat--page .iv-chat__wait {
+  width: 100%;
+  max-width: 760px;
+  margin-inline: auto;
+}
+.iv-turntable td:first-child {
+  font-family: var(--font-mono, monospace);
+  font-size: 0.8125rem;
+}

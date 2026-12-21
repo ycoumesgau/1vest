@@ -1,0 +1,114 @@
+{
+  "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+  "vcs": {
+    "enabled": true,
+    "clientKind": "git",
+    "useIgnoreFile": true
+  },
+  "files": {
+    "includes": [
+      "**",
+      "!**/node_modules",
+      "!**/.next",
+      "!apps/core/src/cms/payload-types.ts",
+      "!apps/core/src/cms/migrations",
+      "!apps/core/src/app/(payload)",
+      "!apps/core/src/domain/db/migrations/meta",
+      "!.claude",
+      "!scripts",
+      "!.githooks",
+      "!pnpm-lock.yaml",
+      "!**/*.md",
+      "!packages/ui/design-system",
+      "!packages/places/data"
+    ]
+  },
+  "formatter": {
+    "indentStyle": "space",
+    "indentWidth": 2,
+    "lineWidth": 100
+  },
+  "javascript": {
+    "formatter": {
+      "quoteStyle": "single",
+      "semicolons": "asNeeded",
+      "trailingCommas": "all"
+    }
+  },
+  "assist": {
+    "actions": {
+      "source": {
+        "organizeImports": "on"
+      }
+    }
+  },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "preset": "recommended",
+      "style": {
+        "noJsxLiterals": {
+          "level": "error",
+          "options": {
+            "noStrings": false
+          }
+        }
+      }
+    }
+  },
+  "overrides": [
+    {
+      "includes": ["apps/investor/**", "apps/partner/**", "apps/backoffice/**", "packages/**"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "paths": {
+                  "payload": "Only apps/core holds the CMS and the database. Call the core API.",
+                  "pg": "Only apps/core holds the CMS and the database. Call the core API.",
+                  "postgres": "Only apps/core holds the CMS and the database. Call the core API.",
+                  "drizzle-orm": "Only apps/core holds the CMS and the database. Call the core API.",
+                  "drizzle-kit": "Only apps/core holds the CMS and the database. Call the core API.",
+                  "kysely": "Only apps/core holds the CMS and the database. Call the core API.",
+                  "prisma": "Only apps/core holds the CMS and the database. Call the core API.",
+                  "@vercel/postgres": "Only apps/core holds the CMS and the database. Call the core API.",
+                  "@supabase/supabase-js": "Only apps/core holds the CMS and the database. Call the core API."
+                },
+                "patterns": [
+                  {
+                    "group": [
+                      "@payloadcms/**",
+                      "drizzle-orm/**",
+                      "pg/**",
+                      "pg-*",
+                      "postgres/**",
+                      "@supabase/**",
+                      "@neondatabase/**",
+                      "@prisma/**",
+                      "@vercel/postgres/**",
+                      "@1vest/core",
+                      "@1vest/core/**"
+                    ],
+                    "message": "Only apps/core holds the CMS and the database. Call the core API."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "includes": ["**/*.test.ts", "**/*.test.tsx", "tests/**"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noJsxLiterals": "off"
+          }
+        }
+      }
+    }
+  ]
+}

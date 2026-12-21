@@ -1,0 +1,213 @@
+/* PAR-21 « Fiche d'un foyer » (D2 v148 `PAR-21-foyer`) and the « Revue annuelle » box and window
+   (D2 v150 `PAR-21`, `PAR-21-foyer-etats` states 1 and 2). */
+
+.par-review__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.par-review__present {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+.par-review__present legend {
+  padding: 0;
+}
+.par-review__channel .iv-segmented {
+  flex-wrap: nowrap;
+  white-space: nowrap;
+  overflow-x: auto;
+  max-width: 100%;
+}
+.par-review__date .iv-input {
+  max-width: 180px;
+}
+
+.par-household__restricted {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+/* D2 v202 PAR-dossier-refuse 3 (#1057): one line per subscriber in the banner. */
+.par-household__none {
+  margin: 8px 0 0;
+  padding-inline-start: 18px;
+}
+
+.par-household__note {
+  margin-top: 12px;
+}
+
+.par-souscr td:nth-child(2),
+.par-souscr td:nth-child(3),
+.par-souscr td:nth-child(4) {
+  white-space: nowrap;
+}
+.par-souscr td:first-child {
+  min-width: 240px;
+}
+.par-souscr small {
+  color: var(--text-muted);
+}
+@media (max-width: 1199.98px) {
+  .par-souscr thead {
+    display: none;
+  }
+  .par-souscr tr {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 16px;
+    row-gap: 8px;
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--border);
+  }
+  .par-souscr tfoot tr {
+    border-bottom: 0;
+  }
+  .par-souscr.iv-datatable-wrap td,
+  .par-souscr.iv-datatable-wrap th {
+    border: 0;
+    padding: 0;
+    min-width: 0;
+    white-space: normal;
+  }
+  .par-souscr td:first-child,
+  .par-souscr tfoot th {
+    grid-column: 1 / span 2;
+    grid-row: 1;
+  }
+  .par-souscr td:last-child {
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: end;
+    text-align: end;
+  }
+  .par-souscr tbody td:not(:first-child):not(:last-child) {
+    grid-row: 2;
+    overflow-wrap: anywhere;
+  }
+  .par-souscr tbody td .iv-badge {
+    white-space: normal;
+    max-width: 100%;
+  }
+  .par-souscr tbody td:not(:first-child):not(:last-child)::before {
+    content: attr(data-label);
+    display: block;
+    color: var(--text-muted);
+    font: 400 0.75rem / 1.333 var(--font-text);
+    margin-bottom: 2px;
+  }
+}
+
+/* « Relancer … » and the owner, side by side in « Ce qui est attendu ». */
+.par-household__trail {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px 12px;
+}
+.par-household__trail .iv-button {
+  white-space: nowrap;
+}
+/* « Possible à partir du … » under a held button, and the trail's own line. */
+.par-household__held {
+  flex-basis: 100%;
+  text-align: end;
+}
+.par-household__add {
+  display: inline-block;
+  margin-top: 12px;
+}
+
+/* A household's tab: each subscriber's own, under its name. */
+.par-household__tab {
+  gap: 16px;
+}
+.par-household__tab + .par-household__tab {
+  margin-top: 16px;
+}
+.par-household__tabhead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+
+/* « Aider à mettre à jour » (D2 v151 state 12): the menu « Quel dossier ? ». */
+.par-help__menu {
+  min-width: min(560px, calc(100vw - 32px));
+}
+.par-help__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  min-height: 56px;
+  padding: 8px 12px;
+  text-decoration: none;
+  color: inherit;
+}
+.par-help__text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+}
+.par-help__text small {
+  color: var(--text-muted);
+}
+
+/* « La même revue pour tout le foyer » off: one block per client (D2 v151 state 13). */
+.par-review__same {
+  max-width: none;
+}
+.par-review__same-help {
+  display: block;
+  color: var(--text-muted);
+}
+.par-review__block {
+  gap: 14px;
+  margin: 0;
+  padding: 16px;
+}
+.par-review__who {
+  font-weight: 600;
+  margin: 0;
+}
+.par-review__covers {
+  margin: 0;
+}
+.par-review__when {
+  gap: 16px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+.par-review__block .par-review__date {
+  flex: none;
+  width: 160px;
+}
+.par-review__attach {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+/* « Sortir du foyer », « Rattacher à un foyer »: what changes (D2 v150 states 3, 8 and 9). */
+.par-household__changes {
+  margin: 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}

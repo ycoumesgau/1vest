@@ -1,0 +1,39 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "regions": ["cdg1"],
+  "ignoreCommand": "test \"$VERCEL_GIT_COMMIT_REF\" != \"main\"",
+  "functions": {
+    "src/app/v1/**/spoken-turns/route.ts": {
+      "supportsCancellation": true
+    }
+  },
+  "crons": [
+    {
+      "path": "/v1/machine/scheduler/outbox",
+      "schedule": "*/5 * * * *"
+    },
+    {
+      "path": "/v1/machine/scheduler/summaries",
+      "schedule": "0 * * * *"
+    },
+    {
+      "path": "/v1/machine/scheduler/votes",
+      "schedule": "1 * * * *"
+    },
+    {
+      "path": "/v1/machine/scheduler/files",
+      "schedule": "15 2 * * *"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive, nosnippet, noimageindex, noai, noimageai"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,348 @@
+/*
+ * D0 v165 (15 December 2026): two motion fixes asked by the owner while testing the journeys.
+ * Copied from `design/passes/D0/frames-issues/v165/css-99-version165.css.txt`, comments in
+ * English; the specimens' layout classes and the looping specimen are left out.
+ */
+
+/* JourneyEnd: a success badge drawn once as the window opens, on one spacing grid. */
+.iv-journeyend.iv-journeyend--v165 {
+  gap: 32px;
+  padding: 32px;
+}
+.iv-journeyend--v165 .iv-journeyend__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: -16px;
+}
+.iv-journeyend--v165 .iv-journeyend__top .iv-guidetag {
+  margin: 0;
+}
+.iv-journeyend--v165 .iv-journeyend__hero {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.iv-journeyend--v165 .iv-journeyend__titles {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  animation: iv-je-rise 360ms cubic-bezier(0.2, 0.8, 0.2, 1) 120ms both;
+}
+.iv-journeyend--v165 .iv-journeyend__kicker {
+  flex: none;
+}
+.iv-journeyend--v165 .iv-journeyend__badge {
+  flex: none;
+  width: 64px;
+  height: 64px;
+}
+.iv-journeyend--v165 .iv-journeyend__badge svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.iv-journeyend--v165 .iv-journeyend__ring {
+  fill: var(--bronze-50);
+  stroke: var(--bronze);
+  stroke-width: 3;
+  stroke-dasharray: 132;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: iv-je-ring 360ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+.iv-journeyend--v165 .iv-journeyend__tick {
+  fill: none;
+  stroke: var(--bronze-ink);
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 30;
+  animation: iv-je-tick 280ms cubic-bezier(0.2, 0.8, 0.2, 1) 240ms both;
+}
+.iv-journeyend--v165 .iv-journeyend__burst {
+  fill: none;
+  stroke: var(--bronze);
+  stroke-width: 3;
+  stroke-linecap: round;
+  opacity: 0;
+  transform-box: view-box;
+  transform-origin: 32px 32px;
+  animation: iv-je-burst 560ms cubic-bezier(0.2, 0.8, 0.2, 1) 380ms both;
+}
+@keyframes iv-je-ring {
+  from {
+    stroke-dashoffset: 132;
+    fill-opacity: 0;
+    transform: scale(0.6);
+  }
+  to {
+    stroke-dashoffset: 0;
+    fill-opacity: 1;
+    transform: scale(1);
+  }
+}
+@keyframes iv-je-tick {
+  from {
+    stroke-dashoffset: 30;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes iv-je-burst {
+  0% {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+  40% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.15);
+  }
+}
+@keyframes iv-je-rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.iv-journeyend--v165 .iv-journeyend__badge.is-still *,
+.iv-journeyend--v165 .is-still ~ .iv-journeyend__titles {
+  animation: none;
+}
+.iv-journeyend--v165 .iv-journeyend__badge.is-still .iv-journeyend__burst {
+  display: none;
+}
+.iv-journeyend--v165 .iv-journeyend__sec {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+}
+.iv-journeyend--v165 .iv-journeyend__h {
+  margin: 0;
+}
+.iv-journeyend--v165 .iv-journeyend__seen {
+  gap: 8px;
+}
+.iv-journeyend--v165 .iv-journeyend__next {
+  gap: 16px;
+  align-items: start;
+}
+.iv-journeyend--v165 .iv-journeyend__next--n3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.iv-journeyend--v165 .iv-journeyend__next--n2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.iv-journeyend--v165 .iv-journeyend__next--n1 {
+  grid-template-columns: minmax(0, 336px);
+}
+.iv-journeyend--v165 .iv-followup {
+  gap: 4px;
+  padding: 16px;
+}
+.iv-journeyend--v165 .iv-followup__meta {
+  margin: 0;
+}
+.iv-journeyend--v165 .iv-followup > .iv-button {
+  margin-top: 8px;
+}
+.iv-journeyend--v165 .iv-journeyend__free {
+  padding: 16px 20px;
+}
+.iv-journeyend--v165 .iv-journeyend__free ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+}
+.iv-journeyend--v165 .iv-journeyend__acts {
+  gap: 12px;
+  margin: 0;
+}
+.iv-journeyend--v165 .iv-journeyend__coll {
+  margin: 0;
+}
+.iv-journeyend--v165.iv-journeyend--sheet {
+  gap: 24px;
+  padding: 24px 16px;
+}
+.iv-journeyend--v165.iv-journeyend--sheet .iv-journeyend__next,
+.iv-compact .iv-journeyend--v165 .iv-journeyend__next {
+  grid-template-columns: minmax(0, 1fr);
+}
+.iv-journeyend--v165.iv-journeyend--sheet .iv-journeyend__acts {
+  flex-direction: column;
+  align-items: stretch;
+}
+@media (prefers-reduced-motion: reduce) {
+  .iv-journeyend--v165 .iv-journeyend__badge *,
+  .iv-journeyend--v165 .iv-journeyend__titles {
+    animation: none;
+  }
+  .iv-journeyend--v165 .iv-journeyend__burst {
+    display: none;
+  }
+}
+
+/* GuideRelay: the file slides along the links. The trail's stop at the core is the way's share
+   at the core (`--iv-route-core`, set per way: .29 from a space above to the back office). */
+.iv-ecosys--travel .iv-ecosys__route {
+  fill: none;
+  stroke: var(--bronze);
+  stroke-width: 3;
+  stroke-linejoin: round;
+  stroke-dasharray: 1 1;
+  stroke-dashoffset: 1;
+}
+.iv-ecosys--travel .iv-ecosys__route--done {
+  stroke-dashoffset: 0;
+}
+.iv-ecosys--travel .iv-ecosys__node.is-from rect,
+.iv-ecosys--travel.is-arrived .iv-ecosys__node.is-to rect,
+.iv-ecosys--reduced .iv-ecosys__node.is-to rect {
+  fill: rgba(255, 255, 255, 0.16);
+  stroke: var(--bronze);
+  stroke-width: 2.5;
+}
+.iv-ecosys--travel.is-core .iv-ecosys__core circle {
+  stroke-width: 4;
+}
+.iv-ecosys--play .iv-ecosys__route {
+  animation: iv-rl-route 2.3s linear both;
+}
+.iv-ecosys--play .iv-ecosys__core circle {
+  animation: iv-rl-core 2.3s linear both;
+}
+.iv-ecosys--play .iv-ecosys__node.is-to rect {
+  animation: iv-rl-to 2.3s linear both;
+}
+.iv-ecosys--play .iv-ecosys__node.is-from rect {
+  animation: iv-rl-from 2.3s linear both;
+}
+.iv-ecosys--reduced .iv-ecosys__mover {
+  animation: iv-rl-fade 200ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+@keyframes iv-rl-route {
+  0%,
+  13% {
+    stroke-dashoffset: 1;
+    animation-timing-function: cubic-bezier(0.45, 0, 0.2, 1);
+  }
+  47.8%,
+  65.2% {
+    stroke-dashoffset: var(--iv-route-core, 0.29);
+    animation-timing-function: cubic-bezier(0.45, 0, 0.2, 1);
+  }
+  87%,
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes iv-rl-core {
+  0%,
+  47.8% {
+    stroke-width: 2;
+  }
+  56% {
+    stroke-width: 4;
+  }
+  65.2%,
+  100% {
+    stroke-width: 2;
+  }
+}
+@keyframes iv-rl-to {
+  0%,
+  87% {
+    fill: rgba(255, 255, 255, 0.08);
+    stroke: rgba(255, 255, 255, 0.55);
+    stroke-width: 1.5;
+  }
+  100% {
+    fill: rgba(255, 255, 255, 0.16);
+    stroke: var(--bronze);
+    stroke-width: 2.5;
+  }
+}
+@keyframes iv-rl-from {
+  0% {
+    fill: rgba(255, 255, 255, 0.08);
+    stroke: rgba(255, 255, 255, 0.55);
+    stroke-width: 1.5;
+  }
+  8.7%,
+  100% {
+    fill: rgba(255, 255, 255, 0.16);
+    stroke: var(--bronze);
+    stroke-width: 2.5;
+  }
+}
+@keyframes iv-rl-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .iv-ecosys--play .iv-ecosys__mover {
+    display: none;
+  }
+  .iv-ecosys--play .iv-ecosys__route,
+  .iv-ecosys--play .iv-ecosys__core circle,
+  .iv-ecosys--play .iv-ecosys__node rect {
+    animation: none;
+  }
+  .iv-ecosys--play .iv-ecosys__route {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* D0 v166 (owner, 15 December 2026): the header centred on the badge, follow-up cards of one
+   height with « Commencer » at their foot. Replaces v165's « button never pushed down ». */
+.iv-journeyend.iv-journeyend--v165 :is(.iv-journeyend__titles, .iv-followup) > p {
+  margin: 0;
+}
+.iv-journeyend.iv-journeyend--v165 .iv-journeyend__titles {
+  gap: 4px;
+  justify-content: center;
+}
+.iv-journeyend.iv-journeyend--v165 .iv-journeyend__title {
+  margin: 0;
+}
+.iv-journeyend.iv-journeyend--v165 .iv-journeyend__next {
+  align-items: stretch;
+}
+.iv-journeyend.iv-journeyend--v165 .iv-followup {
+  gap: 0;
+  height: 100%;
+  box-sizing: border-box;
+}
+.iv-journeyend.iv-journeyend--v165 .iv-followup > .iv-followup__title {
+  margin-top: 8px;
+}
+.iv-journeyend.iv-journeyend--v165 .iv-followup > .iv-followup__meta {
+  margin-top: 4px;
+}
+.iv-journeyend.iv-journeyend--v165 .iv-followup > .iv-button {
+  margin-top: auto;
+}
+.iv-journeyend.iv-journeyend--v165 .iv-followup > p:nth-last-child(2) {
+  margin-bottom: 16px;
+}
+.iv-journeyend.iv-journeyend--v165 .iv-followup > .iv-followup__fail {
+  margin-top: 12px;
+}

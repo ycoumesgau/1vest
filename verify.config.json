@@ -1,0 +1,82 @@
+{
+  "fast": [
+    {
+      "name": "agent memory",
+      "run": "node scripts/agent-memory-check.mjs"
+    },
+    {
+      "name": "format and lint",
+      "run": "pnpm exec biome ci ."
+    },
+    {
+      "name": "secrets",
+      "run": "pnpm exec secretlint \"**/*\""
+    },
+    {
+      "name": "types",
+      "run": "pnpm -r run typecheck"
+    },
+    {
+      "name": "outside the workspace",
+      "run": "node scripts/outside-checks.mjs"
+    },
+    {
+      "name": "tests",
+      "run": "pnpm exec vitest run --project structure --project core-unit --project ui --project ui-server --project ui-dom --project portal --project dictation --project partner --project backoffice --project investor --project investor-dom --project places"
+    }
+  ],
+  "full": [
+    {
+      "name": "database",
+      "group": "database",
+      "run": "pnpm exec vitest run --project core-db",
+      "shardArg": "--shard"
+    },
+    {
+      "name": "build core",
+      "group": "build",
+      "run": "pnpm --filter @1vest/core run build"
+    },
+    {
+      "name": "build investor",
+      "group": "build",
+      "run": "pnpm --filter @1vest/investor run build"
+    },
+    {
+      "name": "build partner",
+      "group": "build",
+      "run": "pnpm --filter @1vest/partner run build"
+    },
+    {
+      "name": "build backoffice",
+      "group": "build",
+      "run": "pnpm --filter @1vest/backoffice run build"
+    },
+    {
+      "name": "accessibility",
+      "group": "build",
+      "run": "node scripts/accessibility.mjs",
+      "shardArg": "--shard"
+    }
+  ],
+  "shards": {
+    "database": 3,
+    "build": 3
+  },
+  "fastBudgetSeconds": 300,
+  "notCovered": {
+    "fast": [
+      "the database: migration replay, drift and guards run in the full level",
+      "the builds of the four apps",
+      "a server component built by Next: the kit's server-safe modules are rendered with React's server build in a test, not bundled by `next build`",
+      "a folder outside the workspace that `scripts/outside-checks.mjs` does not declare (named in its output), and what the outside folders need beyond their own check: a device, an Expo build, a LiveKit room, a Salesforce org"
+    ],
+    "full": [
+      "the database tests need TEST_DATABASE_URL, a Postgres they may create databases on (CI starts one)",
+      "accessibility beyond axe-core's automated WCAG A and AA rules: most RGAA criteria need a person, and no conformity level comes from this run (#53)",
+      "a browser beyond that test: no interaction, no client error, and no browser but Chromium",
+      "what Vercel serves: a green build is not a deployed app",
+      "the Supabase database itself: migrations reach it only through the production build"
+    ]
+  }
+}

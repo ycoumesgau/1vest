@@ -1,0 +1,36 @@
+{
+  "name": "@1vest/video-assistant",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "texts": "node scripts/copy-texts.mjs",
+    "fixtures": "node scripts/copy-fixtures.mjs",
+    "check": "node scripts/copy-texts.mjs --check && node scripts/copy-fixtures.mjs --check && tsc -p tsconfig.json && vitest run",
+    "dev": "pnpm build && node dist/agent.js dev",
+    "start": "node dist/agent.js start"
+  },
+  "dependencies": {
+    "@livekit/agents": "1.11.0",
+    "@livekit/agents-plugin-cartesia": "1.11.0",
+    "@livekit/agents-plugin-deepgram": "1.11.0",
+    "@livekit/agents-plugin-mistralai": "1.11.0",
+    "@livekit/agents-plugin-runway": "1.11.0",
+    "@livekit/agents-plugin-silero": "1.11.0",
+    "@livekit/rtc-node": "1.2.3",
+    "@mistralai/mistralai": "3.5.0",
+    "zod": "4.1.12"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.4",
+    "livekit-server-sdk": "2.20.1",
+    "typescript": "6.0.3",
+    "vitest": "5.0.1"
+  }
+}

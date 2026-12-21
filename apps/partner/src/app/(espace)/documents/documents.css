@@ -1,0 +1,76 @@
+/* PAR-50 (D2 v144): the funds' and the clients' documents side by side, 400 px at least each;
+   the firm's documents under them, full width. */
+.par-docs__two {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+.par-docs .par-docs__pick {
+  max-width: none;
+  margin-bottom: 16px;
+}
+.par-docs__group {
+  margin: 0 0 8px;
+}
+.par-docs__group ~ .par-docs__group {
+  margin-top: 16px;
+}
+.iv-app .par-docs__note {
+  margin-top: 12px;
+}
+/* State 1, compact (D2 « PAR-50 · États »): a line in bold and a footnote. */
+.par-docs__empty .par-docs__empty-title {
+  font-weight: 600;
+}
+/* While `core` is read again after a choice, the documents under it wait, dimmed. */
+.par-docs__body[aria-busy="true"] {
+  opacity: 0.5;
+  pointer-events: none;
+  transition: opacity 150ms ease-out;
+}
+/* PAR-51 (D2 v172): the firm's documents, its agreement then its statements by quarter. */
+.iv-app .par-docs__firm-group {
+  margin: 16px 0 8px;
+}
+.iv-app .par-docs__firm-after {
+  margin: 8px 0 0;
+}
+.iv-app .par-docs__firm-none {
+  margin: 0;
+}
+.par-docs__narrow {
+  display: none;
+}
+/* Under 600 px the table becomes a list by quarter (state 6), as PAR-52's statements. */
+.par-docs__quarters {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.par-docs__quarters > li {
+  padding: 12px 0;
+  border-top: 1px solid var(--border);
+}
+.iv-app .par-docs__quarter {
+  margin: 0 0 4px;
+}
+.iv-app .par-docs__quarter-meta {
+  margin: 0 0 8px;
+}
+.par-docs__quarter-acts {
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+@media (max-width: 599.98px) {
+  .par-docs__wide {
+    display: none;
+  }
+  .par-docs__narrow {
+    display: revert;
+  }
+  ul.par-docs__narrow {
+    display: block;
+  }
+}

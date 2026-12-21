@@ -1,0 +1,133 @@
+/*
+ * BO-33 « Fiche entité » (D3 v92 `BO-33-entite`, v174 `-390`, v226 `-etats`): placements only, in
+ * a file of its own so that the back office's shared sheet is not edited by every branch.
+ */
+
+/* Eight facts on two rows from 720 px, two columns under it. */
+.bo33-facts {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+@media (max-width: 720px) {
+  .bo33-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* The graph alone, read only: no side column for a node's box. */
+.iv-graphwrap.bo33-graph {
+  grid-template-columns: minmax(0, 1fr);
+}
+/* The title the tools hold from 600 px; under it, above the kit's list. */
+.bo33-graph__title {
+  display: none;
+}
+@media (max-width: 599.98px) {
+  .bo33-graph__title {
+    display: block;
+    margin: 0 0 8px;
+  }
+}
+/* Validated only: the legend has no dashed line to explain (D3 v92). */
+.bo33-graph .iv-graph__legend > span:has(> i.is-proposed) {
+  display: none;
+}
+
+.bo33-why {
+  margin: 0 0 8px;
+}
+.bo33-plain {
+  margin: 0;
+}
+.bo33-line {
+  display: block;
+}
+.bo33-line + .bo33-line {
+  margin-top: 6px;
+}
+
+/* « Personnes et rôles »: cards under 600 px (v174), as BO-60's phone list. */
+.bo33-phone {
+  display: none;
+}
+.bo33-phone .bo-fgroup {
+  margin: 8px 0 0;
+  color: var(--text-muted);
+  font: 600 0.75rem / 1.333 var(--font-text);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.bo33-phone .bo-flist {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-radius: var(--radius-12);
+  background: var(--surface-raised);
+  box-shadow: var(--elevation-1);
+}
+.bo33-phone .bo-flist > li {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border);
+}
+.bo33-phone .bo-flist > li:last-child {
+  border-bottom: 0;
+}
+.bo33-phone .bo-flist__kv {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 4px 12px;
+  margin: 0;
+  font: 400 0.875rem / 1.4 var(--font-text);
+}
+.bo33-phone .bo-flist__kv dt {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+.bo33-phone .bo-flist__kv dd {
+  margin: 0;
+}
+.bo33-phone .bo-flist small {
+  display: block;
+  color: var(--text-muted);
+  font-size: 0.8125rem;
+}
+@media (max-width: 599.98px) {
+  .bo33-wide {
+    display: none;
+  }
+  .bo33-phone {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+/* A household's company: its card beside the head (D3 v226 4), under it below 960 px. */
+.bo33-headcols {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 440px;
+  gap: 24px;
+  align-items: start;
+}
+@media (max-width: 959.98px) {
+  .bo33-headcols {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.bo33-why + .iv-kv {
+  margin-top: 12px;
+}
+.bo33-headcols .bo33-facts {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+/* D3 v239 `BO-33-entite-etats-390`: the facts in one column on a phone. */
+@media (max-width: 599.98px) {
+  .bo33-facts,
+  .bo33-headcols .bo33-facts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

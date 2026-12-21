@@ -1,0 +1,7 @@
+/* The notifications panel's foot, « Voir toutes les notifications » (D3 v238 `BO-10-notifications`,
+   #1244): drawn inline by the canvas, kept here until D0 carries it. */
+.iv-notifpanel__foot {
+  margin: 0;
+  padding: 12px 16px;
+  border-top: 1px solid var(--border);
+}

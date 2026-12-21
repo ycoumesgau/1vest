@@ -1,0 +1,55 @@
+/* PAR-21's « Contact » block (D2 v178 `PAR-26-suite` state 15): the title and its subtitle, the
+   lock line, the frame's label column (104 px), « Renvoyer l'invitation » and when it may go; at 390 px the labels above their values
+   and the button full width (15 e). */
+.par-contact__head {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.par-contact__lock {
+  display: flex;
+  gap: 6px;
+  align-items: flex-start;
+  margin: 12px 0 0;
+}
+.par-contact__resend {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 12px;
+  align-items: flex-start;
+}
+.par-contact__nobody {
+  margin: 4px 0 12px;
+}
+.par-contact .iv-kv {
+  grid-template-columns: 104px minmax(0, 1fr);
+  row-gap: 4px;
+}
+@media (max-width: 599.98px) {
+  .par-contact .iv-kv {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 2px;
+  }
+  .par-contact__resend {
+    align-items: stretch;
+  }
+}
+/* Each part of an address keeps together while it fits; the phone is a link at 390 px only. */
+.par-contact__part {
+  display: inline-block;
+  max-width: 100%;
+}
+.par-contact__tel {
+  display: none;
+}
+@media (max-width: 599.98px) {
+  .par-contact__phone {
+    display: none;
+  }
+  .par-contact__tel {
+    display: inline;
+  }
+}

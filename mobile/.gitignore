@@ -1,0 +1,18 @@
+node_modules/
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+*.tsbuildinfo
+.metro-health-check*
+npm-debug.*
+.env*.local
+# Apple signing material lives in EAS credentials, never here.
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
+# Generated native folders (continuous native generation).
+/ios
+/android

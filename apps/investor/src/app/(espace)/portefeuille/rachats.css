@@ -1,0 +1,77 @@
+/* INV-26 « Demande de rachat » (D1 v236 `Rachat*`): the spacing the frames give their boxes. */
+.inv-rach-box {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.inv-rach-box--16 {
+  gap: 16px;
+}
+.inv-rach-box--20 {
+  gap: 20px;
+}
+/* The fields of « Une partie » open under both cards, on the whole row (D1 `RachatMontant`). */
+.inv-rach-box .iv-radiocards--row > .iv-radiocards__more {
+  grid-column: 1 / -1;
+}
+.inv-rach-unit {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.inv-rach-field .iv-input {
+  max-width: 280px;
+}
+.inv-rach-est {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.inv-rach-code {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.inv-rach-row {
+  gap: 8px 12px;
+}
+.inv-rach-go {
+  gap: 12px 20px;
+}
+.inv-rach-know {
+  margin: 0;
+  padding-inline-start: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.inv-rach-main {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.inv-rach-spacer {
+  flex: 1;
+}
+
+/* INV-21's « Vos opérations », a redemption request (D1 v272 `PositionRachatsEtats`): its
+   reference and who asked it under « Demande de rachat », the amount's line under the amount. */
+.inv-pos-op {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+.inv-pos-amount {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+/* INV-21 for who reads without signing: a quiet line, its icon inline (#897, D1 suite v10). */
+.inv-pos-viewer {
+  margin: 0;
+}

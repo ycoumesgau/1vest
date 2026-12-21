@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <layouts>
+        <layout>Institutional Subscription</layout>
+        <sections>
+            <label>Institutional subscription</label>
+            <section>Souscription institutionnelle</section>
+        </sections>
+        <sections>
+            <label>Followed by the platform</label>
+            <section>Suivi par la plateforme</section>
+        </sections>
+    </layouts>
+    <quickActions>
+        <label>Start the subscription</label>
+        <name>Start_Subscription</name>
+    </quickActions>
+    <quickActions>
+        <label>Synchronise</label>
+        <name>Sync_Now</name>
+    </quickActions>
+    <recordTypes>
+        <label>Institutional subscription</label>
+        <name>Institutional_Subscription</name>
+    </recordTypes>
+    <validationRules>
+        <errorMessage>The subscription has started: its client group no longer changes.</errorMessage>
+        <name>Client_Group_Locked_After_Start</name>
+    </validationRules>
+</CustomObjectTranslation>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Translations xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customLabels>
+        <label>The LP started this subscription from their space: it is already under way.</label>
+        <name>Onevest_Start_By_Lp</name>
+    </customLabels>
+    <customLabels>
+        <label>The LP started a subscription from their space: get in touch</label>
+        <name>Onevest_Lp_Started_Task</name>
+    </customLabels>
+    <customLabels>
+        <label>The LP team&apos;s contact opened this subscription on the platform themselves. You are its sales contact: call them to guide them through it. Reference:</label>
+        <name>Onevest_Lp_Started_Task_Detail</name>
+    </customLabels>
+    <customLabels>
+        <label>An attachment comes with the request. It is kept in the platform.</label>
+        <name>Onevest_Case_Attachment</name>
+    </customLabels>
+    <customLabels>
+        <label>Subscription started. The invitation is on its way to the contact.</label>
+        <name>Onevest_Start_Done</name>
+    </customLabels>
+    <customLabels>
+        <label>This opportunity already has its subscription. No other was created.</label>
+        <name>Onevest_Start_Already</name>
+    </customLabels>
+    <customLabels>
+        <label>Only an institutional subscription opportunity starts a subscription.</label>
+        <name>Onevest_Start_Not_Institutional</name>
+    </customLabels>
+    <customLabels>
+        <label>Enter the opportunity&apos;s client group.</label>
+        <name>Onevest_Start_No_Account</name>
+    </customLabels>
+    <customLabels>
+        <label>The opportunity&apos;s account must be a client group.</label>
+        <name>Onevest_Start_Not_Client_Group</name>
+    </customLabels>
+    <customLabels>
+        <label>Choose the fund and the share class.</label>
+        <name>Onevest_Start_No_Share_Class</name>
+    </customLabels>
+    <customLabels>
+        <label>Enter the commitment amount.</label>
+        <name>Onevest_Start_No_Amount</name>
+    </customLabels>
+    <customLabels>
+        <label>Choose the contact to invite, with an e-mail address.</label>
+        <name>Onevest_Start_No_Invitee</name>
+    </customLabels>
+    <customLabels>
+        <label>The contact to invite must belong to the opportunity&apos;s client group.</label>
+        <name>Onevest_Start_Invitee_Elsewhere</name>
+    </customLabels>
+    <customLabels>
+        <label>Enter the job title of the contact to invite, in 120 characters at most.</label>
+        <name>Onevest_Start_No_Invitee_Title</name>
+    </customLabels>
+    <customLabels>
+        <label>The client group&apos;s owner is not a sales user the platform knows.</label>
+        <name>Onevest_Start_Owner_Unknown</name>
+    </customLabels>
+    <customLabels>
+        <label>The platform refused the subscription. Check the fund, the share class and the amount.</label>
+        <name>Onevest_Start_Refused</name>
+    </customLabels>
+    <customLabels>
+        <label>The platform refused Salesforce&apos;s sign-in.</label>
+        <name>Onevest_Start_Not_Allowed</name>
+    </customLabels>
+    <customLabels>
+        <label>Today&apos;s limit is reached. Try again tomorrow.</label>
+        <name>Onevest_Start_Cap</name>
+    </customLabels>
+    <customLabels>
+        <label>The platform does not answer. Try again in a few minutes.</label>
+        <name>Onevest_Start_Unreachable</name>
+    </customLabels>
+    <customLabels>
+        <label>Sync started. The opportunity updates in a few moments.</label>
+        <name>Onevest_Sync_Queued</name>
+    </customLabels>
+    <customLabels>
+        <label>You may not edit this opportunity.</label>
+        <name>Onevest_Start_No_Access</name>
+    </customLabels>
+</Translations>

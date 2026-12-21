@@ -1,0 +1,67 @@
+{
+  "name": "@1vest/portal",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./server": "./src/server.tsx",
+    "./client": "./src/client.tsx",
+    "./address": "./src/address.ts",
+    "./address-line": "./src/address-line.tsx",
+    "./assistant": "./src/assistant/index.ts",
+    "./assistant/server": "./src/assistant/server.ts",
+    "./assistant/pinned": "./src/assistant/pinned-server.tsx",
+    "./styles.css": "./src/portal.css",
+    "./upload": "./src/upload.ts",
+    "./visitor": "./src/visitor.ts",
+    "./texts": "./src/texts.ts",
+    "./fund-group": "./src/fund-group.ts",
+    "./refusal": "./src/refusal.ts",
+    "./tax": "./src/tax.ts",
+    "./native": "./src/native/use-shell.ts",
+    "./native/mount": "./src/native/mount.tsx",
+    "./native/grammar": "./src/native/grammar.ts",
+    "./guide/marks": "./src/guide/marks.ts",
+    "./native/qr": "./src/native/qr.tsx",
+    "./native/server": "./src/native/face-id-server.ts",
+    "./native/face-id": "./src/native/face-id.tsx",
+    "./agenda": "./src/agenda/window.tsx",
+    "./agenda/server": "./src/agenda/server.ts",
+    "./agenda/gone": "./src/agenda/gone.tsx",
+    "./agenda/addresses": "./src/agenda/addresses.ts",
+    "./redemptions/server": "./src/redemptions/server.ts",
+    "./redemptions/figures": "./src/redemptions/figures.ts",
+    "./contact-form": "./src/contact/form.tsx",
+    "./lexicon": "./src/lexicon.tsx",
+    "./sign-in-help": "./src/sign-in-help/page.tsx",
+    "./pdf": "./src/pdf.tsx",
+    "./documents": "./src/documents.tsx",
+    "./file-route": "./src/file-route.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@1vest/i18n": "workspace:*",
+    "@1vest/ui": "workspace:*",
+    "livekit-client": "2.26.2",
+    "pdfjs-dist": "6.5.438",
+    "uqr": "0.1.3"
+  },
+  "peerDependencies": {
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/dom-mediacapture-record": "1.0.22",
+    "@types/node": "24.19.4",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "happy-dom": "20.14.6",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "typescript": "6.0.3"
+  }
+}

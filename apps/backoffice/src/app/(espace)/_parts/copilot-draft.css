@@ -1,0 +1,17 @@
+/* The line a copilot's draft leaves once dismissed, in the panel's thread and in BO-24 (D3 v149,
+   state 4: the canvas's `.bo-propdone`, copied as drawn). */
+.bo-propdone {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  margin: 0;
+  padding: 8px 12px;
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-8);
+  color: var(--text-muted);
+  font: 400 0.875rem / 1.43 var(--font-text);
+}
+.bo-propdone .iv-i {
+  flex: none;
+  margin-top: 2px;
+}

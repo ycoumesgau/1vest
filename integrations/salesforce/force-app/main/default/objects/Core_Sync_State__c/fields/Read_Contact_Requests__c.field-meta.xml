@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Read_Contact_Requests__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>On: each pull also reads the platform's contact requests (INV-105) and makes their cases. Off until core serves the route and lists only invented people's requests (rule 9); scripts/set-contact-requests.mjs turns it on.</description>
+    <label>Read Contact Requests</label>
+    <type>Checkbox</type>
+</CustomField>

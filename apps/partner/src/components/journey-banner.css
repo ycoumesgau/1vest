@@ -1,0 +1,25 @@
+/* « Via sa société » on a phone (D2 v215 `PAR-22-societe-cas` 17): one line, « Détails » unfolds
+   the rest; and a card's line at step 1 in its short form. */
+.par-banner .par-banner__narrow,
+.par-subscriber__short {
+  display: none;
+}
+@media (max-width: 599.98px) {
+  .par-banner .par-banner__wide,
+  .par-subscriber__wide {
+    display: none;
+  }
+  .par-banner .par-banner__narrow {
+    display: block;
+  }
+  .par-subscriber__short {
+    display: inline;
+  }
+}
+.par-banner__more > summary {
+  cursor: pointer;
+  list-style: none;
+}
+.par-banner__more > summary::-webkit-details-marker {
+  display: none;
+}

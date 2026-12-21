@@ -1,0 +1,87 @@
+/* INV-03 on an LP's start link (D1 v252 `Invitation`). */
+
+/* « Votre nom », « Votre fonction »; « Nom », « Adresse e-mail »: two columns, one on a phone. */
+.inv-lp-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+@media (max-width: 599px) {
+  .inv-lp-pair {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.inv-lp-choice,
+.inv-lp-invitee {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  display: flex;
+  flex-direction: column;
+}
+.inv-lp-choice {
+  gap: 8px;
+}
+.inv-lp-choice > legend {
+  padding: 0;
+  margin-bottom: 8px;
+}
+
+/* « Personne à inviter », under a rule, while « Je passe la main » is chosen (no script). */
+.inv-lp-invitee {
+  display: none;
+  gap: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+.inv-lp-invitee > legend {
+  padding: 0;
+  float: left;
+  width: 100%;
+  margin-bottom: 4px;
+}
+.inv-lp-invitee > legend + * {
+  clear: both;
+}
+.inv-lp-form:has(input[name="choix"][value="hand_over"]:checked) .inv-lp-invitee {
+  display: flex;
+}
+
+/* One button at a time: « Prendre le dossier » for « Je m'en occupe » (D1 v270 `InvitationMoi`). */
+.inv-lp-form .inv-lp-go--take {
+  display: none;
+}
+.inv-lp-form:has(input[name="choix"][value="take"]:checked) .inv-lp-go--take {
+  display: flex;
+}
+.inv-lp-form:has(input[name="choix"][value="take"]:checked) .inv-lp-go--hand {
+  display: none;
+}
+
+/* « Message » runs the card's width, as the address above it (v270 `Invitation`). */
+.inv-lp-invitee .iv-field {
+  max-width: none;
+}
+
+/* « Ce lien ne fonctionne plus », « Ce lien n'est plus valable »: the invitation's shell, 560 px
+   (v271 `InvitationEtats`). */
+.inv-invite-ended.inv-lp-ended {
+  flex-basis: 560px;
+}
+
+/* « Cette personne est » (D1 v270 `InvitationConseilExterne`); the last day and the note show
+   while « Un conseil externe » is chosen (`:has`, with no script). */
+.inv-lp-kind {
+  gap: 8px 24px;
+}
+.inv-lp-outside {
+  display: none;
+}
+.inv-lp-form:has(input[name="externe"][value="1"]:checked) .inv-lp-outside {
+  display: flex;
+}
+.inv-lp-invitee .iv-field.inv-lp-ends .iv-input {
+  max-width: 240px;
+}

@@ -1,0 +1,4 @@
+/* D2 PAR-21 · États, state 4: the footnote 12 px under the amounts. */
+.iv-app .par-pay-note {
+  margin-top: 12px;
+}

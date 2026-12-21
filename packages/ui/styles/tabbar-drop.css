@@ -1,0 +1,150 @@
+/* D0 v153 (14 December 2026): the animated change of tab, mandatory. Copied as published
+   (`design/passes/D0/frames-issues/v153/css-99-version153.css.txt`), after v152, comments in
+   English and the gallery-only specimen rules left out. The drop is placed by `TabBarDrop`. */
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar) a {
+  width: auto;
+  min-width: 48px;
+  padding: 0 12px;
+  transition:
+    padding 0.48s cubic-bezier(0.3, 1.35, 0.45, 1),
+    background-color 0.25s,
+    color 0.3s,
+    transform 0.15s;
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar) .iv-tabbar__label {
+  position: static;
+  display: block;
+  width: auto;
+  height: auto;
+  clip-path: none;
+  max-width: 0;
+  overflow: hidden;
+  opacity: 0;
+  margin-inline-start: 0;
+  font: 700 12px / 1.2 var(--font-body, "IBM Plex Sans", sans-serif);
+  white-space: nowrap;
+  transition:
+    max-width 0.48s cubic-bezier(0.3, 1.35, 0.45, 1),
+    margin 0.48s cubic-bezier(0.3, 1.35, 0.45, 1),
+    opacity 0.16s;
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar) a[aria-current="page"] {
+  width: auto;
+  padding: 0 14px 0 12px;
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar)
+  a[aria-current="page"]
+  .iv-tabbar__label {
+  max-width: 120px;
+  opacity: 1;
+  margin-inline-start: 7px;
+  transition:
+    max-width 0.48s cubic-bezier(0.3, 1.35, 0.45, 1),
+    margin 0.48s cubic-bezier(0.3, 1.35, 0.45, 1),
+    opacity 0.24s 0.14s;
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar)
+  a[aria-current="page"]:has(.iv-tabbar__badge:not(.iv-tabbar__badge--dot))
+  .iv-tabbar__label {
+  margin-inline-start: 15px;
+}
+/* The drop: one element behind the links, placed on the shown tab */
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar) .iv-tabbar__drop {
+  position: absolute;
+  z-index: 0;
+  top: 4px;
+  bottom: 4px;
+  left: 0;
+  width: var(--drop-w, 0);
+  transform: translateX(var(--drop-x, 0));
+  border-radius: var(--radius-full);
+  pointer-events: none;
+  background: linear-gradient(180deg, #2c323a, var(--ink-deep, #111418) 70%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.06),
+    0 4px 12px -4px rgba(17, 20, 24, 0.5);
+  transition:
+    transform 0.48s cubic-bezier(0.3, 1.35, 0.45, 1),
+    width 0.48s cubic-bezier(0.3, 1.35, 0.45, 1);
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar)
+  .iv-tabbar__drop:not(.is-ready) {
+  visibility: hidden;
+  transition: none;
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar):has(
+    .iv-tabbar__drop.is-ready
+  )
+  a[aria-current="page"] {
+  background: none;
+  box-shadow: none;
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar).is-measuring
+  :is(a, .iv-tabbar__label) {
+  transition: none !important;
+}
+:where([data-theme="dark"])
+  :is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar)
+  .iv-tabbar__drop,
+:where([data-theme="dark"])[data-os] .iv-phone--bare > .iv-tabbar .iv-tabbar__drop {
+  background: linear-gradient(180deg, #fff, rgba(255, 255, 255, 0.9));
+  box-shadow:
+    inset 0 -1px 0 rgba(17, 20, 24, 0.08),
+    0 4px 14px -4px rgba(0, 0, 0, 0.45);
+}
+@media (max-width: 359px) {
+  :is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar) a {
+    min-width: 44px;
+    padding: 0 10px;
+  }
+  :is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar)
+    a[aria-current="page"]
+    .iv-tabbar__label {
+    font-size: 11px;
+  }
+}
+.iv-compact .iv-tabbar.iv-tabbar--float.iv-tabbar--narrow a {
+  width: auto;
+  min-width: 44px;
+  padding: 0 10px;
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar)
+    :is(a, .iv-tabbar__label, .iv-tabbar__drop) {
+    transition: none !important;
+  }
+}
+/* Own glue: the drop exists in every TabBar, but only the floating one draws it. */
+.iv-tabbar:not(.iv-tabbar--float) > .iv-tabbar__drop {
+  display: none;
+}
+[data-os] .iv-phone--bare > .iv-tabbar > .iv-tabbar__drop {
+  display: block;
+}
+/* Own glue, not D0's (14 December 2026, build 9): the change of tab moves the bar's width once,
+   from the old tab's size to the new one's, with no swell. The open name opens to its own width
+   (`--label-w`, set by `TabBarDrop`), not to a common maximum that the old name would keep while
+   it closes; without script, the common maximum. The last tab, closed, takes its 48 px (44 px
+   under 360 px) as padding rather than as a minimum width, so that its name does not first grow
+   in slack while the old tab shrinks. Every resting size stays D0's. */
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar)
+  a[aria-current="page"]
+  .iv-tabbar__label {
+  max-width: var(--label-w, 120px);
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar)
+  a:last-child:not([aria-current="page"]) {
+  min-width: 0;
+  padding-inline: 12px;
+}
+@media (max-width: 359px) {
+  :is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar)
+    a:last-child:not([aria-current="page"]) {
+    padding-inline: 10px;
+  }
+  /* Every name at the open one's size, so that `TabBarDrop` reads the width it opens to. */
+  :is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar) .iv-tabbar__label {
+    font-size: 11px;
+  }
+}

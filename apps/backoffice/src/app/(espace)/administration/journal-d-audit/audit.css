@@ -1,0 +1,21 @@
+/* BO-91 (D3 `BO-91-journal`): the filters' widths, as the canvas sets them on each field. */
+.bo91-filters .bo91-user,
+.bo91-filters .bo91-kind {
+  flex-basis: 230px;
+}
+.bo91-filters .bo91-subject {
+  flex-basis: 260px;
+}
+.bo91-filters .bo91-period {
+  flex-basis: 280px;
+}
+.bo91-filters .iv-daterange {
+  flex: 0 1 380px;
+  max-width: 380px;
+}
+/* 390 px (D3 v168 `BO-91-journal-390`): each event a card, its cells one under the other. */
+@media (max-width: 599.98px) {
+  .bo91-table.iv-datatable--stack tr {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

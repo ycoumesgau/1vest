@@ -1,0 +1,95 @@
+/* BO-82 « Échéances » (D3 v145 `BO-82-*`): what the canvas sets on its own blocks. */
+.bo-filters .bo-ev__fund {
+  flex-basis: 240px;
+}
+.bo-head .bo-ev__announce {
+  align-self: flex-end;
+}
+.bo-filters .bo-ev__amount {
+  flex: 0 1 260px;
+}
+.bo-filters .bo-ev__notice {
+  flex: 1 1 560px;
+}
+.bo-ev__notice .bo-row {
+  min-height: 44px;
+}
+.bo-ev__kind {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+.bo-ev__kind > legend {
+  padding: 0 0 4px;
+}
+.bo-filters.bo-filters--top {
+  align-items: flex-start;
+}
+.bo-ev__go {
+  margin-top: 16px;
+}
+.bo-ev__paynote {
+  flex: 1 1 0%;
+  min-width: 240px;
+}
+/* Four across from 600px; below, the kit's two. */
+@media (min-width: 600px) {
+  .bo-ev__facts .iv-facts {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+/* BO-82, an assembly's vote (D3 v145 `BO-82-resolutions`, `BO-82-resultat`). */
+.bo82v-resolutions td:first-child,
+.bo82v-resolutions th:first-child {
+  width: 48px;
+  white-space: nowrap;
+}
+.bo82v-resolutions td:nth-child(3) {
+  white-space: nowrap;
+}
+.bo82v-who {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.bo82v-who > li {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 0;
+}
+.bo82v-who__weight {
+  font-size: 16px;
+  color: var(--text);
+}
+.bo82v-who__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+/* The vote's forms: the title and the text across the box, the majority and each date on half. */
+.bo82v-form .iv-field {
+  max-width: none;
+}
+.bo82v-form .bo82v-title .iv-field {
+  max-width: 420px;
+}
+.bo82v-half {
+  width: calc(50% - 8px);
+}
+.bo82v-dates {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+@media (max-width: 599px) {
+  .bo82v-half {
+    width: 100%;
+  }
+  .bo82v-dates {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

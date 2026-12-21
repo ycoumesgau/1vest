@@ -1,0 +1,58 @@
+/*
+ * PAR-27 « Agenda » (D2 v153 `PAR-27`): the layout of the page around the kit's components, as
+ * the frame draws it with its own inline styles. No kit class is restyled here.
+ */
+.par-agenda {
+  gap: 24px;
+}
+.par-agenda__tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+/* The filters, then « Affichage » at the end of their row (D2 v157 `PAR-27-etats` 11). */
+.par-agenda__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 16px;
+}
+/*
+ * The five filters on one row at the frame's width, wrapping below it; « Période » a little wider
+ * (`minmax(184px, 1.2fr)`, D2 v157 on #488), so that « 3 prochains mois » is not cut.
+ */
+.par-agenda__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.par-agenda__filters > * {
+  flex: 1 1 160px;
+  min-width: 0;
+}
+.par-agenda__filters > .par-agenda__period {
+  flex: 1.2 1 184px;
+}
+.par-agenda__row > .par-agenda__filters {
+  flex: 1 1 640px;
+  min-width: 0;
+}
+.par-agenda__dates {
+  gap: 12px;
+}
+.par-agenda__totals {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+}
+.par-agenda__totals-text {
+  gap: 4px;
+  width: auto;
+}
+/* The months nothing falls in: the frame's line under their head. */
+.par-agenda__none {
+  padding: 12px 16px;
+  color: var(--text-muted);
+}

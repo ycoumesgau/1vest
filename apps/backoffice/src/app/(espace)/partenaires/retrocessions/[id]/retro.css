@@ -1,0 +1,55 @@
+/* BO-84 « Un relevé » (D3 v143, v144). */
+
+/* Each reason the payment waits, on its own line in the banner. */
+.bo84-held {
+  display: block;
+}
+
+/* « Facture et étapes », « Ce qui peut retenir le paiement »: a label over its value. */
+.bo84-kv + .bo84-kv {
+  margin-top: 12px;
+}
+.bo84-kv > dd {
+  margin: 2px 0 0;
+}
+
+/* « Vérifié » or « Refusé », then who decided and when, on one line. */
+.bo84-decided {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+}
+.bo84-verify {
+  margin-top: 8px;
+}
+
+/* Why « Approuver » is off, on a row of its own under the buttons (D3 v144, v169 `flex:1 0 100%`): the kit's sentence
+   rule for the actions' paragraph would set it beside them. */
+.iv-stmt__actions .bo84-why {
+  flex: 1 0 100%;
+  margin: 4px 0 0;
+  text-align: end;
+}
+.bo84-approve {
+  display: contents;
+}
+
+/* The side panel's foot (D3 v143 `-compte-verifier`): why « Refuser le compte » is off at the
+   start, then « Fermer » and the decision's two buttons grouped at the end, on one row. */
+.iv-sidepanel__foot:has(> .bo84-panel-foot) {
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+.bo84-panel-foot {
+  display: contents;
+}
+.iv-sidepanel__foot:has(> .bo84-panel-foot) > .iv-button {
+  order: -1;
+}
+.bo84-panel-foot > .bo84-why {
+  order: -2;
+  flex: 1 1 12rem;
+  margin: 0;
+  text-align: start;
+}

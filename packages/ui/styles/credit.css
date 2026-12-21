@@ -1,0 +1,88 @@
+/* D0 v167: BuilderCredit, the signature « Construit par » (the owner, 15 December 2026). */
+.iv-entry-pitchside {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+.iv-credit {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+}
+.iv-app img.iv-credit__photo,
+.iv-credit__photo {
+  flex: none;
+  display: block;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--surface-alt);
+}
+.iv-credit__text {
+  display: grid;
+  gap: 0;
+  min-width: 0;
+}
+.iv-app .iv-credit :is(p, ul, li) {
+  margin: 0;
+  padding: 0;
+}
+.iv-credit__by {
+  color: var(--text-muted);
+  font: 400 0.8125rem / 1.45 var(--font-text);
+}
+.iv-credit__by b {
+  color: var(--text);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.iv-credit__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 16px;
+  list-style: none;
+}
+.iv-credit__links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 24px;
+  color: var(--text-link);
+  font: 600 0.8125rem / 1.4 var(--font-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.iv-credit__links a:hover {
+  text-decoration-thickness: 2px;
+}
+.iv-credit__links .iv-i {
+  width: 14px;
+  height: 14px;
+}
+.iv-app .iv-appfooter p.iv-appfooter__credit {
+  margin: 4px 0 0;
+  color: var(--text-muted);
+  font: 400 0.8125rem / 1.5 var(--font-text);
+}
+.iv-appfooter__credit a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+.iv-appfooter__credit a:hover {
+  color: var(--text);
+  text-decoration-thickness: 2px;
+}
+.iv-appfooter__credit .iv-appfooter__dot {
+  margin: 0 6px;
+}
+.iv-appfooter__credit .iv-appfooter__name {
+  white-space: nowrap;
+}

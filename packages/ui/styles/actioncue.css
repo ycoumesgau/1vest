@@ -1,0 +1,99 @@
+/* D0 version 150 (14/12/2026): ActionCue, the ripple that shows the expected gesture when a step
+   is locked. Copied as published (css-actioncue-v150.css.txt). */
+.iv-cue {
+  position: relative;
+  display: inline-flex;
+  vertical-align: middle;
+  --iv-cue-color: var(--text-accent);
+  --iv-cue-radius: var(--radius-4);
+  --iv-cue-n: 2;
+}
+.iv-cue > .iv-button {
+  margin-top: 0;
+}
+.iv-cue__ring {
+  position: absolute;
+  inset: 0;
+  border: 3px solid var(--iv-cue-color);
+  border-radius: var(--iv-cue-radius);
+  opacity: 0;
+  pointer-events: none;
+}
+.iv-cue.is-playing .iv-cue__ring {
+  animation: iv-cue-ripple 1200ms cubic-bezier(0, 0, 0.2, 1) var(--iv-cue-n) both;
+}
+.iv-cue.is-playing .iv-cue__ring + .iv-cue__ring {
+  animation-delay: 300ms;
+}
+.iv-cue--once {
+  --iv-cue-n: 1;
+}
+.iv-cue--once .iv-cue__ring + .iv-cue__ring {
+  display: none;
+}
+@keyframes iv-cue-ripple {
+  0% {
+    inset: 0;
+    opacity: 1;
+    border-radius: var(--iv-cue-radius);
+  }
+  100% {
+    inset: -16px;
+    opacity: 0;
+    border-radius: calc(var(--iv-cue-radius) + 12px);
+  }
+}
+/* réduire les animations : un anneau fixe à 4 px, tenu le temps du signal (2,4 s), sans mouvement */
+@media (prefers-reduced-motion: reduce) {
+  .iv-cue.is-playing .iv-cue__ring {
+    animation: none;
+    inset: -4px;
+    opacity: 1;
+    border-radius: calc(var(--iv-cue-radius) + 3px);
+  }
+  .iv-cue.is-playing .iv-cue__ring + .iv-cue__ring {
+    display: none;
+  }
+}
+/* la raison du verrou, à côté du bouton (règle .is-locked de la version 46) */
+.iv-cue-reason {
+  margin: 0;
+  color: var(--text-muted);
+  font: 400 0.875rem / 1.43 var(--font-text);
+}
+.iv-cue-reason > .iv-i {
+  width: 16px;
+  height: 16px;
+  margin-inline-end: 6px;
+  vertical-align: -3px;
+}
+.iv-cue-reason.is-flash {
+  color: var(--text);
+}
+/* spécimens : images figées de l'ondulation, et l'anneau fixe montré hors de la préférence */
+.iv-cue--spec .iv-cue__ring {
+  animation: none !important;
+  inset: calc(var(--f, 0) * -16px);
+  opacity: calc(1 - var(--f, 0));
+  border-radius: calc(var(--iv-cue-radius) + var(--f, 0) * 12px);
+}
+.iv-cue--spec .iv-cue__ring + .iv-cue__ring {
+  inset: calc(var(--g, 0) * -16px);
+  opacity: calc(1 - var(--g, 0));
+}
+.iv-cue--specreduce .iv-cue__ring {
+  animation: none !important;
+  inset: -4px;
+  opacity: 1;
+  border-radius: calc(var(--iv-cue-radius) + 3px);
+}
+.iv-cue--specreduce .iv-cue__ring + .iv-cue__ring {
+  display: none;
+}
+.iv-cuespec {
+  position: relative;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-8);
+  background: var(--bg);
+}

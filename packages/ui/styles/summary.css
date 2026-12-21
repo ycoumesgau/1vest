@@ -1,0 +1,29 @@
+/* D0 v106 (01/12/2026, #446), in a file of its own: a SummaryCard with four amounts. The card is a size container
+   and its grid follows the card's width: four columns from 700 px of card, two by two below,
+   one under 260 px; figures at 24 px, 20 px under 440 px, so « 184 300,26 € » holds on one line
+   in a 516 or 350 px column (`docs/design/frames/kit-d0-v106/css-added-v106.css.txt`). */
+.iv-summary--four {
+  container-type: inline-size;
+}
+.iv-summary.iv-summary--four .iv-summary__grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 20px;
+}
+.iv-summary.iv-summary--four .iv-summary__grid dd {
+  font-size: 1.5rem;
+}
+@container (min-width: 700px) {
+  .iv-summary.iv-summary--four .iv-summary__grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@container (max-width: 440px) {
+  .iv-summary.iv-summary--four .iv-summary__grid dd {
+    font-size: 1.25rem;
+  }
+}
+@container (max-width: 260px) {
+  .iv-summary.iv-summary--four .iv-summary__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

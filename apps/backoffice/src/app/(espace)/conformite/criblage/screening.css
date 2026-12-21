@@ -1,0 +1,60 @@
+/* BO-44 (D3 v172 `BO-44-criblage`): the filters' widths, as the canvas sets them on each field. */
+.bo44-filters .bo44-subject {
+  flex-basis: 240px;
+}
+.bo44-filters .bo44-trigger {
+  flex-basis: 230px;
+}
+.bo44-filters .bo44-result {
+  flex-basis: 200px;
+}
+.bo44-filters .bo44-period {
+  flex-basis: 290px;
+}
+.bo44-filters .iv-daterange {
+  flex: 0 1 380px;
+  max-width: 380px;
+}
+.bo44-foot__text {
+  flex: 1;
+}
+/* State 9 without the right to edit the settings: the sentence at the link's place. */
+.bo44-foot__by {
+  flex: 1;
+  text-align: end;
+}
+/* « Relancer un criblage »: in the head beside « Conformité », or on its own row at 390 px. */
+.bo44-narrow {
+  display: none;
+}
+/* The drawer while it screens (state 3): the note replaces the last screening, the scope and
+   the source's note. */
+.bo-busyable {
+  display: contents;
+}
+.bo-subcard .iv-kv > .bo44-idle {
+  display: contents;
+}
+.bo-busyable[data-busy] .bo44-idle {
+  display: none;
+}
+/* 390 px (D3 v172 `BO-44-criblage-390`): each run a card, the foot's sentences one under the
+   other. */
+@media (max-width: 599.98px) {
+  .bo44-table.iv-datatable--stack tr {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .bo44-foot {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .bo44-foot__by {
+    text-align: start;
+  }
+  .bo44-wide {
+    display: none;
+  }
+  .bo44-narrow {
+    display: flex;
+  }
+}

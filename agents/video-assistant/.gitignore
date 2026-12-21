@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.env*
+# The LiveKit project's subdomain is LIVEKIT_URL's value: kept out of the repository.
+livekit.toml

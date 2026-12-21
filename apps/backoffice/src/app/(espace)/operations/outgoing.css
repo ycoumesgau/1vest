@@ -1,0 +1,4 @@
+/* BO-80 « À envoyer » (D3 v145 `BO-80-a-envoyer`): « Objet » is wider than « État ». */
+.bo-filters .bo-out__object {
+  flex-basis: 250px;
+}

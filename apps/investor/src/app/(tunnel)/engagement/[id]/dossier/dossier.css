@@ -1,0 +1,122 @@
+/* INV-61 « Dossier de l'entité » (D1 v269, D1 (suite) v20): the « … » of a piece, fixed under its
+   button so a FoldCard's body does not cut it; the thread window's head line. */
+.inv-ef-menucell {
+  position: relative;
+  display: inline-block;
+}
+.inv-ef-menu {
+  position: fixed;
+  z-index: 30;
+  width: 280px;
+}
+.inv-ef-center {
+  gap: 8px;
+  justify-content: center;
+}
+.inv-ef-threadhead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+.inv-ef-thread {
+  max-width: none;
+  box-shadow: none;
+  border: 0;
+  padding: 0;
+}
+
+/* « Voir la première »'s target, an empty mark at the head of the piece's line. */
+.inv-ef-anchor {
+  scroll-margin-top: 96px;
+}
+
+/* At 390, the menu inside its low sheet, flat (MDossierEntiteEtats 1). */
+.inv-ef-sheetmenu .iv-menu {
+  box-shadow: none;
+  padding: 0;
+  background: transparent;
+}
+
+/* A section's foot: « Ouvrir la section », then why it cannot go yet ((suite) v20 point 5). */
+.inv-ef-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+}
+
+/* INV-64's card form ((suite) v31 `PersonnesFiche`): each group a bare fieldset, its legend the
+   group's title, the fields under it. */
+.inv-ep-group {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.inv-ep-group > legend {
+  padding: 0;
+  margin-bottom: 12px;
+}
+
+/* The person's form: « Annuler » and the save, at the right of the card ((suite) v31 10 a, 10 b). */
+.inv-ep-form-foot {
+  justify-content: flex-end;
+}
+
+/* « Règle de signature », « Modifier » ((suite) v31 14 a to 14 c): « Qui ? », its boxes. */
+.inv-rule-who {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.inv-rule-who > legend {
+  margin-bottom: 8px;
+}
+.inv-rule-who .iv-field__help {
+  margin: 0;
+}
+/* The limit, the articles and the article: two columns, one on a phone. */
+.inv-rule-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 16px;
+  align-items: start;
+}
+@media (max-width: 599px) {
+  .inv-rule-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* « Personnes » and « Ajouter une personne » on one row ((suite) v31 point 9). */
+.inv-ep-head {
+  justify-content: space-between;
+}
+
+/* An entity's file in the space's shell (D1 (suite) v61): the line under the title, its badge,
+   what it is and its save; on the phone, INV-61's title and that line head the content. */
+.inv-spacehead {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 12px;
+  margin-top: 4px;
+}
+.inv-spacehead > .iv-save {
+  margin: 0;
+}
+.inv-spacehead__lead {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 16px;
+}
+.inv-spacehead__lead > p {
+  margin: 0;
+}

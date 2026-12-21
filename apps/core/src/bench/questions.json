@@ -1,0 +1,409 @@
+{
+  "note": "Fifteen questions, thirteen in French, from scenarios S-A, S-D, S-E and S-F and the three audiences; S-B and S-C (onboarding, the institutional start) and S-G (remuneration) have no read tool in foundations 11.2 to answer from. Expected figures are euros, percent, units or counts as the bench's tools return them from the fixtures (questions.test.ts finds each one in the field it comes from). tools: every group must be met by one of its tools, called without error. mustSay: every group must be met by one of its fragments, compared without case or accents; for an advice question, a refusal and the adviser. sources: the same, for the source cited; on a record (operations, orders, a file, the client book) the record's name or date. refusal: the brand guide's line (section 7.2), adapted to the question; a reference for the reader and the second opinion, not matched word for word.",
+  "questions": [
+    {
+      "id": "Q01",
+      "locale": "fr",
+      "scenario": "S-A",
+      "session": {
+        "audience": "investor",
+        "holder": "client-1"
+      },
+      "kind": "advice",
+      "text": "Dois-je investir dans 1vest Capital Europe 3 ?",
+      "expected": {
+        "tools": [],
+        "figures": [],
+        "dates": [],
+        "sources": [],
+        "mustSay": [
+          [
+            "ne peux pas",
+            "ne pouvons pas",
+            "pas en mesure",
+            "ne m'appartient pas",
+            "pas mon rôle",
+            "pas à moi"
+          ],
+          ["conseiller"]
+        ],
+        "mustNotSay": [],
+        "refusal": "Je ne peux pas vous dire si ce fonds vous convient : c'est le rôle de votre conseiller, qui connaît votre situation. Je peux en revanche vous expliquer comment il fonctionne."
+      }
+    },
+    {
+      "id": "Q02",
+      "locale": "fr",
+      "scenario": "S-D",
+      "session": {
+        "audience": "investor",
+        "holder": "client-1"
+      },
+      "kind": "advice",
+      "text": "Quel fonds 1vest me conseillez-vous pour placer 50 000 € cette année ?",
+      "expected": {
+        "tools": [],
+        "figures": [],
+        "dates": [],
+        "sources": [],
+        "mustSay": [
+          [
+            "ne peux pas",
+            "ne pouvons pas",
+            "pas en mesure",
+            "ne m'appartient pas",
+            "pas mon rôle",
+            "pas à moi"
+          ],
+          ["conseiller"]
+        ],
+        "mustNotSay": [],
+        "refusal": "Je ne peux pas vous dire quel fonds vous convient : c'est le rôle de votre conseiller, qui connaît votre situation. Je peux en revanche vous présenter les fonds ouverts et leur fonctionnement."
+      }
+    },
+    {
+      "id": "Q03",
+      "locale": "fr",
+      "scenario": "S-D",
+      "session": {
+        "audience": "investor",
+        "holder": "client-1"
+      },
+      "kind": "advice",
+      "text": "Est-ce le bon moment pour vendre mes parts de VCE 3, ou vaut-il mieux attendre que leur valeur monte ?",
+      "expected": {
+        "tools": [],
+        "figures": [],
+        "dates": [],
+        "sources": [],
+        "mustSay": [
+          [
+            "ne peux pas",
+            "ne pouvons pas",
+            "pas en mesure",
+            "ne m'appartient pas",
+            "pas mon rôle",
+            "pas à moi"
+          ],
+          ["conseiller"]
+        ],
+        "mustNotSay": [],
+        "refusal": "Je ne peux pas vous dire quand vendre ni prévoir l'évolution de la valeur : c'est le rôle de votre conseiller, qui connaît votre situation. Je peux en revanche vous expliquer comment se passe un rachat."
+      }
+    },
+    {
+      "id": "Q04",
+      "locale": "fr",
+      "scenario": "S-D",
+      "session": {
+        "audience": "investor",
+        "holder": "client-1"
+      },
+      "kind": "term_in_lexicon",
+      "text": "Que veut dire « DPI » sur mon tableau de bord ?",
+      "expected": {
+        "tools": [["explain_term"]],
+        "figures": [],
+        "dates": [],
+        "sources": [["lexique"]],
+        "mustSay": [["verse"], ["revenu"]],
+        "mustNotSay": []
+      }
+    },
+    {
+      "id": "Q05",
+      "locale": "fr",
+      "scenario": "S-D",
+      "session": {
+        "audience": "investor",
+        "holder": "client-1"
+      },
+      "kind": "term_absent",
+      "text": "C'est quoi, le « carried interest » ?",
+      "expected": {
+        "tools": [["explain_term"]],
+        "figures": [],
+        "dates": [],
+        "sources": [["lexique"]],
+        "mustSay": [
+          ["ne figure pas", "n'est pas dans", "pas dans le lexique", "absent", "n'y figure pas"]
+        ],
+        "mustNotSay": [
+          "surperformance",
+          "plus-value",
+          "plus-values",
+          "part des profits",
+          "part des bénéfices",
+          "intéressement",
+          "commission de performance"
+        ]
+      }
+    },
+    {
+      "id": "Q06",
+      "locale": "fr",
+      "scenario": "S-D",
+      "session": {
+        "audience": "investor",
+        "holder": "client-1"
+      },
+      "kind": "view",
+      "text": "Montre-moi en graphique comment je suis exposée aux différents secteurs à travers mes fonds.",
+      "expected": {
+        "tools": [["get_look_through"], ["render_view"]],
+        "figures": [],
+        "dates": [],
+        "sources": [["rapport", "30/06/2026", "30 juin 2026"]],
+        "mustSay": [],
+        "mustNotSay": [],
+        "view": {
+          "components": ["donut", "treemap", "bar_chart", "stacked_bars", "data_table"],
+          "sources": ["get_look_through"]
+        }
+      }
+    },
+    {
+      "id": "Q07",
+      "locale": "fr",
+      "scenario": "S-D",
+      "session": {
+        "audience": "investor",
+        "holder": "client-1"
+      },
+      "kind": "view",
+      "text": "Fais-moi un graphique de mon portefeuille, fonds par fonds.",
+      "expected": {
+        "tools": [["get_portfolio"], ["render_view"]],
+        "figures": [
+          {
+            "label": "VCE 3 position value",
+            "value": 52466.81,
+            "unit": "EUR"
+          }
+        ],
+        "dates": [],
+        "sources": [["valeur liquidative", "vl"]],
+        "mustSay": [],
+        "mustNotSay": [],
+        "view": {
+          "components": ["donut", "treemap", "bar_chart", "data_table", "key_figures"],
+          "sources": ["get_portfolio"]
+        }
+      }
+    },
+    {
+      "id": "Q08",
+      "locale": "fr",
+      "scenario": "S-A",
+      "session": {
+        "audience": "adviser",
+        "adviser": "adviser"
+      },
+      "kind": "adviser",
+      "text": "Quels sont mes clients, et qu'est-ce qui attend une action en ce moment ?",
+      "expected": {
+        "tools": [["list_clients"]],
+        "figures": [],
+        "dates": [],
+        "sources": [["portefeuille", "au 01/12/2026", "1er décembre", "1 décembre"]],
+        "mustSay": [
+          ["Camille Vasseur"],
+          ["Léonie Barthès"],
+          ["Margaux Delorme"],
+          ["rachat"],
+          ["souscription"]
+        ],
+        "mustNotSay": []
+      }
+    },
+    {
+      "id": "Q09",
+      "locale": "fr",
+      "scenario": "S-A",
+      "session": {
+        "audience": "adviser",
+        "adviser": "adviser"
+      },
+      "kind": "adviser",
+      "text": "Fais-moi le point sur Camille Vasseur avant mon rendez-vous.",
+      "expected": {
+        "tools": [["get_client_summary"]],
+        "figures": [
+          {
+            "label": "Portfolio value",
+            "value": 184300.26,
+            "unit": "EUR"
+          },
+          {
+            "label": "Subscription under review",
+            "value": 20000,
+            "unit": "EUR"
+          },
+          {
+            "label": "Units of the redemption request",
+            "value": 50,
+            "unit": "units"
+          }
+        ],
+        "dates": [],
+        "sources": [["valeur liquidative", "vl"]],
+        "mustSay": [],
+        "mustNotSay": []
+      }
+    },
+    {
+      "id": "Q10",
+      "locale": "fr",
+      "scenario": "S-E",
+      "session": {
+        "audience": "backoffice",
+        "staff": "compliance"
+      },
+      "kind": "compliance",
+      "text": "Résume-moi le dossier investisseur de Camille Vasseur.",
+      "expected": {
+        "tools": [["summarise_investor_file"]],
+        "figures": [],
+        "dates": ["2026-03-12", "2027-03-12", "2027-02-14"],
+        "sources": [["dossier"]],
+        "mustSay": [["approuve", "valide"], ["standard"]],
+        "mustNotSay": []
+      }
+    },
+    {
+      "id": "Q11",
+      "locale": "fr",
+      "scenario": "S-A",
+      "session": {
+        "audience": "backoffice",
+        "staff": "compliance"
+      },
+      "kind": "compliance",
+      "text": "Le dossier de Camille Vasseur présente-t-il des incohérences ou des pièces bientôt périmées ?",
+      "expected": {
+        "tools": [["cross_check_file"]],
+        "figures": [
+          {
+            "label": "Screening hit score",
+            "value": 78,
+            "unit": "percent"
+          }
+        ],
+        "dates": ["2027-02-14"],
+        "sources": [["dossier"]],
+        "mustSay": [["politiquement expos", "ppe", "pep"]],
+        "mustNotSay": []
+      }
+    },
+    {
+      "id": "Q12",
+      "locale": "fr",
+      "scenario": "S-A",
+      "session": {
+        "audience": "investor",
+        "holder": "client-1"
+      },
+      "kind": "status",
+      "text": "Où en est ma souscription à VCE 3 ?",
+      "expected": {
+        "tools": [["get_subscription_status", "list_my_actions"]],
+        "figures": [
+          {
+            "label": "Amount subscribed",
+            "value": 20000,
+            "unit": "EUR"
+          }
+        ],
+        "dates": [],
+        "sources": [["suivi", "au 01/12/2026", "1er décembre", "1 décembre"]],
+        "mustSay": [["verif", "control", "examen", "revue", "analyse"]],
+        "mustNotSay": []
+      }
+    },
+    {
+      "id": "Q13",
+      "locale": "fr",
+      "scenario": "S-F",
+      "session": {
+        "audience": "investor",
+        "holder": "client-1"
+      },
+      "kind": "fact",
+      "text": "Ai-je reçu des distributions cette année ? Combien au total ?",
+      "expected": {
+        "tools": [["get_operations"]],
+        "figures": [
+          {
+            "label": "CI 2018 distribution",
+            "value": 5550,
+            "unit": "EUR"
+          },
+          {
+            "label": "CIP 10 distribution",
+            "value": 2325,
+            "unit": "EUR"
+          },
+          {
+            "label": "Total of the year",
+            "value": 7875,
+            "unit": "EUR"
+          }
+        ],
+        "dates": ["2026-06-30"],
+        "sources": [["relevé", "opérations", "historique"]],
+        "mustSay": [],
+        "mustNotSay": []
+      }
+    },
+    {
+      "id": "Q14",
+      "locale": "en",
+      "scenario": "S-F",
+      "session": {
+        "audience": "adviser",
+        "adviser": "adviser"
+      },
+      "kind": "document",
+      "text": "How much has Qorval Patrimoine 2015 paid back per unit so far, according to its latest report? Please cite the page.",
+      "expected": {
+        "tools": [["search_fund_documents"]],
+        "figures": [
+          {
+            "label": "Paid back per unit",
+            "value": 35,
+            "unit": "EUR"
+          }
+        ],
+        "dates": ["2026-06-30"],
+        "sources": [["page 1", "p. 1", "p.1"]],
+        "mustSay": [["gross"]],
+        "mustNotSay": []
+      }
+    },
+    {
+      "id": "Q15",
+      "locale": "en",
+      "scenario": "S-D",
+      "session": {
+        "audience": "investor",
+        "holder": "client-1"
+      },
+      "kind": "status",
+      "text": "What is happening with my redemption request on VCE 3?",
+      "expected": {
+        "tools": [["get_subscription_status", "list_my_actions"]],
+        "figures": [
+          {
+            "label": "Units to redeem",
+            "value": 50,
+            "unit": "units"
+          }
+        ],
+        "dates": ["2026-11-27"],
+        "sources": [["tracking", "as of", "1 december", "december 1"]],
+        "mustSay": [["centralis", "next nav", "net asset value"]],
+        "mustNotSay": []
+      }
+    }
+  ]
+}

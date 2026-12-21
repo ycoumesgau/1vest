@@ -1,0 +1,74 @@
+/* `/application` (D1 suite v41 `ApplicationPublique`, #1107): a 760 px column, the QR code beside
+   its sentence and the stores side by side on a computer; at 390 px no QR code, the stores one
+   under the other, their buttons the full width. */
+.inv-app-page {
+  flex: 0 1 760px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.inv-app-page h1,
+.inv-app-page h2,
+.inv-app-page p {
+  margin: 0;
+}
+.inv-app-page .inv-app-page__lead {
+  margin-top: 8px;
+}
+.inv-app-page__qr {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.inv-app-page__qr p {
+  max-width: 320px;
+}
+.inv-app-page__choose {
+  display: none;
+}
+.inv-app-page__stores {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.inv-app-page__store {
+  flex: 1 1 260px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.inv-app-page__store h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.inv-app-page__store > p:last-child {
+  margin-top: auto;
+}
+.inv-app-page .iv-banner {
+  max-width: none;
+  box-sizing: border-box;
+}
+@media (max-width: 599px) {
+  .inv-app-page {
+    gap: 20px;
+  }
+  .inv-app-page__qr {
+    display: none;
+  }
+  .inv-app-page__choose {
+    display: block;
+  }
+  .inv-app-page__stores {
+    flex-direction: column;
+  }
+  .inv-app-page__store {
+    flex: none;
+  }
+  .inv-app-page .iv-button {
+    display: flex;
+    width: 100%;
+  }
+}

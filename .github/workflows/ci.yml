@@ -1,0 +1,86 @@
+name: CI
+
+# A pull request is where a change is verified, and the merge queue verifies it again on the
+# main it will make (`merge_group`), before main moves. Nothing runs after the merge: when a
+# merge is a release, a failure found then is found in production.
+on:
+  pull_request:
+  merge_group:
+
+permissions:
+  contents: read
+
+# A newer push replaces the run of an older one on the same pull request. Each entry of the
+# merge queue has its own ref, so the queue's runs never cancel each other.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  groups:
+    name: Groups
+    # A named image, not a moving label: the day "latest" changes, every job changes with it.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      list: ${{ steps.list.outputs.list }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .nvmrc
+      # One entry per job: a group, or a shard of a group the config splits.
+      - id: list
+        run: echo "list=$(node scripts/verify.mjs --full --list-jobs)" >> "$GITHUB_OUTPUT"
+
+  run:
+    # One job per group of `verify.config.json`, or per shard of a group it splits, side by side.
+    name: ${{ matrix.shard && format('{0} {1}', matrix.group, matrix.shard) || matrix.group }}
+    needs: groups
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJson(needs.groups.outputs.list) }}
+    # The database tests create their databases here: never the demo's. Supabase runs 17.12.
+    services:
+      postgres:
+        image: postgres:17.12@sha256:87c8b42f423b45d5247e6aa8fdb2e7762fec164c68a50fe3eb07e7bfcaf4dbcf
+        env:
+          POSTGRES_HOST_AUTH_METHOD: trust
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 5s --health-timeout 5s
+          --health-retries 10
+    env:
+      GROUP: ${{ matrix.group }}
+      SHARD: ${{ matrix.shard }}
+      TEST_DATABASE_URL: postgres://postgres@localhost:5432/postgres
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      # The accessibility test of the build group drives Chromium, at the version of the pinned Playwright.
+      - if: matrix.group == 'build'
+        run: pnpm exec playwright install --with-deps chromium
+      # The same command a session runs before opening the pull request.
+      - run: node scripts/verify.mjs --full --group "$GROUP" --shard "$SHARD"
+
+  verify:
+    # The one check to require on the default branch. It always runs: a required check that
+    # is skipped counts as passed.
+    name: Verify
+    if: always()
+    needs: run
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      RESULT: ${{ needs.run.result }}
+    steps:
+      - run: test "$RESULT" = success

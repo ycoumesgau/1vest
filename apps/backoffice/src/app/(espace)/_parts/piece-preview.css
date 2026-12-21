@@ -1,0 +1,46 @@
+/*
+ * A piece drawn in the page (D3 `BO-41-piece`): its sheets on the review's grey, one under the
+ * other, at the zoom of « Réduire » and « Agrandir ». At 100 % a sheet takes the column up to
+ * 440 px, the viewer's sheet; above, the region scrolls both ways, and its automatic margins keep
+ * the left edge in reach (a centred box wider than its region would lose it).
+ */
+.iv-review__page:has(> .bo-piece),
+.bo-piece-glance:has(> .bo-piece) {
+  place-items: start;
+}
+/* The review keeps its height: the pieces scroll in their region, under the tools that stay. */
+.iv-review__page:has(> .bo-piece) {
+  max-height: max(400px, calc(100dvh - 240px));
+}
+.bo-piece {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: calc(min(100%, 440px) * var(--bo-piece-zoom, 1));
+  margin-inline: auto;
+}
+.bo-piece > .iv-docviewer__sheet {
+  width: 100%;
+}
+.bo-piece__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--white);
+  box-shadow: var(--elevation-1);
+}
+/* BO-21's « Regarder » panel: the piece under the section's head, scrolled in its own box. */
+.bo-piece-glance {
+  display: grid;
+  place-items: center;
+  max-height: 420px;
+  margin: 12px 0 8px;
+  padding: 12px;
+  overflow: auto;
+  border-radius: var(--radius-8);
+  background: var(--bg);
+}
+.bo-piece-glance:focus-visible {
+  outline-offset: -3px;
+}

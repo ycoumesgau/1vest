@@ -1,0 +1,61 @@
+/* D0 v144's rules for a chart's own « Épingler » (the owner, 8 December 2026: one pins a chart,
+   not a whole view), in a file of their own: copied verbatim from
+   `docs/design/frames/kit-d0-v144/css-epingler-graphique-v144.css.txt`, until the sheet of that
+   version is copied. */
+/* v144 : épingler un graphique précis dans une vue de Claire */
+.iv-chart figcaption.iv-chart__head {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+.iv-chart__head > .iv-chart__title {
+  flex: 1;
+  min-width: 0;
+}
+.iv-chart__head > .iv-chart__pin {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  flex: none;
+  font-weight: 400;
+}
+.iv-chart .iv-chart__capnote {
+  margin: -4px 0 12px;
+  color: var(--text-muted);
+  font: 400 0.8125rem / 1.4 var(--font-text);
+}
+.iv-chart__pin .iv-button[aria-disabled="true"] {
+  color: var(--text-muted);
+  cursor: not-allowed;
+}
+.iv-chart__pin .iv-button[aria-busy="true"]::after {
+  border-color: var(--action-primary);
+  border-inline-end-color: transparent;
+}
+.iv-compact .iv-chart figcaption.iv-chart__head {
+  flex-direction: column;
+  gap: 8px;
+}
+@media (max-width: 600px) {
+  .iv-chart figcaption.iv-chart__head {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+.iv-compact .iv-view--pinnedcard .iv-view__head {
+  flex-wrap: wrap;
+}
+.iv-compact .iv-view--pinnedcard .iv-view__head > .iv-view__pinned {
+  order: 3;
+  flex-basis: 100%;
+}
+@media (max-width: 600px) {
+  .iv-view--pinnedcard .iv-view__head {
+    flex-wrap: wrap;
+  }
+  .iv-view--pinnedcard .iv-view__head > .iv-view__pinned {
+    order: 3;
+    flex-basis: 100%;
+  }
+}

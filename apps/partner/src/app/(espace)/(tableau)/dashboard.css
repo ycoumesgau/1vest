@@ -1,0 +1,11 @@
+/* PAR-10 (D2 v153 `Main`): « Clients à mettre à jour » above « Prochaines échéances », 24 px apart. */
+.par-dash__side {
+  gap: 24px;
+}
+
+/* « Erreur signalée » (D2 v219 7 c): at 390 px the line keeps its age; the owner is in the panel. */
+@media (max-width: 600px) {
+  .par-dash__owner {
+    display: none;
+  }
+}

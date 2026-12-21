@@ -1,0 +1,5 @@
+/* D0 v105 (01/12/2026, #468, #556), in a file of its own: a head button that says the panel it opens
+   is open has the selected background (`docs/design/frames/kit-d0-v105/css-added-v105.css.txt`). */
+.iv-button--secondary[aria-expanded="true"] {
+  background: var(--state-selected);
+}

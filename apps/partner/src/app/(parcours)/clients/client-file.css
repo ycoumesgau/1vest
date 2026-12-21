@@ -1,0 +1,132 @@
+/* PAR-22 and PAR-24 (issue #212), from the D2 canvas v118: the body's boxes 24 px apart, at most
+   824 px wide; a box's fields 16 px apart, its action at the end. */
+.par-new {
+  gap: 24px;
+  max-width: 824px;
+}
+.par-new__boxtitle {
+  margin-bottom: 12px;
+}
+.par-new__client {
+  gap: 16px;
+}
+.par-new__found {
+  gap: 12px;
+}
+.par-new__go {
+  justify-content: flex-end;
+}
+.par-empty__actions {
+  justify-content: center;
+}
+/* PAR-22's gestures are in its boxes (states 1 and 2): the journey's foot stays out. */
+.par-new-form .iv-journey__foot:empty {
+  display: none;
+}
+
+/* PAR-24 steps 2, 3 and 5 (D2 v120). */
+.par-file__grid3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px 16px;
+  align-items: start;
+}
+.par-file__grid1 {
+  display: grid;
+  gap: 10px;
+}
+.par-file__choices {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+.par-file__split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px 40px;
+  align-items: start;
+}
+.par-file__stack {
+  gap: 20px;
+  min-width: 0;
+}
+.par-file__hosted {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  gap: 24px;
+}
+.par-file__box {
+  gap: 8px;
+}
+.par-file__list {
+  margin: 0;
+  padding-inline-start: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.par-file__rule {
+  margin: 0;
+  border: 0;
+  border-top: 1px solid var(--border);
+}
+@media (max-width: 600px) {
+  .par-file__grid3,
+  .par-file__split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.par-file {
+  gap: 24px;
+  max-width: 824px;
+}
+.par-file__section {
+  gap: 16px;
+  min-width: 0;
+}
+.par-file__inline {
+  gap: 24px;
+}
+.par-file__date {
+  max-width: 360px;
+}
+.par-file__choices > .par-file__grid3,
+.par-file__choices > .par-file__grid1 {
+  width: 100%;
+}
+.par-file__choices {
+  width: 100%;
+}
+.par-file__choices {
+  max-width: none;
+  width: 100%;
+}
+
+/* D2 v121, PAR-24 state 5: the evidence asked, its title and « À fournir » on one line. */
+.par-file__evidence-head {
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* The phone's words and camera (D2 v176 `PAR-24-verso`, states 1, 5 and 7): « Prendre en
+   photo » beside « Choisir un fichier », first at 390 px. */
+.par-file__narrow {
+  display: none;
+}
+.par-file__photo {
+  display: inline-flex;
+}
+@media (max-width: 599.98px) {
+  .par-file__wide {
+    display: none;
+  }
+  .par-file__narrow {
+    display: inline;
+  }
+  .par-file__photo {
+    order: -1;
+  }
+}

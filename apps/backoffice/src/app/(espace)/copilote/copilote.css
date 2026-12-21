@@ -1,0 +1,44 @@
+/* BO-47 « Copilote » (D3 v148 `BO-47-copilote`): the conversations (300 px, D0 v103's
+   ConversationList) and the conversation beside them, at the height of the window; one column
+   under 1024 px. */
+.asst-copilot {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+@media (min-width: 1024px) {
+  .asst-copilot {
+    grid-template-columns: 300px minmax(0, 1fr);
+  }
+  .asst-copilot > .iv-convs,
+  .asst-chat--copilot > .iv-chat {
+    height: 808px;
+  }
+}
+.asst-copilot > .iv-convs {
+  min-width: 0;
+}
+.asst-chat {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+/* On a phone (the shell's drawer, under 840 px; #545): one scroller, the page, as INV-90's phone
+   (D1 `MAssistant`, #548). The conversation, under the list, grows with its messages, its field
+   after them; its log scrolls nothing of its own (measured in Chromium at 390 px: a 549 px log of
+   the kit's height scrolled inside the scrolling page, the pattern the investor's history froze in
+   on iOS, #483; at 900 px the kit's log already grows with the page). A short one fills the window
+   under the shell's sticky bar (64 px) once scrolled to. `ChatFollow` keeps the end in view while
+   the person is there. */
+@media (max-width: 839.98px) {
+  .asst-chat--copilot > .iv-chat {
+    height: auto;
+    min-height: calc(100dvh - 64px);
+  }
+  .asst-chat--copilot .iv-chat__log {
+    flex: 1 0 auto;
+    overflow: visible;
+  }
+}

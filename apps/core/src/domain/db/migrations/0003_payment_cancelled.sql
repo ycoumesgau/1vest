@@ -1,0 +1,1 @@
+ALTER TYPE "app"."payment_status" ADD VALUE 'cancelled';

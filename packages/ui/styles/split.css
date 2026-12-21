@@ -1,0 +1,120 @@
+/* D0 v142's rules (D1 (suite) v24 `AssistantPoignee`, 6.190): ResizeHandle between the conversation
+   and the view, Claire's airier bubble, VideoFrame's narrower captions. Copied verbatim from
+   `docs/design/frames/kit-d0-v142/css-poignee-bulle-soustitres-v142.css.txt`, until the sheet of that
+   version is copied. */
+/* v142 : ResizeHandle, bulle de Claire, sous-titres de VideoFrame (D1 suite v24) */
+.iv-split {
+  display: flex;
+  align-items: stretch;
+  width: 100%;
+  min-height: 0;
+}
+.iv-split .iv-split__col {
+  min-width: 0;
+}
+.iv-split .iv-split__col--conv {
+  flex: 0 0 calc(var(--iv-split, 50%) - 12px);
+  min-width: 360px;
+}
+.iv-split .iv-split__col--view {
+  flex: 1 1 0;
+  min-width: 400px;
+}
+.iv-split .iv-split__col--conv > .iv-chat {
+  height: 100%;
+}
+.iv-split--demo {
+  height: 200px;
+}
+.iv-split--demo .iv-split__col {
+  min-width: 0;
+  background: var(--surface-alt);
+  border-radius: var(--radius-8);
+}
+.iv-split--demo .iv-split__col--conv,
+.iv-split--demo .iv-split__col--view {
+  min-width: 0;
+}
+.iv-resize {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 0 0 24px;
+  cursor: col-resize;
+  touch-action: none;
+}
+.iv-resize .iv-resize__line {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: calc(50% - 0.5px);
+  width: 1px;
+  background: var(--border);
+}
+.iv-resize .iv-resize__grip {
+  position: sticky;
+  top: calc(50vh - 24px);
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  width: 16px;
+  height: 48px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-8);
+  background: var(--surface);
+  color: var(--text-muted);
+}
+.iv-resize .iv-resize__grip .iv-i {
+  width: 14px;
+  height: 14px;
+}
+.iv-resize:hover .iv-resize__line,
+.iv-resize.is-hover .iv-resize__line,
+.iv-resize.is-dragging .iv-resize__line {
+  inset-inline-start: calc(50% - 1px);
+  width: 2px;
+  background: var(--accent);
+}
+.iv-resize:hover .iv-resize__grip,
+.iv-resize.is-hover .iv-resize__grip,
+.iv-resize.is-dragging .iv-resize__grip {
+  border-color: var(--accent);
+}
+.iv-resize:focus-visible {
+  outline: none;
+}
+.iv-resize:focus-visible .iv-resize__grip,
+.iv-resize.is-focus .iv-resize__grip {
+  outline: var(--focus-width) solid var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+.iv-bubble.iv-bubble--ai {
+  padding: 14px 18px;
+  line-height: 1.5;
+}
+.iv-bubble.iv-bubble--ai p + p {
+  margin-top: 16px;
+}
+.iv-bubble.iv-bubble--ai .iv-sources,
+.iv-bubble.iv-bubble--ai .iv-bubble__actions {
+  margin-top: 16px;
+}
+.iv-video:not(.iv-video--mini) .iv-video__captions {
+  align-self: center;
+  box-sizing: border-box;
+  width: max-content;
+  max-width: min(26em, calc(100% - 48px));
+  margin: 0 auto 8px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
+.iv-video:not(.iv-video--mini) .iv-video__captions {
+  padding: 0;
+  border: 8px solid var(--surface-inverse);
+  border-inline-width: 12px;
+  outline: 1px solid var(--text-on-inverse);
+  outline-offset: -1px;
+}

@@ -1,0 +1,2265 @@
+/* The kit's additions to the design system, written here so the copied sheet stays verbatim.
+   Three kinds, each named where it sits:
+   - layout the specimens wrote inline (the shells as pages, a navigation bar's logo, the badge
+     of an icon button), turned into classes;
+   - variants the components needed and the sheet does not draw (a tree table, the A4 pages);
+     the ones D0 drew in version 14 (radio card, stepper, disclosure, stacked key-value…) were
+     removed from here when that version was copied;
+   - fixes asked by passes D1 to D3 that the sheet does not hold yet (44 px targets at phone
+     width, a banner's action, a long source chip that wraps); the ones version 14 fixed (key
+     facts' grey cell, the donut's centre, a document's type label at 12 px, R11 in the chat's
+     footer) were removed.
+   Tokens only: no colour, size or duration is written here that the tokens do not hold. */
+
+/* ── Page: the kit's root on <body> takes the whole viewport ─────────────── */
+
+body.iv-app {
+  margin: 0;
+  min-height: 100dvh;
+  /* A page drawn under the notch (`viewport-fit=cover`, the investor portal, #482) keeps its
+     content clear of it in landscape; 0 elsewhere. */
+  padding-inline: env(safe-area-inset-left, 0px) env(safe-area-inset-right, 0px);
+}
+
+/* ── A link drawn on a button: a run's row opener (D0 v49) is a <button> with `.iv-link`. The
+   browser's button face is removed: in the dark theme Chromium paints it grey, and the link's
+   colour reads at 3.0:1 on it. ─────────────────────────────────────────────────────────── */
+
+button.iv-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-weight: 600;
+  text-align: inherit;
+  cursor: pointer;
+}
+/* A field's error and help in a dialog keep their tone and the field's 6 px gap: `.iv-dialog p`
+   (D0) outweighs them, mutes the error and adds 24 px under each (D1 `SuiviAnnulerVide`). */
+.iv-dialog .iv-field__error,
+.iv-dialog .iv-field__help {
+  margin: 0;
+}
+.iv-dialog .iv-field__error {
+  color: var(--status-error);
+}
+/* A dialog's note (D2 PAR-33-papier: why « Déposer le bulletin » stays off) sits above the
+   buttons, 12 px over them, at their end; in a sheet, centred, the foot's own gap holding it. */
+.iv-dialog p.iv-dialog__note {
+  margin: 0 0 var(--space-12);
+  text-align: end;
+}
+.iv-sheet__foot > p.iv-dialog__note {
+  margin: 0;
+  text-align: center;
+}
+/* A lead (`.iv-lead`, D1 `Fonds`) takes D0's blue through the link token: the same blue in the
+   light theme, and a blue that reads on the dark page (D0 sets the raw `--steel`, 2.3:1 there). */
+.iv-lead {
+  color: var(--text-link);
+}
+/* A button link keeps the size of its text class (« Annuler ma souscription », a footnote). */
+button.iv-link.iv-t-footnote {
+  font-size: 0.8125rem;
+  line-height: 1.385;
+}
+
+/* ── Logo: the white file in the dark theme ─────────────────────────────── */
+
+.iv-logo-dark {
+  display: none;
+}
+[data-theme="dark"] .iv-logo-light {
+  display: none;
+}
+[data-theme="dark"] .iv-logo-dark {
+  display: revert;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .iv-logo-light {
+    display: none;
+  }
+  :root:not([data-theme]) .iv-logo-dark {
+    display: revert;
+  }
+}
+
+/* ── Actions ─────────────────────────────────────────────────────────────── */
+
+.iv-iconbtn-wrap {
+  position: relative;
+  display: inline-flex;
+}
+.iv-iconbtn-wrap .iv-iconbtn__badge {
+  inset-inline-end: 2px;
+  top: 2px;
+  margin: 0;
+  pointer-events: none;
+}
+
+/* ── Inputs ──────────────────────────────────────────────────────────────── */
+
+.iv-fieldset {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  max-width: 420px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.iv-fieldset > legend {
+  margin-bottom: 4px;
+  padding: 0;
+}
+
+.iv-input .iv-input__end {
+  flex: none;
+  margin-inline-end: -8px;
+}
+
+.iv-searchfield {
+  width: 100%;
+  max-width: 420px;
+}
+.iv-searchfield .iv-field {
+  max-width: none;
+}
+
+/* ── Feedback ────────────────────────────────────────────────────────────── */
+
+.iv-banner--full {
+  max-width: none;
+  border-width: 0 0 1px;
+  border-radius: 0;
+}
+/* A banner's action may be a button (a retry): it reads as the banner's link (D1). */
+.iv-banner__body button:not(.iv-button) {
+  position: relative;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font: 600 0.9375rem / 1.4 var(--font-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.iv-banner__body button:not(.iv-button)::before {
+  content: "";
+  position: absolute;
+  inset: -12px -6px;
+}
+
+/* ── Navigation ──────────────────────────────────────────────────────────── */
+
+.iv-navbar__logo {
+  height: 18px;
+  margin-inline-start: 12px;
+}
+.iv-navbar__spacer {
+  flex: 1;
+}
+
+/* The column does not clip: the scope's menu (296 px) and, folded, its tooltip pass over the
+   page (D0 v17); the entries scroll inside themselves. */
+.iv-sidenav--kit {
+  height: 100%;
+  min-height: 0;
+}
+.iv-sidenav--kit .iv-sidenav__logo {
+  box-sizing: content-box;
+  width: 130px;
+  height: auto;
+}
+.iv-sidenav__entries {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  overflow-y: auto;
+}
+.iv-sidenav__section {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+/* Folded, an entry's name shows as a tooltip beside the 72 px column (D0 v14). The column keeps
+   scrolling inside itself, so the tooltip is fixed to the window, at the place CollapsibleWebShell
+   measures on hover and focus (`--iv-tip-x`, `--iv-tip-y`); the column sits above the page. */
+.iv-sidenav--kit.iv-sidenav--collapsed {
+  position: relative;
+  z-index: 2;
+}
+.iv-sidenav--kit.iv-sidenav--collapsed .iv-sidenav__label {
+  position: fixed;
+  top: var(--iv-tip-y, -100vh);
+  inset-inline-start: var(--iv-tip-x, -100vw);
+}
+/* The tooltip can be hovered (RGAA 10.13, WCAG 1.4.13): shown, it takes the pointer, and a strip
+   over the 8 px gap keeps the entry hovered on the way to it; Escape hides it (`is-tips-off`, set
+   by CollapsibleWebShell) until the pointer or the keyboard reaches another entry. */
+.iv-sidenav--kit.iv-sidenav--collapsed a:hover .iv-sidenav__label {
+  pointer-events: auto;
+}
+.iv-sidenav--kit.iv-sidenav--collapsed .iv-sidenav__label::before {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: 100%;
+  width: 10px;
+}
+.iv-sidenav--kit.iv-sidenav--collapsed.is-tips-off .iv-sidenav__label {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ── Content ─────────────────────────────────────────────────────────────── */
+
+.iv-amount--strong {
+  font-weight: 600;
+}
+
+.iv-summary__note {
+  margin: 12px 0 0;
+  color: var(--text-on-inverse);
+  opacity: 0.86;
+}
+.iv-datatable__sort {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 32px;
+  margin: -6px -4px;
+  padding: 0 4px;
+  border: 0;
+  border-radius: var(--radius-4);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.iv-datatable__sort:hover {
+  background: var(--state-hover);
+  color: var(--text);
+}
+.iv-datatable th[aria-sort] {
+  color: var(--text);
+}
+.iv-datatable--tree td:first-child {
+  padding-inline-start: calc(16px + var(--level, 0) * 20px);
+}
+.iv-datatable--tree.iv-datatable--dense td:first-child {
+  padding-inline-start: calc(12px + var(--level, 0) * 20px);
+}
+.iv-datatable tr[aria-selected="true"] {
+  background: var(--state-selected);
+  box-shadow: inset 4px 0 0 var(--state-selected-indicator);
+}
+
+.iv-fees {
+  width: 100%;
+}
+.iv-fees__note {
+  margin: 8px 0 0;
+  color: var(--text-muted);
+  font: 400 0.8125rem / 1.385 var(--font-text);
+}
+
+/* ── Shells ──────────────────────────────────────────────────────────────── */
+
+.iv-phone--bare {
+  width: 100%;
+  height: 100%;
+  min-height: 100dvh;
+  border-radius: 0;
+  box-shadow: none;
+}
+.iv-phone--bare .iv-phone__content {
+  overflow-y: auto;
+}
+/* On a page, the phone's tab bar stays at the bottom of the screen (#482), and nothing scrolls
+   under it: the body is the page's scroller and ends above the bar, which is fixed below it. The
+   banner and the top bar scroll away with the page; no target or focus is ever under the bar
+   (WCAG 2.5.8, 2.4.11). The bar's height: its border, its padding, its tallest tab (the icon, the
+   gap, the label and the link's padding, at least a touch target) and the inset, with one-line
+   labels; a portal that shows the bar sets its measured height over it (a label that wraps).
+   What else stays at the bottom (the toasts, the assistant, layer 4) rises by it. In the app
+   (`data-os`, set by the portal from the shell's user agent) the bar floats instead (below, D0 v107). */
+:root:not([data-os]):has(.iv-phone--bare > .iv-tabbar) {
+  --iv-sticky-bottom: calc(
+    1px +
+    12px +
+    max(var(--target-touch-android), 30px + 4px + 0.75rem * 1.2 + 8px) +
+    env(safe-area-inset-bottom, 0px)
+  );
+  height: 100%;
+  overflow: hidden;
+}
+:root:not([data-os]) body.iv-app:has(.iv-phone--bare > .iv-tabbar) {
+  height: calc(100dvh - var(--iv-sticky-bottom));
+  min-height: 0;
+  overflow-y: auto;
+}
+:root:not([data-os]) .iv-phone--bare:has(> .iv-tabbar) {
+  height: auto;
+  min-height: 100%;
+}
+:root:not([data-os]) .iv-phone--bare:has(> .iv-tabbar) > .iv-phone__content {
+  overflow-y: visible;
+}
+:root:not([data-os]) .iv-phone--bare > .iv-tabbar {
+  position: fixed;
+  inset-inline: 0;
+  bottom: 0;
+  z-index: 2;
+}
+/* ── D0 v107 (01/12/2026, #483): the app's floating tab bar. The rules of version 107's sheet
+   (`docs/design/frames/kit-d0-v107/css-added-v107.css.txt`), `.iv-tabbar--float` as drawn; in the
+   product the portal sets `data-os` on the root in the app (its user agent) and the portal's bar takes the same rules,
+   fixed to the window (the page grows, it is not the frame's box). Its labels stay on one line
+   (`.iv-tabbar__label`). The page keeps scrolling the document, under the bar, its end held
+   64 px + the bar's offset + 16 px above the screen's bottom; `--iv-sticky-bottom` lifts the
+   toasts and the assistant by the bar and its offset. The portal in a phone's browser keeps the
+   flat bar.
+   D0 v109 (02/12/2026, `kit-d0-v109/css-tabbar-float-v109.css.txt`): the bar sits right above
+   the system's reserve (`max(8px, inset + gap)`, the gap 0, 8 px when the app says
+   `data-nav="buttons"`). The sheet paints nothing there; with Android's three buttons the owner
+   kept a solid band (02/12/2026): the shell stops the page above it, the reserve 0; no inner padding, the states fill the whole cell, the first and
+   last cells rounded on their outer side. D0 v110 (`kit-d0-v110/css-tabbar-float-v110.css.txt`):
+   a light glass, labels and icons in `text`, the shown tab under a `state-pressed` veil, pressed
+   doubling it. D0 v111 (`kit-d0-v111/css-tabbar-float-v111.css.txt`): no outer shadow, a 0.5 px navy hairline at 8 % in
+   light only. ─────────────────────────────────────────────────────────────────────────── */
+.iv-tabbar.iv-tabbar--float,
+[data-os] .iv-phone--bare > .iv-tabbar {
+  position: absolute;
+  z-index: 2;
+  inset-inline: 8px;
+  bottom: max(
+    8px,
+    calc(var(--iv-safe-bottom, env(safe-area-inset-bottom, 0px)) + var(--iv-tabbar-gap, 0px))
+  );
+  box-sizing: border-box;
+  width: auto;
+  height: 64px;
+  padding: 0;
+  gap: 0;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--white) 60%, transparent);
+  border-radius: var(--radius-full);
+  background-color: color-mix(in srgb, var(--surface) 72%, transparent);
+  background-image: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--white) 35%, transparent),
+    transparent 55%
+  );
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  backdrop-filter: blur(24px) saturate(180%);
+  box-shadow:
+    inset 0 1px 0 color-mix(in srgb, var(--white) 70%, transparent),
+    0 0 0 0.5px rgba(35, 40, 47, 0.08);
+}
+/* `:where` keeps these at the bar's own weight: the solid fallbacks below still win. */
+:where([data-theme="dark"]) .iv-tabbar.iv-tabbar--float,
+:where([data-theme="dark"])[data-os] .iv-phone--bare > .iv-tabbar {
+  border-color: color-mix(in srgb, var(--white) 16%, transparent);
+  background-image: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--white) 8%, transparent),
+    transparent 55%
+  );
+  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--white) 12%, transparent);
+}
+@media (prefers-color-scheme: dark) {
+  :where(:root:not([data-theme])) .iv-tabbar.iv-tabbar--float,
+  :where(:root:not([data-theme]))[data-os] .iv-phone--bare > .iv-tabbar {
+    border-color: color-mix(in srgb, var(--white) 16%, transparent);
+    background-image: linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--white) 8%, transparent),
+      transparent 55%
+    );
+    box-shadow: inset 0 1px 0 color-mix(in srgb, var(--white) 12%, transparent);
+  }
+}
+/* Android with three buttons: the bar keeps 8 px above them (D0 v109). */
+[data-nav="buttons"] {
+  --iv-tabbar-gap: 8px;
+}
+[data-os] .iv-phone--bare > .iv-tabbar {
+  position: fixed;
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .iv-tabbar.iv-tabbar--float,
+  [data-os] .iv-phone--bare > .iv-tabbar {
+    background: var(--surface);
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .iv-tabbar.iv-tabbar--float,
+  [data-os] .iv-phone--bare > .iv-tabbar {
+    background: var(--surface);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+@media (prefers-contrast: more) {
+  .iv-tabbar.iv-tabbar--float,
+  [data-os] .iv-phone--bare > .iv-tabbar {
+    background: var(--surface);
+    border-color: var(--border-strong);
+  }
+}
+.iv-tabbar--float a,
+[data-os] .iv-phone--bare > .iv-tabbar a {
+  flex: 1 1 auto;
+  min-width: 0;
+  justify-content: center;
+  gap: 2px;
+  min-height: 0;
+  height: 100%;
+  padding: 0 4px;
+  border-radius: 0;
+  color: var(--text);
+  overflow-wrap: normal;
+  -webkit-hyphens: none;
+  hyphens: none;
+}
+.iv-tabbar--float a:first-child,
+[data-os] .iv-phone--bare > .iv-tabbar a:first-child {
+  border-start-start-radius: var(--radius-full);
+  border-end-start-radius: var(--radius-full);
+  padding-inline-start: 8px;
+}
+.iv-tabbar--float a:last-child,
+[data-os] .iv-phone--bare > .iv-tabbar a:last-child {
+  border-start-end-radius: var(--radius-full);
+  border-end-end-radius: var(--radius-full);
+  padding-inline-end: 8px;
+}
+.iv-tabbar--float .iv-tabbar__label,
+[data-os] .iv-phone--bare > .iv-tabbar .iv-tabbar__label {
+  white-space: nowrap;
+}
+.iv-tabbar--float .iv-tabbar__icon,
+[data-os] .iv-phone--bare > .iv-tabbar .iv-tabbar__icon {
+  width: auto;
+  height: 26px;
+}
+.iv-tabbar--float a[aria-current="page"],
+[data-os] .iv-phone--bare > .iv-tabbar a[aria-current="page"] {
+  background: var(--state-pressed);
+}
+.iv-tabbar--float a[aria-current="page"] .iv-tabbar__icon,
+[data-os] .iv-phone--bare > .iv-tabbar a[aria-current="page"] .iv-tabbar__icon {
+  background: none;
+  color: var(--state-selected-indicator);
+}
+@media (hover: hover) {
+  .iv-tabbar--float a:not([aria-current="page"]):hover,
+  [data-os] .iv-phone--bare > .iv-tabbar a:not([aria-current="page"]):hover {
+    background: var(--state-hover);
+  }
+}
+.iv-tabbar--float a.is-hover:not([aria-current="page"]) {
+  background: var(--state-hover);
+}
+/* Pressed doubles the veil, on the shown tab too (D0 v110). */
+.iv-tabbar--float a:active,
+.iv-tabbar--float a.is-pressed,
+[data-os] .iv-phone--bare > .iv-tabbar a:active {
+  background: var(--state-pressed);
+  box-shadow: inset 0 0 0 64px var(--state-pressed);
+}
+.iv-tabbar--float a:focus-visible,
+.iv-tabbar--float a.is-focus,
+[data-os] .iv-phone--bare > .iv-tabbar a:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: -2px;
+}
+.iv-tabbar--float .iv-tabbar__badge,
+[data-os] .iv-phone--bare > .iv-tabbar .iv-tabbar__badge {
+  inset-inline-start: calc(50% + 6px);
+}
+.iv-tabbar--float .iv-tabbar__badge--dot,
+[data-os] .iv-phone--bare > .iv-tabbar .iv-tabbar__badge--dot {
+  top: 0;
+  inset-inline-start: calc(50% + 8px);
+}
+[data-keyboard="open"] .iv-tabbar--float,
+[data-keyboard="open"] .iv-phone--bare > .iv-tabbar {
+  display: none;
+}
+.iv-phone.iv-phone--float {
+  position: relative;
+}
+.iv-phone__content--float,
+[data-os] .iv-phone--bare:has(> .iv-tabbar) > .iv-phone__content {
+  --iv-tabbar-bottom: max(
+    8px,
+    calc(var(--iv-safe-bottom, env(safe-area-inset-bottom, 0px)) + var(--iv-tabbar-gap, 0px))
+  );
+  padding-bottom: calc(64px + var(--iv-tabbar-bottom) + 16px);
+  scroll-padding-bottom: calc(64px + var(--iv-tabbar-bottom) + 16px);
+}
+/* The page scrolls the document: a field reached by the keyboard stops above the bar. While the
+   keyboard is open the bar is hidden, and nothing rises for it. */
+:root[data-os]:not([data-keyboard="open"]):has(.iv-phone--bare > .iv-tabbar) {
+  --iv-tabbar-bottom: max(
+    8px,
+    calc(var(--iv-safe-bottom, env(safe-area-inset-bottom, 0px)) + var(--iv-tabbar-gap, 0px))
+  );
+  --iv-sticky-bottom: calc(64px + var(--iv-tabbar-bottom));
+  scroll-padding-bottom: calc(64px + var(--iv-tabbar-bottom) + 16px);
+}
+@media (max-width: 359px) {
+  .iv-tabbar.iv-tabbar--float,
+  [data-os] .iv-phone--bare > .iv-tabbar {
+    inset-inline: 4px;
+  }
+  .iv-tabbar--float a,
+  [data-os] .iv-phone--bare > .iv-tabbar a {
+    padding: 0 2px;
+  }
+}
+/* A page without the tab bar, drawn under the home indicator (#482): its footer ends above it. */
+body.iv-app:not(:has(.iv-phone--bare > .iv-tabbar)) .iv-appfooter {
+  margin-bottom: var(--iv-safe-bottom, env(safe-area-inset-bottom, 0px));
+}
+/* In the app the page reaches the screen's bottom on both systems and the shell gives its bottom
+   inset (`--iv-safe-bottom`, #483): what the sheet keeps above the inset keeps above it; without
+   it, the web view's `env()`. */
+[data-os] .iv-actionbar__inner {
+  padding-bottom: max(12px, var(--iv-safe-bottom, env(safe-area-inset-bottom, 0px)));
+}
+/* A journey's secondary action sits beside its main one, at the end of the foot (D2 v153
+   `PAR-23`, « Page suivante », written inline there). */
+.iv-journey__also {
+  margin-inline-start: auto;
+}
+.iv-journey__also ~ .iv-journey__next {
+  margin-inline-start: 0;
+}
+[data-os] .iv-journey__foot:has(.iv-actionbar__status),
+[data-os] .iv-journey__foot--fixed {
+  padding-bottom: max(12px, var(--iv-safe-bottom, env(safe-area-inset-bottom, 0px)));
+}
+[data-os] .iv-sidepanel__foot {
+  padding-bottom: max(16px, var(--iv-safe-bottom, env(safe-area-inset-bottom, 0px)));
+}
+[data-os] .iv-scrim--modal > .iv-sheet {
+  padding-bottom: max(24px, var(--iv-safe-bottom, env(safe-area-inset-bottom, 0px)));
+}
+[data-os] .iv-scrim--modal > .iv-sheet--full {
+  padding-bottom: max(16px, var(--iv-safe-bottom, env(safe-area-inset-bottom, 0px)));
+}
+
+.iv-webshell--page {
+  min-height: 100dvh;
+  border-radius: 0;
+  box-shadow: none;
+  overflow: visible;
+}
+/* In the partner space's row the sheet sets the menu's place under the bar (D0 v61: top 64 px, the
+   height left); here the row's menu keeps its layer and its width. */
+.iv-webshell--page > .iv-sidenav,
+.iv-webshell--page .iv-webshell__row > .iv-sidenav {
+  position: sticky;
+  z-index: 2;
+  top: 0;
+  height: 100dvh;
+  flex: none;
+}
+/* Menu folded, the column's logo stays hidden in the dark theme too (the theme's rule above
+   would show the white file again). */
+[data-theme="dark"] .iv-sidenav--collapsed .iv-sidenav__logo {
+  display: none;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .iv-sidenav--collapsed .iv-sidenav__logo {
+    display: none;
+  }
+}
+/* The partner space's shell (D0 v61) holds its menu under the bar at the window's height left; a
+   framed shell (the gallery) is a preview and takes the menu's own height, as D0's previews do. */
+.iv-webshell--bar:not(.iv-webshell--page) {
+  --iv-shell-menu-h: auto;
+}
+/* In the dark theme, D0 v60 sets the firm's logo on its white plate, in the bar and in the drawer:
+   a firm's logo is drawn for a light page. The theme decides, so the sheet's plate is applied here. */
+[data-theme="dark"] .iv-webshell__bar > .iv-cobrand__logos > .iv-firmlogo,
+[data-theme="dark"] .iv-sidenav__top > .iv-cobrand__logos > .iv-firmlogo {
+  padding: 3px 8px;
+  border-radius: var(--radius-4);
+  background: var(--white);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .iv-webshell__bar > .iv-cobrand__logos > .iv-firmlogo,
+  :root:not([data-theme]) .iv-sidenav__top > .iv-cobrand__logos > .iv-firmlogo {
+    padding: 3px 8px;
+    border-radius: var(--radius-4);
+    background: var(--white);
+  }
+}
+/* A portal page scrolls: its drawer and scrim hold to the window, above the sticky column's
+   layer (the sheet places them in the shell). */
+.iv-webshell--page.iv-webshell--drawer > .iv-webshell__scrim {
+  position: fixed;
+}
+.iv-webshell--page.iv-webshell--drawer > .iv-sidenav,
+.iv-webshell--page.iv-webshell--drawer .iv-webshell__row > .iv-sidenav {
+  position: fixed;
+  z-index: 6;
+  height: auto;
+}
+/* Before the script knows the width (or without it), a shell that becomes a drawer keeps its
+   column out of the flow under 840 px, as the closed drawer does: the content keeps the window's
+   width (WCAG 1.4.10). */
+@media (max-width: 839.98px) {
+  .iv-webshell--adaptive:not(.iv-webshell--drawer) > .iv-sidenav,
+  .iv-webshell--adaptive:not(.iv-webshell--drawer) .iv-webshell__row > .iv-sidenav {
+    display: none;
+  }
+  /* The account button leaves the bar there (D0 AccountMenu, v85): its entries are the drawer's. */
+  .iv-webshell--adaptive:not(.iv-webshell--drawer) .iv-webshell__end > .iv-accountbtn {
+    display: none;
+  }
+}
+/* The partner space's bar shell from 840 px, spaced as D2 draws its pages (issue #184): the head
+   32 px from the bar and the menu, the breadcrumb 24 px over the title, the content 24 px under
+   it (the frames' `main`: padding 32, gap 24). D0's spacing (20 px, the titles' 10, the body's
+   24) left a band between the title and the page's first line. Under 840 px, D0's stays. */
+@media (min-width: 840px) {
+  .iv-webshell--bar.iv-webshell--page:not(.iv-webshell--drawer) .iv-webshell__top {
+    padding: 32px 32px 0;
+  }
+  .iv-webshell--bar.iv-webshell--page:not(.iv-webshell--drawer) .iv-webshell__titles {
+    gap: 24px;
+    padding: 0;
+  }
+  .iv-webshell--bar.iv-webshell--page:not(.iv-webshell--drawer) .iv-webshell__body {
+    padding: 24px 32px 32px;
+  }
+}
+.iv-webshell__content {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+}
+.iv-webshell__content > .iv-webshell__body {
+  flex: 1;
+  min-width: 0;
+}
+.iv-webshell__content.has-aside > .iv-webshell__body {
+  max-width: var(--content-max);
+}
+.iv-webshell__aside {
+  flex: none;
+  width: 360px;
+  padding: 24px;
+  border-inline-start: 1px solid var(--border);
+  background: var(--surface);
+}
+
+/* ── Business ────────────────────────────────────────────────────────────── */
+
+.iv-attach--start {
+  align-self: flex-start;
+}
+
+.iv-checks__foot {
+  margin-top: 0;
+  padding: 12px 16px;
+  border-top: 1px solid var(--border-strong);
+}
+
+.iv-review__entry {
+  display: contents;
+}
+.iv-entityswitch__btn--static {
+  cursor: default;
+}
+/* FileDrop: the files a drop did not keep (a format refused, or more than one). */
+.iv-drop__refused {
+  margin: 0;
+  font: 600 0.8125rem / 1.385 var(--font-text);
+  color: var(--status-error);
+}
+
+.iv-drop__refused:empty {
+  display: none;
+}
+
+/* The menu overlays what follows, a side navigation included (D1), on the menus' layer of the
+   sheet (1 to 4, D0 v29): under the drawer (5, 6), the skip link (10) and a modal (20). */
+.iv-entityswitch .iv-menu {
+  position: absolute;
+  top: calc(100% + 4px);
+  inset-inline-start: 0;
+  z-index: 4;
+}
+/* In the side menu's scope slot, D0 v17 opens it 6 px under the button. */
+.iv-sidenav:not(.iv-sidenav--collapsed) .iv-sidenav__scope .iv-entityswitch .iv-menu {
+  top: calc(100% + 6px);
+}
+.iv-entityswitch__btn--static:hover {
+  background: var(--surface);
+}
+
+.iv-firmname {
+  display: inline-block;
+  max-width: 220px;
+  color: inherit;
+  font: 600 1rem / 1.25 var(--font-display);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+/* A firm without a logo file shows its name: under 600 px the partners' bar gives it what is
+   left after the menu button, the logo and the bell, so nothing leaves the screen (D2 at 390 px:
+   the bell stays in the bar; the account goes to the drawer under 840 px, #132). */
+.iv-webshell__bar > .iv-cobrand__logos,
+.iv-sidenav__top > .iv-cobrand__logos {
+  min-width: 0;
+}
+.iv-cobrand__logos > .iv-firmname {
+  min-width: 0;
+  flex: 0 1 auto;
+}
+.iv-cobrand__logos > :not(.iv-firmname) {
+  flex: none;
+}
+
+.iv-docbuild__why {
+  padding: 0 16px 8px;
+}
+
+/* A page edited in place (D2 v164 PAR-71 state 2): the A4 page at least (566 px at its 400 px,
+   less on a phone), taller when its figures, its text or its field need it, nothing cut or
+   squeezed. */
+.iv-pagepreview--editable {
+  aspect-ratio: auto;
+  min-height: min(566px, calc((100vw - 64px) * 297 / 210));
+  overflow: visible;
+}
+.iv-pagepreview--editable > * {
+  flex-shrink: 0;
+}
+
+/* DocumentBuilder under 600 px (D2 v164 PAR-71 state 9; #569): no drag handle, which a phone's
+   touch does not drive; « Monter » and « Descendre » reorder. */
+@media (max-width: 599.98px) {
+  .iv-docbuild .iv-section__drag {
+    display: none;
+  }
+}
+
+.iv-flow__scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+.iv-flow__scroll svg {
+  width: auto;
+  max-width: none;
+}
+
+.iv-line__wait-bar {
+  width: 100%;
+  height: 180px;
+}
+
+/* A long source wraps inside its bubble instead of overflowing it (D1, gap 16): the whole name
+   of a document stays readable, on as many lines as it needs. */
+.iv-sources {
+  min-width: 0;
+}
+
+.iv-source {
+  height: auto;
+  padding-block: 4px;
+}
+
+.iv-source span:last-child {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* A chart's data table scrolls inside its card rather than past the page. */
+.iv-chart details {
+  overflow-x: auto;
+}
+
+/* A table's text for screen readers (`.iv-sr`, placed absolutely) left at its place in a cell
+   escaped the box that scrolls the table, and the page scrolled sideways at 320 px (RGAA 10.11).
+   Placed at the inline start of its containing block instead, never past the page, and left on
+   its own row's line, so that a reader that follows its cursor stays at the row. No containing
+   block is made here (D0 v67: the row link's `::after` needs the row's). */
+.iv-datatable-wrap .iv-sr {
+  inset-inline-start: 0;
+}
+
+/* ── Site and presentations ──────────────────────────────────────────────── */
+
+/* Header: the right of the top bar (the specimen wrote it inline); the logo and search links. */
+.iv-topbar__end {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.iv-mainbar__home,
+.iv-mainbar__search {
+  display: inline-flex;
+  align-items: center;
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.iv-row--tight {
+  gap: 10px;
+}
+
+/* A link-button of the pop-in keeps its text width (the specimen's `min-width: 0`). */
+.iv-btn--fit {
+  min-width: 0;
+}
+
+/* Filter: the search panel is a real form: its field and its button keep the specimen's look. */
+.iv-searchpanel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.iv-searchpanel__field {
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font: 300 1rem / 1.5 var(--font-text);
+}
+
+.iv-searchpanel__field::placeholder {
+  /* The site keeps its light ground in every theme: a fixed ink, not the theme's muted text. */
+  color: var(--slate-700);
+}
+
+.iv-searchpanel__go {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+/* CookieConsent: the choices are buttons; the published span keeps their look. */
+.iv-consent__choice {
+  display: flex;
+  flex: 1;
+  border: 0;
+  padding: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.iv-consent__label {
+  flex: 1;
+}
+
+/* PageHeader and NewsroomHero: the trail and the chips are links here (spans in the specimen):
+   they keep the specimen's look, underlined on hover only. */
+.iv-pagehead__crumb a,
+a.iv-nr__chip {
+  color: inherit;
+  text-decoration: none;
+}
+
+.iv-pagehead__crumb a:hover,
+a.iv-nr__chip:hover {
+  text-decoration: underline;
+}
+
+a.iv-nr__chip[aria-current] {
+  background: var(--white);
+  color: var(--ink);
+}
+
+/* The cookie banner and the key figures never overflow a phone's width. */
+.iv-consent {
+  max-width: 100%;
+}
+
+.iv-kf {
+  flex-wrap: wrap;
+  row-gap: 24px;
+}
+
+/* Cover: the specimen's art and title (its local style, on the brand's tokens). */
+.iv-cover {
+  position: relative;
+  width: 100%;
+  max-width: 960px;
+  aspect-ratio: 3 / 1;
+  overflow: hidden;
+  background: var(--white);
+}
+
+.iv-cover__art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.iv-cover__navy {
+  fill: var(--ink);
+}
+
+.iv-cover__mint {
+  fill: var(--bronze);
+}
+
+.iv-cover__teal {
+  fill: var(--sage);
+}
+
+.iv-cover__arc {
+  fill: none;
+  stroke: var(--bronze);
+  stroke-width: 2;
+}
+
+.iv-cover__text {
+  position: absolute;
+  inset-inline-start: 4.2%;
+  bottom: 11%;
+  width: 46%;
+}
+
+.iv-cover__text h1 {
+  margin: 0;
+  font: 600 clamp(2.5rem, 10vw, 6rem) / 0.95 var(--font-display);
+  letter-spacing: -1.5px;
+  color: var(--ink);
+}
+
+.iv-cover__text p {
+  margin: 14px 0 0;
+  font: 300 0.875rem / 1.43 var(--font-text);
+  color: var(--steel);
+}
+
+/* StackedBars: the specimen's type for values and periods. */
+.iv-stacked {
+  margin: 0;
+}
+
+.iv-stacked svg {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+}
+
+.iv-stacked__period {
+  font: 600 12px var(--font-display);
+  fill: var(--ink);
+}
+
+.iv-stacked__value {
+  font: 600 10px var(--font-display);
+  fill: var(--ink);
+}
+
+.iv-stacked__value--on-dark {
+  fill: var(--white);
+}
+
+.iv-stacked details {
+  margin-top: 12px;
+  overflow-x: auto;
+}
+
+/* ── Select: a shorter text at phone width (D1 v221, the year of « Opérations ») ── */
+
+.iv-selectbox__short {
+  display: none;
+}
+
+/* ── Phone width ─────────────────────────────────────────────────────────── */
+
+@media (max-width: 599.98px) {
+  .iv-selectbox__long {
+    display: none;
+  }
+  .iv-selectbox__short {
+    display: inline;
+  }
+  /* The 44 px targets (D1's gap 18) are the sheet's since D0 v19: a link alone on its line
+     (`.iv-link--alone`), a link of a stacked table, a source chip, the small button; a link
+     inside a sentence keeps its line (WCAG 2.5.8's inline exception). */
+  .iv-journey__rail.is-open {
+    display: block;
+    border-inline-end: 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .iv-webshell__content {
+    flex-direction: column;
+  }
+  .iv-webshell__aside {
+    width: auto;
+    border-inline-start: 0;
+    border-top: 1px solid var(--border);
+  }
+}
+
+.iv-compact .iv-journey__rail.is-open {
+  display: block;
+  border-inline-end: 0;
+  border-bottom: 1px solid var(--border);
+}
+.iv-compact .iv-webshell__content {
+  flex-direction: column;
+}
+.iv-compact .iv-webshell__aside {
+  width: auto;
+  border-inline-start: 0;
+  border-top: 1px solid var(--border);
+}
+
+/* Pagination, compact (D0 v14): the published sheet styles its status and writes no rule for the
+   modifier itself; the row keeps the arrows and the status on one line. */
+.iv-pagination--compact {
+  flex-wrap: nowrap;
+}
+
+/* NavBar with its search open: the kit's SearchField fills the bar (D0 v14 sizes its input). */
+.iv-navbar__search {
+  flex: 1;
+  min-width: 0;
+}
+.iv-navbar--search .iv-searchfield {
+  width: 100%;
+}
+
+/* ---------- DocumentCover and DocumentPage: the A4 pages of PAR-71 (D2) ---------- */
+
+.iv-docpage {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  width: 794px;
+  max-width: 100%;
+  min-height: 1123px;
+  padding: 64px 64px 48px;
+  background: var(--white);
+  color: var(--ink);
+  font-family: var(--font-text);
+  color-scheme: light;
+}
+.iv-docpage__brands {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.iv-docpage__brands img {
+  width: auto;
+  height: 28px;
+  max-width: 150px;
+}
+.iv-docpage__sep {
+  width: 1px;
+  height: 32px;
+  background: var(--grey-300);
+}
+.iv-docpage__firm {
+  font: 600 1rem / 1.3 var(--font-display);
+}
+.iv-docpage__title {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 200px;
+}
+.iv-docpage__rule {
+  width: 64px;
+  height: 4px;
+  background: var(--bronze);
+}
+.iv-docpage__muted {
+  color: var(--slate-700);
+}
+.iv-docpage__contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: auto;
+  padding: 24px 0;
+  border-top: 1px solid var(--grey-300);
+}
+.iv-docpage__lines {
+  gap: 4px;
+}
+.iv-docpage__name {
+  font-weight: 600;
+}
+.iv-docpage__heading {
+  padding: 48px 0 24px;
+}
+.iv-docpage__body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.iv-docpage__foot {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid var(--grey-300);
+}
+.iv-docpage__count {
+  text-align: end;
+}
+@media print {
+  .iv-docpage {
+    width: 210mm;
+    min-height: 297mm;
+    break-after: page;
+  }
+}
+
+/* ── VideoFrame: the session's stream fills the named feed (D0 v35 `.iv-video__feed`) ── */
+
+.iv-video__feed > video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 20%;
+}
+
+/* ── D0 v46 ──────────────────────────────────────────────────────────────── */
+
+/* The firm's totals under the head of « Prochaines échéances » take a line of their own: the
+   sheet's preview sets it inline (`flex-basis: 100%`). */
+.iv-nextevents__head > .iv-events__totals {
+  flex-basis: 100%;
+}
+
+/* « Trop récent » in a cell of the complete view sits on the cell's line: the preview sets
+   `margin: 0` inline on the sheet's `.iv-perf__sub`. */
+.iv-perf__table .iv-perf__sub {
+  margin: 0;
+}
+
+/* « Trop récent pour être calculé » keeps its 15 px text on a phone: the sheet's narrow rule
+   (`.iv-perf__value { font-size: 1.25rem }`, under 600 px and in `.iv-compact`) comes after the
+   `--na` one and would set it at 20 px. */
+.iv-perf__value.iv-perf__value--na {
+  font-size: 0.9375rem;
+}
+
+/* The detailed view: the simple view's six figures plus DPI and RVPI, four a row in a wide
+   column, two under 600 px and in a compact frame (D2 `PAR-25-etats` state 1). */
+.iv-perf__grid--4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+@media (max-width: 599.98px) {
+  .iv-perf__grid--4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.iv-compact .iv-perf__grid--4 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* ── D0 v50 ──────────────────────────────────────────────────────────────── */
+
+/* The SidePanel as a sheet (under 600 px): its head and its handle take the drag that closes it,
+   so the browser does not claim it as a scroll and cancel it. The text keeps its own scroll. Both
+   keep the pinch that zooms the page (WCAG 1.4.4). */
+@media (max-width: 599.98px) {
+  .iv-sidepanel,
+  .iv-sidepanel__head {
+    touch-action: pinch-zoom;
+  }
+  .iv-sidepanel__body {
+    touch-action: pan-y pinch-zoom;
+  }
+}
+
+/* ── D0 v53 ──────────────────────────────────────────────────────────────── */
+
+/* A search field draws its own « Effacer la recherche » (SearchField, LexiconPanel): the browser's
+   clear button of an input of type search is hidden, or the field would show two. */
+.iv-input--search input::-webkit-search-cancel-button {
+  appearance: none;
+  display: none;
+}
+
+/* ── D0 v58 ──────────────────────────────────────────────────────────────── */
+
+/* « Trier par » over a board keeps D0's preview width (260 px at most, set inline there). */
+.iv-board__tools > .iv-field {
+  max-width: 260px;
+}
+
+/* RowPanel: the detail of a table's row, over the table on the window's right edge, without a
+   scrim (D0 v58's preview frames it in a box that stands for the window). It starts under the
+   partner space's sticky bar (`--iv-sticky-top`, D0 v61). On the content's top layer (4, D0
+   v29): under the drawer and its scrim (5, 6), the skip link (10) and the modals (20). */
+.iv-rowpanel {
+  position: fixed;
+  inset-block: var(--iv-sticky-top, 0px) 0;
+  inset-inline-end: 0;
+  z-index: 4;
+  display: flex;
+  width: min(560px, 100%);
+}
+.iv-rowpanel--wide {
+  width: min(720px, 100%);
+}
+/* D0 v70: the narrow panel, for a short form that leaves what it comments in view. */
+.iv-rowpanel--narrow {
+  width: min(372px, 100%);
+}
+/* Under 600 px the narrow frame gives way (D0 v70): the sheet's compact rule (max-width:none)
+   takes the whole width. RowPanel is a desk part: under 600 px a screen shows a row's detail as a page or a BottomSheet. */
+@media (max-width: 599.98px) {
+  .iv-rowpanel--narrow {
+    width: 100%;
+  }
+}
+.iv-compact .iv-rowpanel--narrow {
+  width: 100%;
+}
+/* D0 v71 and v72: a form's foot in a panel (FormActions, in FormPanel, SidePanel and RowPanel), as in
+   Dialog and a row's form: « Annuler » then the main action, on the right. Stacked (once
+   FormActions measures that they do not fit on one line, and always under 600 px), each button
+   takes the whole width, the main action on top. The row then fills the foot: its `auto` margin,
+   which keeps it on the right, would stop the sheet's stretch; its width (not a flex basis,
+   which a column foot with the keys reads as a height and wraps) is the foot's. D0 writes it in
+   words, with no class. */
+.iv-formpanel__actions {
+  display: flex;
+  flex-wrap: wrap-reverse;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-inline-start: auto;
+}
+.iv-formpanel__actions--stacked {
+  flex: none;
+  width: 100%;
+  flex-direction: column-reverse;
+  align-self: stretch;
+  margin-inline-start: 0;
+}
+.iv-formpanel__actions--stacked > .iv-button {
+  width: 100%;
+}
+@media (max-width: 599.98px) {
+  .iv-formpanel__actions {
+    flex: none;
+    width: 100%;
+    flex-direction: column-reverse;
+    align-self: stretch;
+    margin-inline-start: 0;
+  }
+}
+.iv-compact .iv-formpanel__actions {
+  flex: none;
+  width: 100%;
+  flex-direction: column-reverse;
+  align-self: stretch;
+  margin-inline-start: 0;
+}
+
+/* ── Combobox at phone width (D0 v77): the field goes to the top of the screen on focus, its
+   label with it, under the page's stuck bars (`--iv-sticky-top`), so the list stays above the
+   keyboard. The kit scrolls the field's root there; this is where it stops. ──────────────── */
+
+.iv-combo {
+  scroll-margin-top: calc(var(--iv-sticky-top, 0px) + var(--space-8));
+}
+
+/* D3's application name beside the side menu's logo (« Back-office »), gone with the logo when
+   the menu is folded (D0 v66). */
+.iv-sidenav__brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+.iv-sidenav__brand .iv-cobrand__app {
+  white-space: nowrap;
+}
+.iv-sidenav:not(.iv-sidenav--collapsed) > .iv-sidenav__brand {
+  padding: 8px 24px 20px;
+}
+.iv-sidenav__brand .iv-sidenav__logo {
+  width: 100px;
+  height: auto;
+  padding: 0;
+}
+
+/* INV-02 at 390 px: the six boxes share the card's content width (310 px) instead of running
+   into its padding. */
+@media (max-width: 599.98px) {
+  .iv-signin .iv-otp {
+    gap: 6px;
+  }
+  .iv-signin .iv-otp input {
+    flex: 1 1 0;
+    width: auto;
+    min-width: 0;
+    max-width: 48px;
+  }
+}
+
+/* ChartDonut's setting under its caption (« Par fonds », « Par type de fonds », D1
+   `Portefeuille`), at the distance the frame draws. */
+.iv-chart__control {
+  margin-bottom: 16px;
+}
+
+/* ── RequestThread's foot (D2 v116, PAR-32 state 5, PAR-33 state 8): what the reader may do
+   besides replying, then the reply and what it does, under a rule. ─────────────────────── */
+
+.iv-thread__foot {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+.iv-thread__foot > .iv-composer {
+  align-self: stretch;
+}
+
+/* ── D0 v99 (30/11/2026): one « Changer de profil » window in three sections, and the sign-in
+   pages with the same list. The rules of version 99's sheet, verbatim, until that sheet is
+   copied; under 600 px the `.iv-compact` ones apply too, as the sheet's other compact rules do. */
+.iv-dialog--profiles {
+  max-width: 880px;
+}
+.iv-scrim--modal > .iv-dialog--profiles {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.iv-scrim--modal > .iv-dialog--profiles > .iv-dialog__body {
+  flex: 1;
+  min-height: 0;
+  margin-inline: -24px;
+  padding-inline: 24px;
+  overflow-y: auto;
+}
+.iv-profiles {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+}
+.iv-profiles__group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+.iv-profiles__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+}
+.iv-profiles__title {
+  margin: 0;
+  color: var(--text);
+  font: 600 1.0625rem / 1.412 var(--font-text);
+}
+.iv-profiles__sub {
+  flex-basis: 100%;
+  margin: 0;
+  color: var(--text-muted);
+  font: 400 0.875rem / 1.429 var(--font-text);
+}
+.iv-profiles .iv-personas {
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+}
+.iv-persona--row {
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 16px;
+}
+.iv-persona--row .iv-avatar {
+  flex: none;
+}
+.iv-persona--row .iv-persona__text {
+  flex: 1;
+}
+.iv-persona__what {
+  color: var(--text-muted);
+}
+.iv-persona--row .iv-persona__current {
+  position: static;
+  display: inline-flex;
+  margin-top: 4px;
+  color: var(--text);
+}
+.iv-persona[aria-current="true"] {
+  border-color: var(--state-selected-indicator);
+  background: var(--state-selected);
+  box-shadow: inset 0 0 0 1px var(--state-selected-indicator);
+}
+.iv-persona[aria-current="true"] .iv-persona__role,
+.iv-persona[aria-current="true"] .iv-persona__what {
+  color: var(--text);
+}
+.iv-sheet__lead {
+  margin: 0;
+}
+.iv-sheet--profiles .iv-profiles {
+  margin-top: 16px;
+}
+.iv-dialog__body--stack > .iv-profiles {
+  margin-top: 8px;
+}
+.iv-sheet--profiles .iv-profiles + .iv-note {
+  margin-top: 16px;
+}
+.iv-compact .iv-profiles .iv-personas {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+}
+.iv-compact .iv-persona.iv-persona--row {
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  padding: 12px;
+}
+.iv-signinpage {
+  display: grid;
+  grid-template-columns: 400px minmax(0, 1fr);
+  gap: 48px;
+  align-items: start;
+  padding: 48px 24px;
+  background: var(--bg);
+  border-radius: var(--radius-8);
+  box-shadow: 0 0 0 1px var(--border);
+}
+.iv-signinpage__card {
+  position: sticky;
+  top: 24px;
+}
+.iv-signinpage__card .iv-t-title-2,
+.iv-signinpage__card p {
+  margin: 0;
+}
+.iv-signinpage__lead {
+  margin: 0;
+  color: var(--text-muted);
+}
+.iv-signinpage__profiles {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+.iv-signinpage__profiles > .iv-profiles {
+  margin-top: 16px;
+}
+.iv-profiles__heading {
+  margin: 0;
+  color: var(--text);
+  font: 600 1.25rem / 1.4 var(--font-text);
+}
+.iv-signin__links--end {
+  justify-content: flex-end;
+}
+.iv-compact .iv-signinpage {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 32px;
+  padding: 16px;
+  border-radius: 0;
+  box-shadow: none;
+}
+.iv-compact .iv-signinpage__card {
+  position: static;
+}
+.iv-signinpage .iv-signin__links .iv-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.iv-signinpage .iv-signin__links {
+  margin-block: -10px;
+}
+@media (max-width: 599.98px) {
+  .iv-profiles .iv-personas {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+  .iv-persona.iv-persona--row {
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    padding: 12px;
+  }
+  .iv-signinpage {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+    padding: 16px;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .iv-signinpage__card {
+    position: static;
+  }
+}
+
+/*
+ * Select (D0 v98 draws its field and its list): the hidden `<select>` that holds the value for the
+ * form lies under the field, invisible and out of reach of the pointer; the field draws its
+ * refusal (D0's error state), never the browser.
+ */
+.iv-input select.iv-selectbox__native {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* PageActions (D3 v109, `BO-21-papier-390`): a page's actions beside its back link, a row from
+   600 px; under it, one « Actions » menu button whose Menu opens under it, anchored to it. */
+.iv-pageactions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+.iv-pageactions--folded {
+  flex-wrap: nowrap;
+  width: max-content;
+  max-width: 100%;
+}
+.iv-pageactions__fold {
+  position: relative;
+}
+.iv-pageactions__toggle {
+  flex: none;
+}
+.iv-pageactions__menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  inset-inline: auto 0;
+  z-index: 4;
+  width: max-content;
+  min-width: 220px;
+  max-width: calc(100vw - 32px);
+}
+/* A button on the screen's start half opens its Menu from its start edge, so it stays on screen. */
+.iv-pageactions__menu--start {
+  inset-inline: 0 auto;
+}
+.iv-pageactions__menu [role="menuitem"] {
+  text-decoration: none;
+}
+/* The search button (D3 v111, CollapsibleWebShell's `search`): drawn with the drawer, under
+   840 px; its field heads the drawer there, where the design system shows it under 600 px only. */
+.iv-webshell--drawer:has(.iv-webshell__searchbtn) .iv-sidenav__search {
+  display: block;
+}
+/* WebShell's `brand` under 840 px (D3 v111, the back office's phone): « Menu », 1vest's logo
+   and the application's name in the bar, its actions at the end; the titles head the content. */
+.iv-webshell__brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  margin-inline-end: auto;
+}
+.iv-webshell--drawer .iv-webshell__brand .iv-webshell__logo {
+  width: 88px;
+  height: auto;
+  margin: 0;
+}
+/* The sheet shows the bar's logo under 840 px (`display: block`): the theme still picks one file. */
+.iv-webshell--drawer .iv-webshell__brand .iv-logo-dark,
+[data-theme="dark"] .iv-webshell--drawer .iv-webshell__brand .iv-logo-light {
+  display: none;
+}
+[data-theme="dark"] .iv-webshell--drawer .iv-webshell__brand .iv-logo-dark {
+  display: block;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .iv-webshell--drawer .iv-webshell__brand .iv-logo-light {
+    display: none;
+  }
+  :root:not([data-theme]) .iv-webshell--drawer .iv-webshell__brand .iv-logo-dark {
+    display: block;
+  }
+}
+.iv-webshell__brand > .iv-cobrand__app {
+  flex-basis: auto;
+  order: 0;
+  white-space: nowrap;
+}
+.iv-webshell__body > .iv-webshell__titles {
+  grid-column: 1 / -1;
+  padding: 0;
+}
+.iv-webshell__body > .iv-webshell__titles > h1 {
+  font: 600 1.375rem / 1.273 var(--font-display);
+}
+/* SideNav: a hint under an entry's label (D3 v111, « Démonstration »), and the person heading
+   the drawer's « Compte » (initials, name, function). */
+.iv-sidenav__label > small {
+  display: block;
+  color: var(--text-muted);
+  font: 400 0.8125rem / 1.385 var(--font-text);
+}
+.iv-sidenav__who {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 24px;
+}
+.iv-sidenav__who > span:last-child {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.iv-sidenav__who small {
+  color: var(--text-muted);
+  font: 400 0.8125rem / 1.385 var(--font-text);
+}
+/* With reduced motion, the design system gives every element a 0.01 ms transition, of `all` by
+   default: the drawer's children then reach `visibility: visible` by a transition, a frame late,
+   and Chromium refuses the focus the drawer gives as it opens (« Fermer le menu », the search
+   field), which falls to the body. Nothing in the menu moves anyway. */
+@media (prefers-reduced-motion: reduce) {
+  .iv-sidenav * {
+    transition-property: none;
+  }
+}
+/* FileRow's bar is a span inside the row's text (phrasing content): drawn as a block, as D0 draws
+   its `div`, or its 6 px height does not apply and the bar of « Envoi… » or « Lecture… » is not seen. */
+.iv-file .iv-progress {
+  display: block;
+}
+
+/* ── A received piece someone else decides (D3 v123, BO-21): the clock in the muted colour, not
+   the green of a verdict. ──────────────────────────────────────────────────────────────── */
+
+.iv-piece__verdict--wait .iv-i {
+  color: var(--text-muted);
+}
+
+/* ── The reasons of a refusal in the narrow panel (D0 v100): one column, two cut the labels. ── */
+
+.iv-sidepanel--narrow .iv-reasons__grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+/* ── D0 v101 (01/12/2026): DemoHome, the demonstration's home page (1vest.app). The rules of
+   version 101's sheet, verbatim, until that sheet is copied; `.iv-demohome--page` is the kit's
+   (the component as the page itself, with no frame), and under 600 px the `.iv-compact` rules
+   apply to it too, as the sheet's other compact rules do. ── */
+.iv-demohome {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  border-radius: var(--radius-8);
+  background: var(--bg);
+  color: var(--text);
+  box-shadow: 0 0 0 1px var(--border);
+  overflow: hidden;
+}
+.iv-demohome__head .iv-cobrand__app {
+  color: var(--text-muted);
+}
+.iv-demohome__main {
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+  width: 100%;
+  max-width: 1168px;
+  margin: 0 auto;
+  padding: 64px 24px 72px;
+}
+.iv-demohome__intro {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 720px;
+}
+.iv-demohome__title {
+  margin: 0;
+  color: var(--text);
+  font: 500 2.125rem / 1.2 var(--font-display);
+}
+.iv-demohome__lead {
+  margin: 0;
+  max-width: 640px;
+  color: var(--text-muted);
+  font: 400 1.0625rem / 1.53 var(--font-text);
+}
+.iv-demohome__section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+.iv-demohome__h2 {
+  margin: 0;
+  color: var(--text);
+  font: 600 1.25rem / 1.4 var(--font-text);
+}
+.iv-demohome__entries {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.iv-demohome__entries > li {
+  display: flex;
+}
+.iv-demohome__entry {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  width: 100%;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-8);
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  transition:
+    border-color var(--duration-150) var(--easing-standard),
+    background-color var(--duration-150) var(--easing-standard);
+}
+.iv-demohome__entry:hover {
+  border-color: var(--border-strong);
+  background: var(--surface-alt);
+}
+.iv-demohome__icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 8px;
+  border-radius: 50%;
+  background: var(--state-selected);
+  color: var(--text);
+}
+.iv-demohome__name {
+  font: 600 1.125rem / 1.333 var(--font-text);
+}
+.iv-demohome__what {
+  color: var(--text-muted);
+  font: 400 0.9375rem / 1.467 var(--font-text);
+}
+.iv-demohome__host {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: 16px;
+  color: var(--text);
+  font: 600 0.875rem / 1.43 var(--font-text);
+}
+.iv-demohome__host .iv-i {
+  transition: transform var(--duration-150) var(--easing-standard);
+}
+.iv-demohome__entry:hover .iv-demohome__host .iv-i {
+  transform: translateX(4px);
+}
+.iv-demohome__steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px 32px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.iv-demohome__steps > li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: var(--text);
+  font: 400 0.9375rem / 1.467 var(--font-text);
+}
+.iv-demohome__num {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--border-strong);
+  border-radius: 50%;
+  font: 600 0.8125rem / 1 var(--font-text);
+  font-variant-numeric: tabular-nums;
+}
+.iv-demohome > .iv-appfooter {
+  border-top: 1px solid var(--border);
+}
+.iv-demohome--page {
+  border-radius: 0;
+  box-shadow: none;
+}
+.iv-compact .iv-demohome {
+  border-radius: 0;
+  box-shadow: none;
+}
+.iv-compact .iv-demohome__main {
+  gap: 40px;
+  padding: 32px 16px 48px;
+}
+.iv-compact .iv-demohome__title {
+  font-size: 1.625rem;
+  line-height: 1.23;
+}
+.iv-compact .iv-demohome__lead {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.iv-compact .iv-demohome__entries,
+.iv-compact .iv-demohome__steps {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+.iv-compact .iv-demohome__entry {
+  padding: 20px;
+}
+.iv-compact .iv-demohome__head {
+  padding-inline: 16px;
+}
+.iv-compact .iv-demohome__head .iv-cobrand__app {
+  display: none;
+}
+@media (max-width: 599.98px) {
+  .iv-demohome {
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .iv-demohome__main {
+    gap: 40px;
+    padding: 32px 16px 48px;
+  }
+  .iv-demohome__title {
+    font-size: 1.625rem;
+    line-height: 1.23;
+  }
+  .iv-demohome__lead {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  .iv-demohome__entries,
+  .iv-demohome__steps {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .iv-demohome__entry {
+    padding: 20px;
+  }
+  .iv-demohome__head {
+    padding-inline: 16px;
+  }
+  .iv-demohome__head .iv-cobrand__app {
+    display: none;
+  }
+}
+
+/* ── D0 v103 (01/12/2026, #446): ChatPanel's list and actions in an answer, the view in the
+   thread, and ConversationList (D3 v148 `bo-convs`, lifted). The rules of version 103's sheet,
+   verbatim, until that sheet is copied; under 600 px the `.iv-compact` rules apply too, as the
+   sheet's other compact rules do. ── */
+.iv-bubble__list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 8px 0 0;
+  padding-inline-start: 20px;
+  list-style: disc;
+}
+.iv-bubble__list li {
+  padding-inline-start: 2px;
+}
+.iv-bubble__list b {
+  font-weight: 600;
+}
+.iv-bubble__list + p {
+  margin-top: 8px;
+}
+.iv-bubble__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.iv-chat__view {
+  max-width: none;
+  align-self: stretch;
+  flex: none;
+}
+.iv-chat__head .iv-chat__call + .iv-iconbtn {
+  margin-inline-start: -4px;
+}
+.iv-convs {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 0;
+  overflow: auto;
+}
+.iv-convs__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.iv-convs__head h2 {
+  margin: 0;
+}
+.iv-convs .iv-convs__group {
+  margin: 8px 0 0;
+  color: var(--text-muted);
+  font: 600 0.8125rem / 1.385 var(--font-text);
+}
+.iv-convs__list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.iv-convs__row {
+  position: relative;
+}
+.iv-convs__link {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  box-sizing: border-box;
+  padding: 11px 12px;
+  border-radius: var(--radius-4);
+  color: var(--text);
+  font: 400 0.9375rem / 1.4 var(--font-text);
+  text-decoration: none;
+}
+.iv-convs__link:hover,
+.iv-convs__row.is-hover > .iv-convs__link {
+  background: var(--state-hover);
+}
+.iv-convs__link[aria-current] {
+  background: var(--state-selected);
+  font-weight: 600;
+}
+.iv-convs__link:focus-visible {
+  outline: var(--focus-width) solid var(--focus-ring);
+  outline-offset: -3px;
+}
+.iv-convs__t {
+  min-width: 0;
+}
+.iv-convs__h {
+  flex: none;
+  color: var(--text-muted);
+  font: 400 0.8125rem / 1.385 var(--font-text);
+}
+.iv-convs__del {
+  position: absolute;
+  top: 0;
+  inset-inline-end: 0;
+  opacity: 0;
+}
+.iv-convs__row:is(:hover, :focus-within, .is-hover) .iv-convs__del {
+  opacity: 1;
+}
+.iv-convs__row:is(:hover, :focus-within, .is-hover) .iv-convs__h {
+  visibility: hidden;
+}
+/* Over `.iv-app :is(h1, h2, h3, h4, p)`, which sets their margins to 0. */
+.iv-convs .iv-convs__note {
+  margin: auto 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+  font: 400 0.8125rem / 1.385 var(--font-text);
+}
+.iv-convs__none {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  padding: 8px 0;
+  color: var(--text-muted);
+  font: 400 0.875rem / 1.43 var(--font-text);
+}
+.iv-convs__none p {
+  margin: 0;
+}
+.iv-convs--bare {
+  overflow: visible;
+}
+/* The kit's SearchField stops at 420 px elsewhere; in the list it takes the list's width (D0 v103:
+   `.iv-input--search` across the box). */
+.iv-convs .iv-searchfield {
+  max-width: none;
+}
+.iv-compact .iv-convs__row {
+  display: flex;
+  align-items: center;
+}
+.iv-compact .iv-convs__link {
+  flex: 1;
+  min-width: 0;
+  padding-inline-end: 4px;
+}
+.iv-compact .iv-convs__del {
+  position: static;
+  opacity: 1;
+  flex: none;
+}
+.iv-compact .iv-convs__row .iv-convs__h {
+  visibility: visible;
+}
+.iv-copilot {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  gap: 24px;
+  height: 640px;
+}
+.iv-copilot > .iv-chat {
+  height: 100%;
+  min-height: 0;
+}
+.iv-compact .iv-copilot {
+  grid-template-columns: minmax(0, 1fr);
+  height: auto;
+}
+@media (max-width: 599.98px) {
+  .iv-convs__row {
+    display: flex;
+    align-items: center;
+  }
+  .iv-convs__link {
+    flex: 1;
+    min-width: 0;
+    padding-inline-end: 4px;
+  }
+  .iv-convs__del {
+    position: static;
+    opacity: 1;
+    flex: none;
+  }
+  /* As specific as the hover's rule above, which it follows. */
+  .iv-convs .iv-convs__row .iv-convs__h {
+    visibility: visible;
+  }
+  .iv-copilot {
+    grid-template-columns: minmax(0, 1fr);
+    height: auto;
+  }
+}
+
+/* ── D2 v156 `PAR-70` (« Pour continuer »): the suggestions that follow from an answer, under
+   their caption, which takes a line of its own (the frame writes it inline). */
+.iv-suggest .iv-suggest__title {
+  flex-basis: 100%;
+}
+
+/* ── D0 v108 (#492): ViewContainer's pin and export feedback, until the sheet of v108 is copied
+   (`docs/design/frames/kit-d0-v108/css-added-v108.css.txt`, as published). */
+.iv-view__foot .iv-view__msg {
+  flex: 1 1 100%;
+  max-width: none;
+  padding: 10px 12px;
+  font: 400 0.875rem / 1.43 var(--font-text);
+}
+.iv-view__msg .iv-i {
+  width: 20px;
+  height: 20px;
+}
+.iv-view__msgact {
+  margin: 4px 0 0;
+}
+.iv-view__msgact .iv-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target-touch);
+}
+.iv-view__wait {
+  flex: 1 1 100%;
+  margin: 0;
+  color: var(--text-muted);
+  font: 400 0.8125rem / 1.385 var(--font-text);
+}
+.iv-button.iv-view__busy {
+  gap: 8px;
+  cursor: progress;
+}
+.iv-view__spin {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  border: 2px solid var(--action-secondary);
+  border-inline-end-color: transparent;
+  border-radius: 50%;
+  animation: iv-spin 0.8s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .iv-view__spin {
+    animation-duration: 2.4s;
+  }
+}
+.iv-view__foot .iv-button.iv-view__busy[aria-disabled="true"] {
+  background: transparent;
+  border-color: var(--action-secondary);
+  color: var(--action-secondary);
+  cursor: progress;
+}
+.iv-view__foot .iv-button--secondary[aria-busy="true"] {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-color: var(--action-secondary);
+  cursor: progress;
+}
+
+/* ── FileDrop `plain`: no icon, the zone as D1's INV-105 frames draw it (`padding: 16px` inline;
+   v239 `AideContact`, v281 `AideContactEtats`; #721 point 13) ───────────────────────── */
+.iv-drop--plain {
+  padding: var(--space-16);
+}
+
+/* SidePanel's `foot` sentence (D3 v203 `BO-70-depot-etats` 12, #876): before the buttons, as
+   the frame draws it (`.bo-sub` in the foot), on their left at 1280 and above them at 390. */
+.iv-sidepanel__note {
+  margin: 0;
+  color: var(--text-muted);
+  font: 400 0.8125rem / 1.385 var(--font-text);
+}
+
+/* The logo of an application's chrome leads to its home. The link draws nothing: its box is
+   gone (`contents`), so the logo sits where it did. Without a box, the focus shows on the image. */
+.iv-homelink {
+  display: contents;
+  color: inherit;
+  text-decoration: none;
+}
+.iv-homelink:focus-visible > img {
+  outline: var(--focus-width, 2px) solid var(--focus-ring);
+  outline-offset: 4px;
+  border-radius: var(--radius-4);
+}
+.iv-sidenav__top .iv-cobrand__logos .iv-cobrand__ez {
+  width: auto;
+  height: 18px;
+}
+
+/* ── RequirementItem: what opens under the line (D1 (suite) v29 point 1) ─────
+   The drop zone « Fournir » opens, or the file being sent, across the line's width; the frame
+   writes it inline (`grid-column: 1 / -1; padding-top: 4px; gap: 8px`). */
+
+.iv-req__below {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  padding-top: var(--space-4);
+}
+
+/* A single-line text is never cut once the text is enlarged or spaced (RGAA 10.4, 10.12): a
+   record's title, the firm's name in the bar, a Select's value, a piece's file name, the speaker
+   in the assistant's conversation, the review's tools. The design's single line holds while the
+   text fits; a longer one wraps rather than ending in an ellipsis that hides the rest. */
+.iv-navbar__title,
+.iv-firmname,
+.iv-selectbox__text,
+.iv-file__name,
+.iv-upload__name,
+.iv-attach span:last-child,
+.iv-chat__role,
+.iv-review__tools b {
+  overflow: visible;
+  text-overflow: clip;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* D0 v156 (RGAA 11.10, #1046): the mention of the required fields under a step's title, and over a
+   form's first field out of a journey. */
+.iv-journey__head .iv-journey__required {
+  flex: 1 1 100%;
+  order: 3;
+  margin: 2px 0 0;
+  color: var(--text-muted);
+  font: 400 0.875rem / 1.43 var(--font-text);
+  text-wrap: pretty;
+}
+.iv-form__required {
+  margin: 0 0 16px;
+  color: var(--text-muted);
+  font: 400 0.875rem / 1.43 var(--font-text);
+  text-wrap: pretty;
+}
+
+/* A previewed page's title is the document's, not a heading of the screen (RGAA 9.1): a paragraph
+   in the design system's style of `.iv-pagepreview h4`. */
+.iv-pagepreview .iv-pagepreview__title {
+  margin: 0;
+  font: 600 1rem / 1.3 var(--font-display);
+}
+
+/* A run's step titled at level 2 where the run is the page's own content (RGAA 9.1), in the design
+   system's style of `.iv-run__head h3`. */
+.iv-run__head h2 {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  font: 600 1.0625rem / 1.294 var(--font-text);
+}
+
+/* A Select option with a second line, what it holds (D1 (suite) v57 `MAssembleesVotes` 1 b). */
+.iv-selectbox .iv-combo__option--rich {
+  align-items: flex-start;
+}
+.iv-selectbox .iv-combo__option--rich small {
+  display: block;
+  margin-top: 2px;
+  color: var(--text-muted);
+  font-size: 0.8125rem;
+  line-height: 1.385;
+  font-weight: 400;
+}
+
+/* OwnershipGraph's status line, under its tools while a piece is read (D1 (suite) v30 2 a). */
+.iv-graph__status {
+  margin: 0;
+  padding: 8px 16px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}

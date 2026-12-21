@@ -1,0 +1,110 @@
+/* D0 v115 (05/12/2026, #699): DocumentViewer with real pages: first read, pages that arrive, large document, retry, second failure; copied as published, laid out by the formatter, then the phone's layout under 600 px as `.iv-compact` gives it. */
+.iv-docviewer__load {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  max-width: 280px;
+}
+.iv-docviewer__load small {
+  color: var(--text-muted);
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+}
+.iv-docviewer__sheet--pending {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  background: var(--surface);
+}
+.iv-docviewer__pending {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-muted);
+  font: 400 0.875rem / 1.4 var(--font-text);
+  font-variant-numeric: tabular-nums;
+}
+.iv-docviewer__acts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+.iv-compact .iv-docviewer__acts {
+  flex-direction: column;
+  align-self: stretch;
+}
+.iv-compact .iv-docviewer__acts .iv-button {
+  width: 100%;
+}
+.iv-compact .iv-docviewer__fail {
+  max-width: none;
+  width: 100%;
+}
+.iv-docviewer__busy {
+  gap: 8px;
+}
+.iv-docviewer__busy.iv-button--primary,
+.iv-docviewer__busy.iv-button--primary:hover {
+  background: var(--action-primary);
+  color: var(--on-action-primary);
+  cursor: progress;
+  opacity: 1;
+}
+.iv-docviewer__busy .iv-spinner {
+  border-color: color-mix(in srgb, var(--on-action-primary) 35%, transparent);
+  border-top-color: var(--on-action-primary);
+}
+.iv-docviewer .iv-iconbtn[aria-disabled="true"] {
+  color: var(--text-disabled);
+  cursor: not-allowed;
+}
+.iv-docviewer__sheet--pending > .iv-docviewer__pending {
+  display: inline-flex;
+  width: auto;
+  height: auto;
+  border-radius: 0;
+  background: none;
+  opacity: 1;
+}
+.iv-docviewer__sheet--pending {
+  place-items: start center;
+  padding-top: min(25%, 120px);
+}
+.iv-docviewer__sheet.iv-docviewer__sheet--pending {
+  background: var(--white);
+}
+.iv-docviewer__sheet--pending > .iv-docviewer__pending {
+  color: var(--ink);
+}
+.iv-docviewer__sheet--pending .iv-spinner {
+  border-color: rgba(35, 40, 47, 0.15);
+  border-top-color: var(--ink);
+}
+@media (max-width: 599.98px) {
+  .iv-docviewer__acts {
+    flex-direction: column;
+    align-self: stretch;
+  }
+  .iv-docviewer__acts .iv-button {
+    width: 100%;
+  }
+  .iv-docviewer__fail {
+    max-width: none;
+    width: 100%;
+  }
+}
+
+/* The kit's own: a document read, none of its pages drawn yet, keeps the sentence; its pages wait in the stage, unseen, to be drawn. */
+.iv-docviewer__stage.is-drawing > .iv-docviewer__sheet {
+  display: none;
+}
+
+/* The kit's own: the stage holds what it scrolls. Each page's sentence for a screen reader is
+   `.iv-sr`, absolutely placed: without a containing block here, those of the last pages lengthened
+   the whole page by the document's height (INV-81, owner's test of 16/12/2026). */
+.iv-docviewer__stage {
+  position: relative;
+}

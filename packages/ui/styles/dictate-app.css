@@ -1,0 +1,11 @@
+/* D0 v116's rules for a dictation refused in the mobile app (#722, #734), in a file of their own:
+   copied verbatim from `docs/design/frames/kit-d0-v116/css-dictate-app-v116.css.txt`, until the
+   sheet of that version is copied. */
+/* Version 116 (06/12/2026): #722, dictation refused in the mobile app: « Ouvrir les réglages » under the message. */
+.iv-dictate__fix {
+  margin: 0;
+  padding-inline-start: 24px;
+}
+.iv-dictate__fix .iv-button {
+  min-height: var(--target-touch);
+}

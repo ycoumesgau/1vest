@@ -1,0 +1,252 @@
+/* D0 v152 (14 December 2026): the compact floating tab bar in liquid glass. Copied as published
+   (`design/passes/D0/frames-issues/v152/css-99-version152.css.txt`), comments in English and the
+   gallery-only specimen rules left out. It replaces the floating bar's look of kit.css; on an
+   iPhone the bar sits 21 pt from the edge. */
+[data-os="ios"]:not([data-nav="buttons"]) {
+  --iv-tabbar-gap: -13px;
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar) {
+  --tb-glass: rgba(250, 251, 252, 0.5);
+  --tb-ink: var(--ink-deep, #111418);
+  --tb-on: #fff;
+  --tb-hi: 0.9;
+  --tb-lo: 0.5;
+  --tb-rim: 0.5;
+  --tb-glow: 0.55;
+  --tb-sheen: 0.5;
+  --tb-sh: 0.2;
+  --tb-hair: 0.1;
+  inset-inline: 0;
+  margin-inline: auto;
+  width: max-content;
+  max-width: calc(100% - 20px);
+  height: 62px;
+  padding: 4px;
+  gap: 0;
+  overflow: visible;
+  isolation: isolate;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--tb-glass);
+  background-image: none;
+  -webkit-backdrop-filter: blur(14px) saturate(190%) brightness(1.05);
+  backdrop-filter: blur(14px) saturate(190%) brightness(1.05);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, var(--tb-hi)),
+    inset 0 -1px 1px rgba(255, 255, 255, var(--tb-lo)),
+    inset 0 0 0 0.5px rgba(255, 255, 255, var(--tb-rim)),
+    inset 0 -12px 20px -14px rgba(255, 255, 255, var(--tb-glow)),
+    0 10px 30px -8px rgba(17, 20, 24, var(--tb-sh)),
+    0 0 0 0.5px rgba(17, 20, 24, var(--tb-hair));
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  padding: 1px;
+  border-radius: inherit;
+  pointer-events: none;
+  background: linear-gradient(
+    155deg,
+    rgba(255, 255, 255, var(--tb-hi)),
+    rgba(255, 255, 255, 0.12) 32%,
+    rgba(255, 255, 255, 0) 55%,
+    rgba(255, 255, 255, calc(var(--tb-hi) * 0.8))
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  pointer-events: none;
+  background: radial-gradient(
+    120% 100% at 22% -45%,
+    rgba(255, 255, 255, var(--tb-sheen)),
+    transparent 62%
+  );
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar) a {
+  position: relative;
+  z-index: 1;
+  flex: none;
+  flex-direction: row;
+  gap: 0;
+  width: 48px;
+  height: 100%;
+  min-height: 0;
+  padding: 0;
+  border-radius: var(--radius-full);
+  color: var(--tb-ink);
+  transition:
+    width 0.48s cubic-bezier(0.3, 1.35, 0.45, 1),
+    background-color 0.25s,
+    color 0.25s;
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar) a:first-child,
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar) a:last-child {
+  padding-inline: 0;
+  border-radius: var(--radius-full);
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar) .iv-tabbar__icon {
+  position: relative;
+  width: auto;
+  height: 26px;
+  background: none;
+  color: inherit;
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar) .iv-tabbar__label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar) a[aria-current="page"] {
+  width: auto;
+  padding: 0 14px 0 12px;
+  color: var(--tb-on);
+  background: linear-gradient(180deg, #2c323a, var(--ink-deep, #111418) 70%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.06),
+    0 4px 12px -4px rgba(17, 20, 24, 0.5);
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar)
+  a[aria-current="page"]
+  .iv-tabbar__icon {
+  color: inherit;
+  background: none;
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar)
+  a[aria-current="page"]
+  .iv-tabbar__label {
+  position: static;
+  width: auto;
+  height: auto;
+  overflow: visible;
+  clip-path: none;
+  margin-inline-start: 7px;
+  font: 700 12px / 1.2 var(--font-body, "IBM Plex Sans", sans-serif);
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar) .iv-tabbar__badge {
+  inset-inline-start: calc(100% - 6px);
+  top: -4px;
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar) .iv-tabbar__badge--dot {
+  inset-inline-start: calc(100% - 4px);
+  top: -1px;
+}
+@media (hover: hover) {
+  :is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar)
+    a:not([aria-current="page"]):hover {
+    background: var(--state-hover);
+  }
+}
+.iv-tabbar.iv-tabbar--float a.is-hover:not([aria-current="page"]) {
+  background: var(--state-hover);
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar)
+  a:active:not([aria-current="page"]),
+.iv-tabbar.iv-tabbar--float a.is-pressed:not([aria-current="page"]) {
+  background: var(--state-pressed);
+  box-shadow: none;
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar)
+  a[aria-current="page"]:active,
+.iv-tabbar.iv-tabbar--float a.is-pressed[aria-current="page"] {
+  transform: scale(0.96);
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar) a:focus-visible,
+.iv-tabbar.iv-tabbar--float a.is-focus {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: -2px;
+}
+@media (max-width: 359px) {
+  :is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar) {
+    max-width: calc(100% - 8px);
+  }
+  :is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar) a {
+    width: 44px;
+  }
+  :is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar)
+    a[aria-current="page"]
+    .iv-tabbar__label {
+    font-size: 11px;
+  }
+}
+.iv-compact .iv-tabbar.iv-tabbar--float.iv-tabbar--narrow a {
+  width: 44px;
+}
+/* Dark theme: ink glass, white drop */
+:where([data-theme="dark"])
+  :is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar),
+:where([data-theme="dark"])[data-os] .iv-phone--bare > .iv-tabbar {
+  --tb-glass: rgba(17, 20, 24, 0.55);
+  --tb-ink: rgba(255, 255, 255, 0.94);
+  --tb-on: var(--ink-deep, #111418);
+  --tb-hi: 0.32;
+  --tb-lo: 0.12;
+  --tb-rim: 0.16;
+  --tb-glow: 0.14;
+  --tb-sheen: 0.16;
+  --tb-sh: 0.35;
+  --tb-hair: 0.2;
+}
+:where([data-theme="dark"])
+  :is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar)
+  a[aria-current="page"] {
+  background: linear-gradient(180deg, #fff, rgba(255, 255, 255, 0.9));
+  box-shadow:
+    inset 0 -1px 0 rgba(17, 20, 24, 0.08),
+    0 4px 14px -4px rgba(0, 0, 0, 0.45);
+}
+/* Higher contrast, reduced transparency, no blur: solid glass */
+:where([data-theme="contrast"])
+  :is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar) {
+  background: var(--surface);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: 0 0 0 1px var(--border-strong);
+}
+:where([data-theme="contrast"])
+  :is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar)::before,
+:where([data-theme="contrast"])
+  :is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar)::after {
+  display: none;
+}
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  :is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar) {
+    background: var(--surface);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    box-shadow: 0 0 0 1px var(--border-strong);
+  }
+  :is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar)::before,
+  :is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar)::after {
+    display: none;
+  }
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  :is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar) {
+    background: var(--surface);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar) a {
+    transition: none;
+  }
+}
+:is(.iv-tabbar.iv-tabbar--float, [data-os] .iv-phone--bare > .iv-tabbar)
+  a[aria-current="page"]:has(.iv-tabbar__badge:not(.iv-tabbar__badge--dot))
+  .iv-tabbar__label {
+  margin-inline-start: 15px;
+}

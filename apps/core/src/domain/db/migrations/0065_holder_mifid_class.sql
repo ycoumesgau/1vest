@@ -1,0 +1,5 @@
+CREATE TYPE "app"."mifid_class" AS ENUM('per_se_professional', 'elective_professional', 'retail');--> statement-breakpoint
+ALTER TABLE "app"."holder" ADD COLUMN "mifid_class" "app"."mifid_class";--> statement-breakpoint
+ALTER TABLE "app"."organisation" ADD COLUMN "declared_regulated_status" text;--> statement-breakpoint
+ALTER TABLE "app"."holder" ADD CONSTRAINT "holder_mifid_class_matches_category" CHECK ("app"."holder"."mifid_class" IS NULL OR ("app"."holder"."mifid_category" = 'professional') = ("app"."holder"."mifid_class" IN ('per_se_professional', 'elective_professional')));--> statement-breakpoint
+ALTER TABLE "app"."organisation" ADD CONSTRAINT "organisation_declared_regulated_status" CHECK ("app"."organisation"."declared_regulated_status" IS NULL OR "app"."organisation"."declared_regulated_status" IN ('aif'));

@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
+    <labels>
+        <fullName>Onevest_Start_Done</fullName>
+        <categories>1vest</categories>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Onevest_Start_Done</shortDescription>
+        <value>Souscription lancée. L&apos;invitation part vers le contact.</value>
+    </labels>
+    <labels>
+        <fullName>Onevest_Start_Already</fullName>
+        <categories>1vest</categories>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Onevest_Start_Already</shortDescription>
+        <value>Cette opportunité a déjà sa souscription. Aucune autre n&apos;a été créée.</value>
+    </labels>
+    <labels>
+        <fullName>Onevest_Start_Not_Institutional</fullName>
+        <categories>1vest</categories>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Onevest_Start_Not_Institutional</shortDescription>
+        <value>Seule une opportunité « Souscription institutionnelle » lance une souscription.</value>
+    </labels>
+    <labels>
+        <fullName>Onevest_Start_No_Account</fullName>
+        <categories>1vest</categories>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Onevest_Start_No_Account</shortDescription>
+        <value>Indiquez le groupe client de l&apos;opportunité.</value>
+    </labels>
+    <labels>
+        <fullName>Onevest_Start_Not_Client_Group</fullName>
+        <categories>1vest</categories>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Onevest_Start_Not_Client_Group</shortDescription>
+        <value>Le compte de l&apos;opportunité doit être un groupe client.</value>
+    </labels>
+    <labels>
+        <fullName>Onevest_Start_No_Share_Class</fullName>
+        <categories>1vest</categories>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Onevest_Start_No_Share_Class</shortDescription>
+        <value>Choisissez le fonds et la part.</value>
+    </labels>
+    <labels>
+        <fullName>Onevest_Start_No_Amount</fullName>
+        <categories>1vest</categories>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Onevest_Start_No_Amount</shortDescription>
+        <value>Indiquez le montant de l&apos;engagement.</value>
+    </labels>
+    <labels>
+        <fullName>Onevest_Start_No_Invitee</fullName>
+        <categories>1vest</categories>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Onevest_Start_No_Invitee</shortDescription>
+        <value>Choisissez le contact à inviter, avec son e-mail.</value>
+    </labels>
+    <labels>
+        <fullName>Onevest_Start_Invitee_Elsewhere</fullName>
+        <categories>1vest</categories>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Onevest_Start_Invitee_Elsewhere</shortDescription>
+        <value>Le contact à inviter doit appartenir au groupe client de l&apos;opportunité.</value>
+    </labels>
+    <labels>
+        <fullName>Onevest_Start_No_Invitee_Title</fullName>
+        <categories>1vest</categories>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Onevest_Start_No_Invitee_Title</shortDescription>
+        <value>Renseignez la fonction du contact à inviter, en 120 caractères au plus.</value>
+    </labels>
+    <labels>
+        <fullName>Onevest_Start_Owner_Unknown</fullName>
+        <categories>1vest</categories>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Onevest_Start_Owner_Unknown</shortDescription>
+        <value>Le propriétaire du groupe client n&apos;est pas un commercial connu de la plateforme.</value>
+    </labels>
+    <labels>
+        <fullName>Onevest_Start_Refused</fullName>
+        <categories>1vest</categories>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Onevest_Start_Refused</shortDescription>
+        <value>La plateforme a refusé la souscription. Vérifiez le fonds, la part et le montant.</value>
+    </labels>
+    <labels>
+        <fullName>Onevest_Start_Not_Allowed</fullName>
+        <categories>1vest</categories>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Onevest_Start_Not_Allowed</shortDescription>
+        <value>La plateforme a refusé la connexion de Salesforce.</value>
+    </labels>
+    <labels>
+        <fullName>Onevest_Start_Cap</fullName>
+        <categories>1vest</categories>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Onevest_Start_Cap</shortDescription>
+        <value>La limite du jour est atteinte. Réessayez demain.</value>
+    </labels>
+    <labels>
+        <fullName>Onevest_Start_Unreachable</fullName>
+        <categories>1vest</categories>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Onevest_Start_Unreachable</shortDescription>
+        <value>La plateforme ne répond pas. Réessayez dans quelques minutes.</value>
+    </labels>
+    <labels>
+        <fullName>Onevest_Sync_Queued</fullName>
+        <categories>1vest</categories>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Onevest_Sync_Queued</shortDescription>
+        <value>Synchronisation lancée. L&apos;opportunité se met à jour dans quelques instants.</value>
+    </labels>
+    <labels>
+        <fullName>Onevest_Start_No_Access</fullName>
+        <categories>1vest</categories>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Onevest_Start_No_Access</shortDescription>
+        <value>Vous ne pouvez pas modifier cette opportunité.</value>
+    </labels>
+    <labels>
+        <fullName>Onevest_Case_Attachment</fullName>
+        <categories>1vest</categories>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Onevest_Case_Attachment</shortDescription>
+        <value>Une pièce jointe accompagne la demande. Elle est gardée dans la plateforme.</value>
+    </labels>
+    <labels>
+        <fullName>Onevest_Lp_Started_Task</fullName>
+        <categories>1vest</categories>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Onevest_Lp_Started_Task</shortDescription>
+        <value>Le LP a lancé une souscription depuis son espace : prendre contact</value>
+    </labels>
+    <labels>
+        <fullName>Onevest_Lp_Started_Task_Detail</fullName>
+        <categories>1vest</categories>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Onevest_Lp_Started_Task_Detail</shortDescription>
+        <value>Le contact de l&apos;équipe LP a ouvert lui-même cette souscription sur la plateforme. Vous en êtes le commercial : appelez-le pour l&apos;accompagner. Référence :</value>
+    </labels>
+    <labels>
+        <fullName>Onevest_Start_By_Lp</fullName>
+        <categories>1vest</categories>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Onevest_Start_By_Lp</shortDescription>
+        <value>Le LP a lancé lui-même cette souscription depuis son espace : elle suit déjà son cours.</value>
+    </labels>
+</CustomLabels>

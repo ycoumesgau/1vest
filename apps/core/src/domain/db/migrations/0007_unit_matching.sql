@@ -1,0 +1,1 @@
+ALTER TABLE "app"."fund" ADD COLUMN "unit_matching_allowed" boolean DEFAULT false NOT NULL;

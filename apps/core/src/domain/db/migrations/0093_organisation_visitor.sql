@@ -1,0 +1,1 @@
+ALTER TABLE "app"."organisation" ADD COLUMN "visitor_id" uuid DEFAULT nullif(current_setting('app.visitor', true), '')::uuid;

@@ -1,0 +1,172 @@
+/* INV-90 (D1 v236 `AssistantAccueil`, `Assistant`, `MAssistant`; D0 v103): the chat on the start
+   side, the generated view and « Vos conversations » on the end side; on a phone, the chat alone
+   (the views in its thread, the list in a sheet). */
+.asst-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.asst-cols {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: flex-start;
+}
+.asst-chat {
+  flex: 0 1 380px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.asst-chat > .iv-chat {
+  height: 860px;
+}
+.asst-side {
+  flex: 1 1 380px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+@media (max-width: 839px) {
+  .asst-chat {
+    flex-basis: 100%;
+  }
+  /* The tab bar stays over the window's bottom (#482): the chat's field ends above it. */
+  .asst-chat > .iv-chat {
+    height: calc(100dvh - 180px - var(--iv-sticky-bottom, 0px));
+    min-height: 480px;
+  }
+}
+/* With the tab bar (a phone, #483): one scroller, the page. The conversation grows with its
+   messages and its field follows them, as D1's `MAssistant` draws it; its log scrolls nothing of
+   its own (in the iOS app the history of the fixed-height log could not be scrolled). `ChatFollow`
+   keeps the end in view while the person is there. */
+.iv-phone--bare:has(> .iv-tabbar) .asst-chat > .iv-chat {
+  height: auto;
+  min-height: calc(100dvh - 180px - var(--iv-sticky-bottom, 0px));
+}
+/* A short conversation still fills the screen down to the bar, its field at the bottom. */
+.iv-phone--bare:has(> .iv-tabbar) .asst-chat .iv-chat__log {
+  flex: 1 0 auto;
+  overflow: visible;
+}
+/* With a view, on a desktop (D1 (suite) v24 `AssistantPoignee`): the conversation and the view
+   on each side of the handle (D0 v142 `.iv-split`), « Vos conversations » under both. The chat
+   keeps the frame's height and stays in the window while a long view scrolls. */
+.asst-split > .iv-split__col--conv > .asst-chat {
+  position: sticky;
+  top: 16px;
+}
+.asst-split > .iv-split__col--conv > .asst-chat > .iv-chat {
+  height: min(760px, calc(100dvh - 140px));
+  min-height: 480px;
+}
+.asst-split > .iv-split__col--view > .iv-view {
+  max-width: none;
+}
+/* However wide the conversation, its written text never exceeds the kit's reading width. */
+.asst-split .iv-bubble {
+  max-width: min(88%, 760px);
+}
+/* INV-91 « Session vidéo » (D1 v239 `AssistantVideo` and its states): the call and its notes on
+   the start side, the view Claire drew on the end side, the handle between them (D1 (suite) v24
+   `AssistantPoignee`); on a phone one column, the view under the call (`MAssistantVideo`). */
+.asst-video {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.asst-video__cols {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: flex-start;
+}
+.asst-video__main {
+  flex: 999 1 460px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.asst-video__main > .iv-video,
+.asst-video__side > .iv-view {
+  max-width: none;
+}
+/* Beside the call, the card « Dernière réponse de Claire » above the view (D1 (suite) v6
+   `AssistantVideoActions`, #861); without a view, the card alone at 360 px. */
+.asst-video__side {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+.asst-video__cols > .asst-video__side {
+  flex: 1 1 400px;
+}
+.asst-video__cols > .asst-video__side--card {
+  flex: 0 0 360px;
+}
+/* A desktop too narrow for the handle: the view wraps under the call. */
+.asst-video__cols .asst-video__side > .iv-view {
+  min-width: 0;
+}
+.asst-video__split .iv-split__col--conv > .asst-video__main {
+  position: sticky;
+  top: 16px;
+}
+.asst-video .iv-video__feed > video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+}
+/* A table in a view narrower than 560 px never scrolls sideways: its rows stack, the first cell
+   on its own line, the others named by their column (6.175, kept by 6.190 on both pages); from
+   560 px, the whole table. */
+.asst-video .iv-view,
+.asst-split .iv-view {
+  container: asst-view / inline-size;
+}
+@container asst-view (max-width: 559.98px) {
+  .iv-datatable,
+  .iv-datatable tbody {
+    display: block;
+  }
+  .iv-datatable thead {
+    display: none;
+  }
+  .iv-datatable tr {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px 12px;
+    padding: 8px 16px;
+    border-bottom: 1px solid var(--border);
+  }
+  .iv-datatable tr > :is(td, th),
+  .iv-datatable tr > .is-num {
+    border: 0;
+    padding: 0;
+    min-width: 0;
+    text-align: start;
+  }
+  .iv-datatable tr > :first-child {
+    grid-column: 1 / -1;
+    font-weight: 600;
+  }
+  .iv-datatable tr > :not(:first-child)::before {
+    content: attr(data-label);
+    display: block;
+    color: var(--text-muted);
+    font-size: 0.75rem;
+  }
+}
+@media (max-width: 839px) {
+  .asst-video__main,
+  .asst-video__cols > .asst-video__side--card {
+    flex-basis: 100%;
+  }
+}

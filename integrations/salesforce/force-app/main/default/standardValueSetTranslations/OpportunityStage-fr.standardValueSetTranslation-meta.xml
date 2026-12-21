@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSetTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <valueTranslation>
+        <masterLabel>Opportunity created</masterLabel>
+        <translation>Opportunité créée</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Invitation sent</masterLabel>
+        <translation>Invitation envoyée</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Vehicle known</masterLabel>
+        <translation>Véhicule choisi</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>KYB in progress</masterLabel>
+        <translation>Dossier KYB en cours</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Compliance approved</masterLabel>
+        <translation>Conformité validée</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Signed</masterLabel>
+        <translation>Signée</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Closed Won</masterLabel>
+        <translation>Gagnée</translation>
+    </valueTranslation>
+    <valueTranslation>
+        <masterLabel>Closed Lost</masterLabel>
+        <translation>Perdue</translation>
+    </valueTranslation>
+</StandardValueSetTranslation>

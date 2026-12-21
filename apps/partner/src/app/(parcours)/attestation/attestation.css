@@ -1,0 +1,244 @@
+/* PAR-62 « Attestation annuelle » (D2 v147 `PAR-62`, `PAR-62-etats`; v148 `PAR-62-suite`). */
+
+.par-banner--firm {
+  justify-content: flex-start;
+  padding: 16px 24px;
+  border-inline-start: 4px solid var(--state-selected-indicator);
+}
+.par-banner--firm .par-banner__facts {
+  flex: 1 1 520px;
+}
+
+.par-attest {
+  gap: 24px;
+}
+.par-attest__lead {
+  margin: 0;
+}
+
+/* The five counts, then three per row under 1200 px. */
+.par-attest__sum {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  margin: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-8);
+  overflow: hidden;
+  background: var(--surface);
+}
+.par-attest__sum > div {
+  padding: 12px 16px;
+  border-inline-start: 1px solid var(--border);
+}
+.par-attest__sum > div:first-child {
+  border-inline-start: 0;
+}
+.par-attest__sum dt {
+  color: var(--text-muted);
+  font: 400 0.8125rem / 1.385 var(--font-text);
+}
+.par-attest__sum dd {
+  margin: 4px 0 0;
+  font: 600 1.25rem / 1.3 var(--font-display);
+  font-variant-numeric: tabular-nums;
+}
+.par-attest__sum dd small {
+  display: block;
+  color: var(--text-muted);
+  font: 400 0.8125rem / 1.385 var(--font-text);
+}
+@media (max-width: 1199.98px) {
+  .par-attest__sum {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .par-attest__sum > div:nth-child(4) {
+    border-inline-start: 0;
+  }
+  .par-attest__sum > div:nth-child(n + 4) {
+    border-top: 1px solid var(--border);
+  }
+}
+@media (max-width: 599.98px) {
+  .par-attest__sum {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .par-attest__sum > div:nth-child(n) {
+    border-inline-start: 0;
+    border-top: 1px solid var(--border);
+  }
+  .par-attest__sum > div:first-child {
+    border-top: 0;
+  }
+}
+
+.par-attest__filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px 16px;
+}
+.par-attest__search {
+  flex: 1 1 280px;
+  max-width: none;
+}
+
+/* Step 3 has no foot of its own: its actions are in the box (D2 v147 PAR-62-etats, state 7). */
+.par-journey__main:has(.par-attest__box) .iv-journey__foot:empty {
+  display: none;
+}
+
+/* « 3 foyers sélectionnés »: the bar over the table while rows are ticked. */
+.par-attest__bulk {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px 16px;
+  padding: 16px;
+  border-radius: var(--radius-8);
+  background: var(--surface-inverse);
+  color: var(--text-on-inverse);
+}
+.par-attest__bulk .iv-field__label {
+  color: var(--text-on-inverse);
+}
+.par-attest__bulk > b {
+  align-self: center;
+  margin-inline-end: auto;
+}
+.par-attest__auto {
+  width: auto;
+  max-width: none;
+}
+.par-attest__date {
+  max-width: 180px;
+}
+
+.par-attest__table td,
+.par-attest__table th {
+  vertical-align: middle;
+}
+.par-attest__table .par-attest__check {
+  width: 44px;
+  padding-inline-end: 0;
+}
+.par-attest__table .par-attest__check .iv-check {
+  min-height: 24px;
+  gap: 0;
+}
+.par-attest__table .par-attest__action {
+  width: 1%;
+  text-align: end;
+  white-space: nowrap;
+}
+.par-attest__table .par-attest__action .iv-button {
+  white-space: nowrap;
+}
+.par-attest__table th.iv-datatable__rowhead {
+  min-width: 220px;
+}
+.par-attest__table th small,
+.par-attest__table td small {
+  display: block;
+  margin-top: 4px;
+  color: var(--text-muted);
+  font: 400 0.8125rem / 1.385 var(--font-text);
+}
+.par-attest__table td:nth-child(4) {
+  white-space: nowrap;
+}
+.par-attest__table tr.is-selected {
+  background: var(--state-selected);
+}
+.par-attest__none {
+  margin: 0;
+}
+
+/* The row's panel. */
+.par-attest__present {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.par-attest__present legend {
+  padding: 0;
+}
+.par-attest__when {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px 16px;
+}
+.par-attest__optional {
+  font-weight: 400;
+}
+
+/* Steps 2 and 3. */
+.par-attest__box {
+  gap: 16px;
+}
+.par-attest__ticks {
+  gap: 12px;
+}
+.par-attest__doc {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+}
+.par-attest__docname {
+  flex: 1;
+}
+.par-attest__sworn {
+  margin: 0;
+  padding: 12px 16px;
+  border-inline-start: 3px solid var(--ink, var(--text));
+  background: var(--surface-raised, var(--surface));
+}
+.par-attest__actions,
+.par-attest__sentlinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.par-attest__actions {
+  justify-content: flex-end;
+}
+/* Six boxes of the code within the box at 390 px. */
+@media (max-width: 479.98px) {
+  .par-attest__box .iv-otp {
+    gap: 6px;
+  }
+  .par-attest__box .iv-otp input {
+    width: 40px;
+    height: 48px;
+  }
+}
+.par-attest__sent {
+  gap: 24px;
+}
+
+/* « Modifier la raison », a link in the correction's banner (D2 v148 `PAR-62-suite`, state 7). */
+.par-attest__inline {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+
+/* An adviser opening PAR-62 (D2 v149 `PAR-62-suite` state 13): who signs it, and two ways out. */
+.par-attest__adviser {
+  gap: 16px;
+  align-items: flex-start;
+}
+.par-attest__adviser > .iv-empty {
+  align-self: stretch;
+}
+.par-attest__adviser-actions {
+  gap: 12px;
+  flex-wrap: wrap;
+  align-self: center;
+}

@@ -1,0 +1,44 @@
+{
+  "name": "1vest",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "format": "biome format --write .",
+    "check": "biome check .",
+    "typecheck": "pnpm -r --parallel run typecheck",
+    "test": "vitest run --project structure",
+    "verify": "node scripts/verify.mjs",
+    "verify:full": "node scripts/verify.mjs --full"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.0",
+    "@biomejs/biome": "2.6.9",
+    "@secretlint/secretlint-rule-pattern": "13.1.0",
+    "@secretlint/secretlint-rule-preset-recommend": "13.1.0",
+    "@types/node": "24.19.4",
+    "playwright": "1.63.0",
+    "secretlint": "14.1.0",
+    "typescript": "6.0.3",
+    "vite": "8.3.8",
+    "vitest": "5.0.1",
+    "yaml": "2.9.1"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@biomejs/biome",
+      "esbuild",
+      "sharp",
+      "unrs-resolver"
+    ],
+    "overrides": {
+      "axe-core": "4.14.0"
+    },
+    "ignoredOptionalDependencies": [
+      "@napi-rs/canvas"
+    ]
+  }
+}
