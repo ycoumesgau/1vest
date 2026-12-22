@@ -17,7 +17,7 @@ const config: ExpoConfig = {
   orientation: 'portrait',
   icon: './assets/icon.png',
   userInterfaceStyle: 'light',
-  owner: '1vest',
+  owner: 'onevest-app',
   ios: {
     bundleIdentifier: 'app.onevest.demo',
     supportsTablet: false,
