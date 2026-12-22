@@ -13,7 +13,7 @@ vi.mock('./generated/system.json', () => ({
 
 describe('the app’s configuration', () => {
   it('is the owner’s app', () => {
-    expect(config.owner).toBe('1vest')
+    expect(config.owner).toBe('onevest-app')
     expect(config.ios?.bundleIdentifier).toBe('app.onevest.demo')
     // The same identifier on Google Play.
     expect(config.android?.package).toBe('app.onevest.demo')
