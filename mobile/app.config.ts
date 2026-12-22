@@ -92,9 +92,8 @@ const config: ExpoConfig = {
   extra: {
     portal,
     androidPush: Boolean(process.env.GOOGLE_SERVICES_JSON),
-    // The EAS project's id, from the build's environment: `eas init` prints it once the owner
-    // has made the project in the `1vest` organisation (setup procedure). Without it, EAS asks.
-    ...(process.env.EAS_PROJECT_ID ? { eas: { projectId: process.env.EAS_PROJECT_ID } } : {}),
+    // The EAS project @onevest-app/1vest, made by `eas init` (owner, 2026-12-22); not a secret.
+    eas: { projectId: '58170792-0c17-460e-8d5c-e3f4c3dabbbd' },
   },
 }
 

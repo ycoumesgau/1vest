@@ -21,13 +21,8 @@ describe('the app’s configuration', () => {
     expect('ascAppId' in eas.submit.production.ios).toBe(false)
   })
 
-  it('takes the EAS project from the environment, and invents none', async () => {
-    expect(config.extra?.eas).toBeUndefined()
-    vi.stubEnv('EAS_PROJECT_ID', '0123abcd-0123-4abc-8def-0123456789ab')
-    vi.resetModules()
-    const fresh = (await import('../app.config')).default
-    expect(fresh.extra?.eas?.projectId).toBe('0123abcd-0123-4abc-8def-0123456789ab')
-    vi.unstubAllEnvs()
+  it('is the EAS project @onevest-app/1vest', () => {
+    expect(config.extra?.eas?.projectId).toBe('58170792-0c17-460e-8d5c-e3f4c3dabbbd')
   })
 
   it('keeps an ASCII project name, and shows the key’s name under the icon', () => {
