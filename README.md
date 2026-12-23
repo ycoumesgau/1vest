@@ -47,7 +47,7 @@ Four choices shape the code. Each links to the record that explains it.
 - **Rights come from the database, at every request.** The address of the portal never grants anything, and an [isolation test](apps/core/src/domain/access/isolation.db.test.ts) checks who can read what. [Decision](docs/adr/2026-11-25-auth-and-access.md)
 - **There is one way to write.** A business change, its audit entry and its outgoing messages are saved in the same transaction. [Decision](docs/adr/2026-11-25-data-and-migrations.md)
 - **The audit trail shows tampering.** Entries are append-only and chained by SHA-256, so an altered line breaks the chain. [Decision](docs/adr/2026-11-29-register.md)
-- **The AI assistant has no special access.** It answers through tools that run under the user's rights, in writing or on video. [Decision](docs/adr/2026-12-01-assistant-conversations.md)
+- **The AI assistant has no special access.** It answers through tools that run under the user's rights, in writing or on video. [Decision](docs/adr/2026-12-01-video-assistant.md)
 
 ### What is real and what is simulated
 
@@ -58,7 +58,7 @@ Four choices shape the code. Each links to the record that explains it.
 | Company register | Real, through the French State's open API |
 | E-mail | Real, but sent only to the demo's own mailbox or to the address a visitor signs up with |
 | Phone notifications | Real delivery code, through Expo; it needs the mobile app |
-| AI: document reading, dictation, assistant, video | Real models: Mistral, Gemini and Runway |
+| AI: document reading, dictation, assistant, video | Real services: Mistral and Gemini, with Runway, Deepgram and Cartesia for video |
 | Bank transfers and direct debits | Simulated, with a dedicated IBAN for each order |
 | Electronic signature | Simulated: it records who signed, when and how |
 | Register of beneficial owners | Simulated |
@@ -79,7 +79,7 @@ I framed the product, directed the design and made the product decisions. AI age
 Three habits did most of the work:
 
 1. **Specify, then draw, then code.** The [product requirements](docs/prd/README.md) come first. A screen nobody has designed is not coded: it goes back to design.
-2. **Review with fresh eyes.** [Three reviewer agents](.claude/agents) check conformity, risk and fidelity to the design. They get the request and the change, never the author's account of it.
+2. **Review with fresh eyes.** [Three reviewer agents](.claude/agents) check conformity, risk and fidelity to the design. They read the lot with a fresh context, never the story of the session that wrote it.
 3. **Write rules once, and test them.** [AGENTS.md](AGENTS.md) binds every session, and each rule names the check that enforces it or says that none does. The reusable part is public: [setup-for-coding](https://github.com/ycoumesgau/setup-for-coding).
 
 Passing tests were not enough. The guided journeys had to be replayed on the live site about a dozen times before all 18 ran to the end.
@@ -99,7 +99,7 @@ This repository starts from a single commit. The pull requests and issues behind
 | `integrations/salesforce` | The Salesforce connector |
 | `docs` | Product requirements, decision records, brand guide, measured pitfalls |
 
-**Stack:** TypeScript, Next.js, React, Payload CMS, Postgres on Supabase, Drizzle, Expo, Vercel. Application data is stored in the EU, in Paris.
+**Stack:** TypeScript, Next.js, React, Payload CMS, Postgres on Supabase, Drizzle, Expo, Vercel. The application's own database is in Paris.
 
 **Where to start reading:** the [foundations](docs/prd/00-foundations.md) for the product, the [decision records](docs/adr/README.md) for the architecture, and [AGENTS.md](AGENTS.md) for the way of working.
 
@@ -113,7 +113,7 @@ node scripts/verify.mjs          # format, secrets, types, tests
 node scripts/verify.mjs --full   # adds database tests, builds and accessibility
 ```
 
-The full check needs a Postgres 17 server, given in `TEST_DATABASE_URL`. To start the applications, `core` also needs its own settings: [`boot.ts`](apps/core/src/boot.ts) lists them.
+The full check needs a Postgres 17 server, given in `TEST_DATABASE_URL`, and Playwright's Chromium. To start the applications, `core` also needs its own settings: [`boot.ts`](apps/core/src/boot.ts) lists the ones it refuses to start without.
 
 ## Limits
 
